@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Jobs Application Dashboard</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&family=Google+Sans+Display:wght@400;500;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --g-blue:#4285F4;--g-blue-dk:#1967D2;--g-blue-lt:#E8F0FE;
+  --g-red:#EA4335;--g-red-lt:#FCE8E6;
+  --g-yellow:#FBBC04;--g-yellow-lt:#FEF7E0;
+  --g-green:#34A853;--g-green-lt:#E6F4EA;--g-green-dk:#137333;
+  --bg:#F8F9FA;--sf:#FFFFFF;--sf2:#F1F3F4;--bd:#DADCE0;--bd2:#BDC1C6;
+  --t1:#202124;--t2:#3C4043;--t3:#5F6368;--t4:#80868B;
+  --amber:#B06000;--amber-lt:#FEF7E0;
+  --purple:#7B1FA2;--purple-lt:#F3E8FD;
+  --r:8px;--rl:12px;
+  --sh:0 1px 2px rgba(60,64,67,.1),0 1px 3px rgba(60,64,67,.15);
+  --sh-md:0 2px 6px rgba(60,64,67,.12);
+}
+body{
+  font-family:"Google Sans","Roboto","Helvetica Neue",Arial,sans-serif;
+  font-size:13px;color:var(--t1);background:var(--bg);
+  padding:0;
+  padding-left:max(0px,env(safe-area-inset-left,0px));
+  padding-right:max(0px,env(safe-area-inset-right,0px));
+}
+
+/* HEADER */
+.hdr{background:var(--sf);border-bottom:1px solid var(--bd);padding:0 24px;display:flex;justify-content:space-between;align-items:center;height:64px;position:sticky;top:0;z-index:10;box-shadow:0 1px 3px rgba(60,64,67,.1)}
+.hdr-left{display:flex;align-items:center;gap:12px}
+.g-logo{display:flex;gap:3px;align-items:center}
+.g-dot{width:9px;height:9px;border-radius:50%}
+.hdr-sep{width:1px;height:24px;background:var(--bd);margin:0 8px}
+.hdr-title{font-size:18px;font-weight:500;color:var(--t1);letter-spacing:-.2px;font-family:"Google Sans Display",sans-serif}
+.hdr-btns{display:flex;gap:8px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:0 16px;height:36px;border-radius:4px;font-size:13px;font-weight:500;font-family:"Google Sans",sans-serif;cursor:pointer;transition:all .15s;border:1px solid var(--bd);background:var(--sf);color:var(--g-blue)}
+.btn:hover{background:var(--g-blue-lt);border-color:var(--g-blue)}
+.hdr-meta{font-size:12px;color:var(--t3);font-family:"Roboto",sans-serif}
+
+/* WRAP */
+.wrap{max-width:1400px;margin:0 auto;padding:0 24px 32px}
+
+/* SUB HEADER */
+.sub-hdr{padding:16px 0 12px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.pill{display:inline-flex;align-items:center;padding:4px 12px;border-radius:16px;font-size:12px;font-weight:500}
+.p-g{background:var(--g-green-lt);color:var(--g-green-dk)}
+.p-r{background:var(--g-red-lt);color:var(--g-red)}
+.p-b{background:var(--g-blue-lt);color:var(--g-blue-dk)}
+.p-p{background:var(--purple-lt);color:var(--purple)}
+.p-y{background:var(--g-yellow-lt);color:var(--amber)}
+
+/* METRIC GRID — 8 columns */
+.mtr-grid{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:10px;margin-bottom:20px}
+.mtr{background:var(--sf);border:1px solid var(--bd);border-radius:var(--rl);padding:14px 16px;box-shadow:var(--sh);transition:box-shadow .2s}
+.mtr:hover{box-shadow:var(--sh-md)}
+.mtr-lbl{font-size:10px;font-weight:500;text-transform:uppercase;letter-spacing:.07em;color:var(--t3);margin-bottom:6px}
+.mtr-val{font-size:26px;font-weight:400;color:var(--t1);line-height:1;font-family:"Google Sans Display",sans-serif}
+.mtr-val.blue{color:var(--g-blue-dk)}.mtr-val.green{color:var(--g-green-dk)}.mtr-val.red{color:var(--g-red)}.mtr-val.orange{color:var(--amber)}.mtr-val.purple{color:var(--purple)}.mtr-val.teal{color:#00796B}
+.mtr-sub{font-size:11px;color:var(--t3);margin-top:5px}
+
+/* INTERVIEW PANEL */
+.int-panel{background:var(--sf);border:1px solid var(--bd);border-radius:var(--rl);padding:16px 20px;margin-bottom:20px;box-shadow:var(--sh)}
+.int-panel-ttl{font-size:13px;font-weight:500;color:var(--t1);margin-bottom:14px;display:flex;align-items:center;gap:8px;font-family:"Google Sans",sans-serif}
+.int-panel-ttl::before{content:"";width:4px;height:16px;background:var(--g-blue);border-radius:2px;flex-shrink:0}
+.int-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.int-group{grid-column:1/-1;display:flex;align-items:center;gap:8px;margin:10px 0 0;padding-bottom:4px;border-bottom:1px solid var(--bd);font-size:12px;font-weight:600;color:var(--t1);text-transform:uppercase;letter-spacing:.4px;font-family:"Google Sans",sans-serif}
+.int-group:first-child{margin-top:0}
+.int-group-n{background:var(--bg);border:1px solid var(--bd);border-radius:10px;padding:0 7px;font-size:11px;color:var(--t3)}
+.int-offer{font-size:11px;color:var(--t2);background:var(--bg);border-left:3px solid var(--g-green);padding:6px 8px;margin:6px 0;line-height:1.5}
+.int-card{border:1px solid var(--bd);border-radius:8px;padding:12px 14px;background:var(--bg);transition:box-shadow .15s}
+.int-card:hover{box-shadow:var(--sh)}
+.int-card.p-hi{border-top:3px solid var(--g-blue)}
+.int-card.p-md{border-top:3px solid var(--g-yellow)}
+.int-card.p-win{border-top:3px solid var(--g-green);background:#F0FBF4}
+.int-card.p-pause{border-top:3px solid var(--g-red);background:#FFF8F8}
+.int-card.p-def{border-top:3px solid var(--bd2)}
+.int-co{font-size:13px;font-weight:500;color:var(--t1);display:flex;justify-content:space-between;align-items:baseline;margin-bottom:2px;font-family:"Google Sans",sans-serif}
+.int-role{font-size:11px;color:var(--t3);margin-bottom:6px;line-height:1.4}
+.int-badge{font-size:11px;font-weight:500;padding:3px 10px;border-radius:12px;display:inline-block;margin-bottom:6px}
+.ib-win{background:var(--g-green-lt);color:var(--g-green-dk)}
+.ib-r1{background:var(--g-blue-lt);color:var(--g-blue-dk)}
+.ib-r2{background:var(--g-yellow-lt);color:var(--amber)}
+.ib-def{background:var(--sf2);color:var(--t3)}
+.ib-hold{background:var(--g-yellow-lt);color:var(--amber)}
+.ib-pause{background:var(--g-red-lt);color:var(--g-red)}
+.ib-new{background:var(--g-blue-lt);color:var(--g-blue-dk)}
+.int-action{font-size:11px;font-weight:500;color:var(--g-blue);margin-bottom:4px}
+.int-action.green{color:var(--g-green-dk)}.int-action.amber{color:var(--amber)}.int-action.red{color:var(--g-red)}
+.int-note{font-size:11px;color:var(--t3);line-height:1.45;margin-bottom:6px}
+.int-rounds{display:flex;gap:4px;flex-wrap:wrap;margin-top:6px}
+.rd{font-size:10px;font-weight:500;padding:2px 8px;border-radius:10px;white-space:nowrap}
+.rd-done{background:var(--g-blue-lt);color:var(--g-blue-dk)}
+.rd-next{background:var(--g-blue);color:#fff}
+.rd-future{background:var(--sf2);color:var(--t3)}
+.rd-advancing{background:var(--g-green-lt);color:var(--g-green-dk)}
+
+/* CHARTS */
+.chart-row{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:12px;margin-bottom:20px}
+.card{background:var(--sf);border:1px solid var(--bd);border-radius:var(--rl);padding:16px 20px;box-shadow:var(--sh)}
+.card-ttl{font-size:13px;font-weight:500;color:var(--t1);margin-bottom:14px;font-family:"Google Sans",sans-serif;display:flex;align-items:center;gap:8px}
+.card-ttl::before{content:"";width:4px;height:16px;border-radius:2px;flex-shrink:0}
+.card-ttl.blue::before{background:var(--g-blue)}
+.card-ttl.green::before{background:var(--g-green)}
+
+/* BAR CHART ROWS */
+.bar-row{display:flex;align-items:center;gap:10px;margin-bottom:7px}
+.bar-lbl{font-size:11px;color:var(--t2);width:160px;flex-shrink:0;text-align:right;font-family:"Roboto",sans-serif}
+.bar-track{flex:1;background:var(--sf2);border-radius:3px;height:8px;overflow:hidden}
+.bar-fill{height:100%;border-radius:3px;transition:width .6s ease}
+.bar-cnt{font-size:11px;color:var(--t3);width:50px;text-align:right;font-family:"Roboto",sans-serif}
+
+/* SOURCE LEGEND */
+.src-legend{display:flex;flex-direction:column;gap:8px}
+.src-row{display:flex;align-items:center;gap:8px}
+.src-dot{width:10px;height:10px;border-radius:50%;flex-shrink:0}
+.src-lbl{font-size:12px;color:var(--t2);flex:1;font-family:"Roboto",sans-serif}
+.src-pct{font-size:12px;font-weight:500;font-family:"Roboto",sans-serif}
+
+/* TIMELINE */
+.tl-card{background:var(--sf);border:1px solid var(--bd);border-radius:var(--rl);padding:16px 20px;box-shadow:var(--sh);margin-bottom:20px}
+.timeline{list-style:none;padding:0}
+.tl-item{display:flex;gap:12px;padding-bottom:16px;position:relative}
+.tl-item:not(:last-child)::before{content:'';position:absolute;left:5px;top:14px;width:1px;bottom:0;background:var(--bd)}
+.tl-dot{width:11px;height:11px;border-radius:50%;border:2px solid var(--g-blue);background:var(--sf);flex-shrink:0;margin-top:4px}
+.tl-dot.green{border-color:var(--g-green)}.tl-dot.amber{border-color:var(--g-yellow)}.tl-dot.red{border-color:var(--g-red)}
+.tl-title{font-size:13px;font-weight:500;color:var(--t1);font-family:"Google Sans",sans-serif}
+.tl-sub{font-size:11px;color:var(--t3);margin-top:2px;font-family:"Roboto",sans-serif}
+
+/* ─────────── DATA TABLE ─────────── */
+.tbl-card{background:var(--sf);border:1px solid var(--bd);border-radius:var(--rl);padding:16px 20px;box-shadow:var(--sh);margin-bottom:20px}
+.tbl-hdr{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-bottom:14px}
+.tbl-title{font-size:13px;font-weight:500;color:var(--t1);display:flex;align-items:center;gap:8px;font-family:"Google Sans",sans-serif}
+.tbl-title::before{content:"";width:4px;height:16px;background:var(--purple);border-radius:2px;flex-shrink:0}
+.tbl-controls{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.tbl-search{height:32px;border:1px solid var(--bd);border-radius:4px;padding:0 10px;font-size:12px;font-family:"Roboto",sans-serif;color:var(--t1);background:var(--sf);outline:none;width:220px}
+.tbl-search:focus{border-color:var(--g-blue)}
+.tbl-select{height:32px;border:1px solid var(--bd);border-radius:4px;padding:0 8px;font-size:12px;font-family:"Roboto",sans-serif;color:var(--t1);background:var(--sf);outline:none;cursor:pointer}
+.tbl-select:focus{border-color:var(--g-blue)}
+.tbl-count{font-size:12px;color:var(--t3);font-family:"Roboto",sans-serif;white-space:nowrap}
+.tbl-wrap{overflow-x:auto;border:1px solid var(--bd);border-radius:6px}
+table{width:100%;border-collapse:collapse;font-family:"Roboto",sans-serif;font-size:12px}
+thead th{background:var(--sf2);color:var(--t2);font-weight:500;font-size:11px;text-transform:uppercase;letter-spacing:.05em;padding:8px 12px;text-align:left;border-bottom:1px solid var(--bd);white-space:nowrap;cursor:pointer;user-select:none}
+thead th:hover{background:var(--bd);color:var(--t1)}
+thead th.sort-asc::after{content:" ▲";color:var(--g-blue)}
+thead th.sort-desc::after{content:" ▼";color:var(--g-blue)}
+tbody tr{border-bottom:1px solid var(--bd)}
+tbody tr:last-child{border-bottom:none}
+tbody tr:hover{background:var(--g-blue-lt)}
+tbody td{padding:7px 12px;color:var(--t2);vertical-align:middle;max-width:240px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+td.td-company{font-weight:500;color:var(--t1);max-width:160px}
+td.td-role{max-width:220px;color:var(--t2)}
+td.td-date{color:var(--t3);white-space:nowrap}
+td.td-loc{color:var(--t3);max-width:100px}
+td.td-src{color:var(--t4);max-width:100px}
+.bucket-badge{display:inline-flex;align-items:center;padding:2px 8px;border-radius:10px;font-size:10px;font-weight:500;white-space:nowrap}
+.bb-offer{background:var(--g-green-lt);color:var(--g-green-dk)}
+.bb-interview{background:var(--g-blue-lt);color:var(--g-blue-dk)}
+.bb-applied{background:var(--purple-lt);color:var(--purple)}
+.bb-declined{background:#f1f3f4;color:#5f6368}
+.bb-rejected{background:var(--g-red-lt);color:var(--g-red)}
+.bb-notapplied{background:var(--sf2);color:var(--t3)}
+.tbl-pager{display:flex;align-items:center;justify-content:space-between;margin-top:12px;flex-wrap:wrap;gap:8px}
+.tbl-pager button{height:28px;padding:0 12px;border:1px solid var(--bd);border-radius:4px;font-size:12px;font-family:"Roboto",sans-serif;background:var(--sf);color:var(--g-blue);cursor:pointer}
+.tbl-pager button:hover{background:var(--g-blue-lt)}
+.tbl-pager button:disabled{color:var(--t4);cursor:default;background:var(--sf2)}
+
+.flt-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:8px;margin-bottom:10px}
+.flt-grid label{display:flex;flex-direction:column;gap:3px;font-size:11px;color:var(--t3);font-family:"Roboto",sans-serif}
+.flt-grid .tbl-search,.flt-grid .tbl-select{width:100%}
+.flt-row{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:12px}
+.chip{height:28px;padding:0 12px;border:1px solid var(--bd);border-radius:14px;font-size:12px;font-family:"Roboto",sans-serif;background:var(--sf);color:var(--t2);cursor:pointer}
+.chip.on{background:var(--g-blue-lt);border-color:var(--g-blue);color:var(--g-blue-dk);font-weight:500}
+.btn-lite{height:28px;padding:0 12px;border:1px solid var(--bd);border-radius:4px;font-size:12px;font-family:"Roboto",sans-serif;background:var(--sf);color:var(--g-blue);cursor:pointer}
+.btn-lite:hover{background:var(--g-blue-lt)}
+.td-age{display:block;font-size:10px;color:var(--t4)}
+.score{display:inline-block;min-width:30px;text-align:center;padding:2px 6px;border-radius:10px;font-size:11px;font-weight:500}
+.sc-hi{background:var(--g-green-lt);color:var(--g-green-dk)}
+.sc-md{background:var(--g-yellow-lt);color:var(--amber)}
+.sc-lo{background:var(--g-red-lt);color:var(--g-red)}
+.sc-na{color:var(--t4)}
+.flt-summary{font-size:12px;color:var(--t3);font-family:"Roboto",sans-serif}
+
+.ofr-panel{background:var(--sf);border:1px solid var(--bd);border-radius:var(--rl);padding:16px 20px;box-shadow:var(--sh);margin-bottom:20px}
+.ofr-ttl{font-size:13px;font-weight:500;color:var(--t1);font-family:"Google Sans",sans-serif;display:flex;align-items:center;gap:8px;margin-bottom:4px}
+.ofr-ttl::before{content:"";width:4px;height:16px;background:var(--g-green);border-radius:2px}
+.ofr-sub{font-size:12px;color:var(--t3);margin-bottom:12px}
+.ofr-wrap{overflow-x:auto}
+.ofr-tbl{width:100%;border-collapse:collapse;font-size:12px;font-family:"Roboto",sans-serif}
+.ofr-tbl th,.ofr-tbl td{padding:7px 10px;border-bottom:1px solid var(--bd);text-align:left;vertical-align:top}
+.ofr-tbl th{background:var(--sf2);font-weight:500;color:var(--t2);white-space:nowrap}
+.ofr-tbl td:first-child{color:var(--t3);white-space:nowrap}
+.ofr-tbl tr.ofr-total td{font-weight:600;color:var(--t1);background:var(--g-green-lt)}
+.ofr-best{color:var(--g-green-dk);font-weight:500}
+.ofr-out{color:var(--t4)}
+.ofr-notes{margin-top:12px;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px}
+.ofr-note{border:1px solid var(--bd);border-radius:6px;padding:10px 12px;font-size:12px;color:var(--t2);line-height:1.5}
+.ofr-note b{color:var(--t1)}
+
+.st-panel{background:var(--sf);border:1px solid var(--bd);border-radius:var(--rl);padding:16px 20px;box-shadow:var(--sh);margin-bottom:20px}
+.st-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px;margin-top:10px}
+.st-box{border:1px solid var(--bd);border-radius:6px;padding:10px 12px;font-size:12px;color:var(--t2);line-height:1.55}
+.st-box h4{margin:0 0 6px;font-size:12px;font-weight:600;color:var(--t1);font-family:"Google Sans",sans-serif;text-transform:uppercase;letter-spacing:.3px}
+.st-box ul{margin:0;padding-left:16px}
+.st-box li{margin-bottom:3px}
+.st-hl{border-color:var(--g-green);background:var(--g-green-lt)}
+.st-due{color:var(--g-red);font-weight:600}
+.tbl-page-info{font-size:12px;color:var(--t3);font-family:"Roboto",sans-serif}
+
+/* FOOTER */
+.footer{text-align:center;font-size:12px;color:var(--t3);padding:16px 0;border-top:1px solid var(--bd);font-family:"Roboto",sans-serif}
+
+/* RESPONSIVE */
+@media(max-width:1200px){.mtr-grid{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:900px){.mtr-grid{grid-template-columns:repeat(4,1fr)}.chart-row{grid-template-columns:1fr}.int-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.mtr-grid{grid-template-columns:repeat(2,1fr)}.int-grid{grid-template-columns:1fr}.tbl-search{width:100%}}
+</style>
+</head>
+<body>
+
+<!-- STICKY HEADER -->
+<div class="hdr">
+  <div class="hdr-left">
+    <div class="g-logo">
+      <div class="g-dot" style="background:#4285F4"></div>
+      <div class="g-dot" style="background:#EA4335"></div>
+      <div class="g-dot" style="background:#FBBC04"></div>
+      <div class="g-dot" style="background:#34A853"></div>
+    </div>
+    <div class="hdr-sep"></div>
+    <div class="hdr-title">Jobs Application Dashboard</div>
+  </div>
+  <div class="hdr-btns">
+    <span class="hdr-meta">Template with sample data</span>
+  </div>
+</div>
+
+<div class="wrap">
+
+<!-- STATUS PILLS -->
+<div class="sub-hdr">
+  <span style="font-size:13px;color:var(--t3);font-weight:400">Sample records &nbsp;</span>
+  <span class="pill p-g">&#9679; Active Interviews</span>
+  <span class="pill p-b">&#9679; Applied</span>
+  <span class="pill p-p">&#9679; Interested</span>
+  <span class="pill p-r">&#9679; Rejected</span>
+  <span class="pill p-y">&#9679; Closed / Expired</span>
+</div>
+
+<!-- METRIC GRID: computed from unique applications (see computeMetrics) -->
+<div class="mtr-grid">
+  <div class="mtr"><div class="mtr-lbl">Applications Submitted</div><div class="mtr-val blue" id="m-apps">&ndash;</div><div class="mtr-sub" id="m-apps-sub">Unique company + role</div></div>
+  <div class="mtr"><div class="mtr-lbl">Awaiting Response</div><div class="mtr-val blue" id="m-await">&ndash;</div><div class="mtr-sub" id="m-await-sub"></div></div>
+  <div class="mtr"><div class="mtr-lbl">Active Pipeline</div><div class="mtr-val orange" id="m-active">&ndash;</div><div class="mtr-sub" id="m-active-sub"></div></div>
+  <div class="mtr"><div class="mtr-lbl">Offers</div><div class="mtr-val green" id="m-offers">&ndash;</div><div class="mtr-sub" id="m-offers-sub"></div></div>
+  <div class="mtr"><div class="mtr-lbl">Rejected by Employer</div><div class="mtr-val red" id="m-rej">&ndash;</div><div class="mtr-sub" id="m-rej-sub"></div></div>
+  <div class="mtr"><div class="mtr-lbl">Response Rate</div><div class="mtr-val purple" id="m-resp">&ndash;</div><div class="mtr-sub" id="m-resp-sub"></div></div>
+  <div class="mtr"><div class="mtr-lbl">Days to Offer</div><div class="mtr-val teal">&ndash;</div><div class="mtr-sub">Set by hand</div></div>
+  <div class="mtr"><div class="mtr-lbl">Accepted Offer</div><div class="mtr-val" style="color:#00796B;font-size:22px">&ndash;</div><div class="mtr-sub">Set by hand</div></div>
+</div>
+
+<!-- STATUS AND NEXT STEPS: sample -->
+<div class="st-panel">
+  <div class="ofr-ttl">Status and Next Steps</div>
+  <div class="st-grid">
+    <div class="st-box st-hl"><h4>Where things stand</h4><ul><li><b>Example Co</b>: AI Strategy Lead &middot; second interview next week</li></ul></div>
+    <div class="st-box"><h4>Next two weeks</h4><ul><li>Prepare the case for Example Co</li></ul></div>
+  </div>
+</div>
+
+<!-- ACTIVE PIPELINE CARDS: sample. Copy one card per live process. -->
+<div class="int-panel">
+  <div class="int-panel-ttl">Active Pipeline &nbsp;<span class="pill p-b" style="font-size:11px">Ordered by likelihood of closing</span></div>
+  <div class="int-grid">
+    <div class="int-group"><span>Second round</span><span class="int-group-n">1</span></div>
+    <div class="int-card p-hi">
+      <div class="int-co">Example Co</div>
+      <div class="int-role">AI Strategy Lead</div>
+      <span class="int-badge ib-r2">Round 2</span>
+      <div class="int-action amber">Next step goes here</div>
+      <div class="int-note">Notes about the role go here. Keep names of interviewers out of this file.</div>
+      <div class="int-rounds"><span class="rd rd-done">R1</span><span class="rd rd-next">R2</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- CHARTS ROW -->
+<div class="chart-row">
+  <div class="card">
+    <div class="card-ttl blue">Application Status Breakdown</div>
+    <div id="status-bars"></div>
+  </div>
+  <div class="card">
+    <div class="card-ttl green">Source Breakdown</div>
+    <div class="src-legend" id="source-legend"></div>
+  </div>
+</div>
+
+<!-- FILTERABLE DATA TABLE -->
+<div class="tbl-card">
+  <div class="tbl-hdr">
+    <div class="tbl-title">Full Application Database</div>
+    <div class="tbl-controls">
+      <span class="tbl-count" id="tbl-count"></span>
+      <button class="btn-lite" onclick="resetFilters()">Reset filters</button>
+      <button class="btn-lite" id="btn-dl" style="display:none" onclick="downloadCSV()">Download filtered CSV</button>
+    </div>
+  </div>
+  <div class="flt-row" id="age-chips">
+    <span class="flt-summary">Latest activity:</span>
+    <button class="chip on" data-age="">All dates</button>
+    <button class="chip" data-age="7">Last 7 days</button>
+    <button class="chip" data-age="14">Last 14 days</button>
+    <button class="chip" data-age="21">Last 21 days</button>
+    <button class="chip" data-age="30">Last 30 days</button>
+    <button class="chip" data-age="old">30+ days old</button>
+    <button class="chip" data-age="none">No date</button>
+  </div>
+  <div class="flt-grid">
+    <label>Company<input class="tbl-search" id="f-company" type="text" placeholder="e.g. OpenAI" oninput="filterTable()"></label>
+    <label>Title<input class="tbl-search" id="f-title" type="text" placeholder="e.g. enablement" oninput="filterTable()"></label>
+    <label>Location<select class="tbl-select" id="f-loc" onchange="filterTable()">
+      <option value="">All locations</option>
+      <option value="nyc">New York City area</option>
+      <option value="remote">Remote</option>
+      <option value="dc">Washington DC area</option>
+      <option value="other">Other listed locations</option>
+      <option value="none">Not listed</option>
+    </select></label>
+    <label>Status<select class="tbl-select" id="f-bucket" onchange="filterTable()">
+      <option value="">All statuses</option>
+      <option value="Accepted">Accepted</option>
+      <option value="Offer">Offer (pending)</option>
+      <option value="Declined">Offer withdrew</option>
+      <option value="Interview">Interview / Active</option>
+      <option value="Applied">Applied</option>
+      <option value="Rejected">Rejected</option>
+      <option value="Not Applied">Not Applied / Sourced</option>
+    </select></label>
+    <label>Source<select class="tbl-select" id="f-source" onchange="filterTable()"><option value="">All sources</option></select></label>
+    <label>From date<input class="tbl-search" id="f-from" type="date" onchange="filterTable()"></label>
+    <label>To date<input class="tbl-search" id="f-to" type="date" onchange="filterTable()"></label>
+    <label>ATS score<select class="tbl-select" id="f-ats" onchange="filterTable()">
+      <option value="">Any</option>
+      <option value="scored">Scored only</option>
+      <option value="70">70 and up</option>
+      <option value="50">50 to 69</option>
+      <option value="0">Under 50</option>
+    </select></label>
+    <label>Interview likelihood<select class="tbl-select" id="f-lik" onchange="filterTable()">
+      <option value="">Any</option>
+      <option value="scored">Scored only</option>
+      <option value="60">60 and up</option>
+      <option value="40">40 to 59</option>
+      <option value="0">Under 40</option>
+    </select></label>
+  </div>
+  <div class="flt-row"><span class="flt-summary" id="flt-summary"></span></div>
+  <div class="tbl-wrap">
+    <table id="main-table">
+      <thead>
+        <tr>
+          <th onclick="sortTable(0)">Date</th>
+          <th onclick="sortTable(1)">Company</th>
+          <th onclick="sortTable(2)">Title</th>
+          <th onclick="sortTable(3)">Status</th>
+          <th onclick="sortTable(4)">Category</th>
+          <th onclick="sortTable(5)">Location</th>
+          <th onclick="sortTable(6)">Source</th>
+          <th onclick="sortTable(7)">ATS</th>
+          <th onclick="sortTable(8)">Likelihood</th>
+        </tr>
+      </thead>
+      <tbody id="tbl-body"></tbody>
+    </table>
+  </div>
+  <div class="tbl-pager">
+    <button id="btn-prev" onclick="changePage(-1)" disabled>&#8592; Prev</button>
+    <span class="tbl-page-info" id="page-info"></span>
+    <button id="btn-next" onclick="changePage(1)">Next &#8594;</button>
+  </div>
+</div>
+
+<!-- TIMELINE: sample -->
+<div class="tl-card">
+  <div style="font-size:13px;font-weight:500;margin-bottom:14px">Key Activity History</div>
+  <ul class="timeline"><li class="tl-item"><div class="tl-dot green"></div><div><div class="tl-title">Example event</div><div class="tl-sub">One line on what happened</div></div></li></ul>
+</div>
+
+<div class="footer">
+  Jobs Application Dashboard &nbsp;&middot;&nbsp; <span id="footer-stats"></span>
+</div>
+
+</div><!-- end .wrap -->
+<script>
+// Status bars and source legend are computed from unique applications in computeMetrics()
+
+// ── Filterable table ──
+const BUCKET_CLS = {
+  'Offer':'bb-offer','Accepted':'bb-offer','Declined':'bb-declined','Interview':'bb-interview',
+  'Applied':'bb-applied','Rejected':'bb-rejected','Not Applied':'bb-notapplied'
+};
+const PAGE_SIZE = 50;
+let allData = [];
+let filtered = [];
+let currentPage = 0;
+let sortCol = 0;
+let sortDir = -1;
+let ageFilter = '';
+
+// Sample rows only. Put your own rows in applications.json next to this file, in the same column order:
+// date, company, role, status, category, location, source, ATS score, interview likelihood
+allData = [["2026-12-20", "Example Co", "AI Strategy Lead", "Interview scheduled", "Interview", "New York", "LinkedIn", 82, 65], ["2026-12-18", "Sample Labs", "AI Enablement Manager", "Application received", "Applied", "Remote", "Indeed", 74, 45], ["2026-12-10", "Demo Group", "Change Management Lead", "Not moving forward", "Rejected", "New York", "Company site", 61, 30], ["2026-12-01", "Placeholder Inc", "Digital Transformation Manager", "Offer accepted", "Accepted", "Remote", "Referral", 88, 80]];
+
+// ── Application-based metrics ──
+// An application = a record whose bucket is Applied, Interview, Offer or Rejected,
+// de-duplicated by company + role and kept at its latest status.
+// AIApply skipped, expired and failed matches are Not Applied and excluded.
+function computeMetrics(){
+  const PRI = {Accepted:5, Declined:4, Offer:4, Interview:3, Rejected:2, Applied:1};
+  const norm = x => (x||'').toLowerCase().replace(/\(.*?\)/g,'').replace(/[^a-z0-9]/g,'');
+  const apps = new Map();
+  allData.forEach(r => {
+    if(!(r[4] in PRI)) return;
+    let role = norm(r[2]);
+    if(!role || role.includes('notstated') || ['roleapplied','rolerejected','seniorrole','role'].includes(role)) role = '?' + (r[0]||'');
+    const k = norm(r[1]) + '|' + role, key = (r[0]||'') + PRI[r[4]];
+    const cur = apps.get(k);
+    if(!cur || key > cur.key) apps.set(k, {key, r});
+  });
+  const list = [...apps.values()].map(v => v.r);
+  const by = b => list.filter(r => r[4] === b);
+  const total = list.length, applied = by('Applied').length, rej = by('Rejected').length;
+  const intv = by('Interview'), acc = by('Accepted').length, dec = by('Declined').length, pend = by('Offer').length, offers = acc + dec + pend;
+  const active = intv.filter(r => { const a = daysAgo(r[0]); return a !== null && a <= 45; }).length;
+  const responded = intv.length + offers;
+  const pct = n => total ? (n / total * 100).toFixed(1) + '%' : '0%';
+  const fmt = n => n.toLocaleString();
+  const set = (id, v) => { const e = document.getElementById(id); if(e) e.innerHTML = v; };
+  const week = list.filter(r => { const a = daysAgo(r[0]); return a !== null && a >= 0 && a <= 7; }).length;
+  set('m-apps', fmt(total)); set('m-apps-sub', 'Unique company + role &middot; ' + fmt(week) + ' in last 7 days');
+  set('m-await', fmt(applied)); set('m-await-sub', pct(applied) + ' of applications &middot; no outcome yet');
+  set('m-active', fmt(active)); set('m-active-sub', 'Interviewing, last 45 days &middot; ' + fmt(intv.length) + ' all-time');
+  set('m-offers', fmt(offers)); set('m-offers-sub', acc + ' accepted &middot; ' + dec + ' withdrew &middot; ' + pend + ' pending');
+  set('m-rej', fmt(rej)); set('m-rej-sub', pct(rej) + ' of applications');
+  set('m-resp', pct(responded)); set('m-resp-sub', fmt(responded) + ' interviews + offers / ' + fmt(total) + ' apps &middot; market 2&ndash;3%');
+  // status bars
+  const statuses = [
+    {label:'Awaiting response', count:applied, color:'#4285F4'},
+    {label:'Rejected by employer', count:rej, color:'#EA4335'},
+    {label:'Interview / Active', count:intv.length, color:'#34A853'},
+    {label:'Offer accepted', count:acc, color:'#137333'},
+    {label:'Offer withdrew', count:dec, color:'#80868B'},
+    {label:'Offer pending', count:pend, color:'#34A853'}];
+  const mx = Math.max(...statuses.map(x => x.count), 1);
+  const barsEl = document.getElementById('status-bars');
+  if(barsEl){ barsEl.innerHTML = ''; statuses.forEach(x => {
+    barsEl.innerHTML += `<div class="bar-row"><div class="bar-lbl">${x.label}</div><div class="bar-track"><div class="bar-fill" style="width:${Math.round(x.count/mx*100)}%;background:${x.color}"></div></div><div class="bar-cnt">${x.count.toLocaleString()}</div></div>`; }); }
+  // source legend
+  const COLORS = ['#4285F4','#7B1FA2','#1967D2','#34A853','#FBBC04','#B06000','#EA4335','#137333','#00796B','#80868B'];
+  const sc = {}; list.forEach(r => { const k = r[6] || 'Unknown'; sc[k] = (sc[k]||0) + 1; });
+  const legEl = document.getElementById('source-legend');
+  if(legEl){ legEl.innerHTML = ''; Object.entries(sc).sort((a,b) => b[1]-a[1]).forEach(([k,c],i) => {
+    const col = COLORS[i % COLORS.length];
+    legEl.innerHTML += `<div class="src-row"><div class="src-dot" style="background:${col}"></div><div class="src-lbl">${esc(k)}</div><div class="src-pct" style="color:${col}">${Math.round(c/total*100)}% <span style="color:#5F6368;font-weight:400">(${c.toLocaleString()})</span></div></div>`; }); }
+  const notSub = allData.filter(r => r[6] === 'AIApply' && r[4] === 'Not Applied').length;
+  set('footer-stats', fmt(total) + ' unique applications &middot; ' + fmt(rej) + ' rejected by employers &middot; ' + fmt(notSub) + ' AIApply matches skipped or not submitted (excluded)');
+}
+
+const TODAY = new Date(); TODAY.setHours(0,0,0,0);
+function daysAgo(d){
+  if(!d) return null;
+  const t = new Date(d + 'T00:00:00');
+  if(isNaN(t)) return null;
+  return Math.round((TODAY - t) / 86400000);
+}
+function locBucket(l){
+  const s = (l||'').toLowerCase().trim();
+  if(!s || s === 'not listed' || s === 'unknown') return 'none';
+  if(/^remote/.test(s)) return 'remote';
+  if(/new york|nyc|manhattan|brooklyn|queens|bronx|hoboken|jersey city|\bny\b/.test(s)) return 'nyc';
+  if(/remote/.test(s)) return 'remote';
+  if(/washington|\bdc\b|arlington|virginia|maryland|bethesda|reston|mclean/.test(s)) return 'dc';
+  return 'other';
+}
+function initSources(){
+  const counts = {};
+  allData.forEach(r => { const s = r[6] || 'Unknown'; counts[s] = (counts[s]||0) + 1; });
+  const sel = document.getElementById('f-source');
+  Object.keys(counts).sort((a,b) => counts[b]-counts[a]).forEach(s => {
+    const o = document.createElement('option'); o.value = s; o.textContent = `${s} (${counts[s].toLocaleString()})`; sel.appendChild(o);
+  });
+}
+document.querySelectorAll('#age-chips .chip').forEach(c => c.addEventListener('click', () => {
+  document.querySelectorAll('#age-chips .chip').forEach(x => x.classList.remove('on'));
+  c.classList.add('on'); ageFilter = c.dataset.age; filterTable();
+}));
+
+function bucketBadge(b){
+  return `<span class="bucket-badge ${BUCKET_CLS[b]||'bb-notapplied'}">${b==='Declined'?'Withdrew':b}</span>`;
+}
+function scoreBadge(v, hi, md){
+  if(v === null || v === undefined) return '<span class="score sc-na">n/a</span>';
+  const c = v >= hi ? 'sc-hi' : v >= md ? 'sc-md' : 'sc-lo';
+  return `<span class="score ${c}">${v}</span>`;
+}
+function esc(s){
+  return (s||'').toString().replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+}
+
+function renderTable(){
+  const tbody = document.getElementById('tbl-body');
+  const start = currentPage * PAGE_SIZE;
+  const end = Math.min(start + PAGE_SIZE, filtered.length);
+  let html = '';
+  for(let i = start; i < end; i++){
+    const r = filtered[i];
+    const a = daysAgo(r[0]);
+    const age = a === null ? '' : `<span class="td-age">${a < 0 ? 'in ' + (-a) + 'd' : a === 0 ? 'today' : a + 'd ago'}</span>`;
+    html += `<tr>
+      <td class="td-date">${r[0]||'No date'}${age}</td>
+      <td class="td-company" title="${esc(r[1])}">${esc(r[1])}</td>
+      <td class="td-role" title="${esc(r[2])}">${esc(r[2])}</td>
+      <td title="${esc(r[3])}">${esc(r[3])}</td>
+      <td>${bucketBadge(r[4])}</td>
+      <td class="td-loc" title="${esc(r[5])}">${esc(r[5])}</td>
+      <td class="td-src" title="${esc(r[6])}">${esc(r[6])}</td>
+      <td>${scoreBadge(r[7], 70, 50)}</td>
+      <td>${scoreBadge(r[8], 60, 40)}</td>
+    </tr>`;
+  }
+  tbody.innerHTML = html;
+  document.getElementById('tbl-count').textContent = filtered.length.toLocaleString() + ' of ' + allData.length.toLocaleString() + ' records';
+  document.getElementById('page-info').textContent =
+    `Page ${currentPage+1} of ${Math.max(1, Math.ceil(filtered.length/PAGE_SIZE))}`;
+  document.getElementById('btn-prev').disabled = currentPage === 0;
+  document.getElementById('btn-next').disabled = end >= filtered.length;
+  const sc = filtered.filter(r => r[7] !== null && r[7] !== undefined);
+  const lk = filtered.filter(r => r[8] !== null && r[8] !== undefined);
+  const avg = (arr, k) => arr.length ? Math.round(arr.reduce((s,r) => s + r[k], 0) / arr.length) : null;
+  const act = filtered.filter(r => r[4] === 'Interview' || r[4] === 'Offer').length;
+  document.getElementById('flt-summary').textContent =
+    `${sc.length.toLocaleString()} scored · avg ATS ${avg(sc,7) ?? 'n/a'} · avg likelihood ${avg(lk,8) ?? 'n/a'} · ${act} interview or offer`;
+  updateSortHeaders();
+}
+
+function matchRange(v, f, bands){
+  if(!f) return true;
+  if(f === 'scored') return v !== null && v !== undefined;
+  if(v === null || v === undefined) return false;
+  const lo = +f; const hi = bands[f];
+  return v >= lo && (hi === undefined || v < hi);
+}
+
+function filterTable(){
+  const qc = document.getElementById('f-company').value.toLowerCase().trim();
+  const qt = document.getElementById('f-title').value.toLowerCase().trim();
+  const loc = document.getElementById('f-loc').value;
+  const bucket = document.getElementById('f-bucket').value;
+  const source = document.getElementById('f-source').value;
+  const from = document.getElementById('f-from').value;
+  const to = document.getElementById('f-to').value;
+  const ats = document.getElementById('f-ats').value;
+  const lik = document.getElementById('f-lik').value;
+  filtered = allData.filter(r => {
+    if(bucket && r[4] !== bucket) return false;
+    if(source && r[6] !== source) return false;
+    if(qc && !(r[1]||'').toLowerCase().includes(qc)) return false;
+    if(qt && !(r[2]||'').toLowerCase().includes(qt)) return false;
+    if(loc && locBucket(r[5]) !== loc) return false;
+    if(from && (!r[0] || r[0] < from)) return false;
+    if(to && (!r[0] || r[0] > to)) return false;
+    if(ageFilter){
+      const a = daysAgo(r[0]);
+      if(ageFilter === 'none'){ if(a !== null) return false; }
+      else if(ageFilter === 'old'){ if(a === null || a <= 30) return false; }
+      else { if(a === null || a < 0 || a > +ageFilter) return false; }
+    }
+    if(!matchRange(r[7], ats, {'50':70, '0':50})) return false;
+    if(!matchRange(r[8], lik, {'40':60, '0':40})) return false;
+    return true;
+  });
+  applySort();
+  currentPage = 0;
+  renderTable();
+}
+
+function resetFilters(){
+  ['f-company','f-title','f-from','f-to'].forEach(id => document.getElementById(id).value = '');
+  ['f-loc','f-bucket','f-source','f-ats','f-lik'].forEach(id => document.getElementById(id).value = '');
+  ageFilter = '';
+  document.querySelectorAll('#age-chips .chip').forEach(x => x.classList.toggle('on', x.dataset.age === ''));
+  sortCol = 0; sortDir = -1;
+  filterTable();
+}
+
+function changePage(d){
+  const maxPage = Math.ceil(filtered.length / PAGE_SIZE) - 1;
+  currentPage = Math.max(0, Math.min(maxPage, currentPage + d));
+  renderTable();
+}
+
+function applySort(){
+  const col = sortCol;
+  filtered.sort((a,b) => {
+    let va = a[col], vb = b[col];
+    if(col >= 7){
+      va = (va === null || va === undefined) ? -1 : va;
+      vb = (vb === null || vb === undefined) ? -1 : vb;
+      return (va - vb) * sortDir;
+    }
+    va = (va||'').toString().toLowerCase(); vb = (vb||'').toString().toLowerCase();
+    if(col === 0){ if(!va && vb) return 1; if(va && !vb) return -1; }
+    return va < vb ? -sortDir : va > vb ? sortDir : 0;
+  });
+}
+
+function sortTable(col){
+  if(sortCol === col){ sortDir *= -1; }
+  else { sortCol = col; sortDir = (col === 0 || col >= 7) ? -1 : 1; }
+  applySort();
+  currentPage = 0;
+  renderTable();
+}
+
+function updateSortHeaders(){
+  document.querySelectorAll('#main-table thead th').forEach((th, i) => {
+    th.className = '';
+    if(i === sortCol) th.className = sortDir === 1 ? 'sort-asc' : 'sort-desc';
+  });
+}
+
+let dlApi = null;
+(async () => {
+  try { dlApi = window.claude && window.claude.use ? await window.claude.use("downloads") : null; } catch(e) { dlApi = null; }
+  const btn = document.getElementById('btn-dl');
+})();
+async function downloadCSV(){
+  const head = ['Date','Company','Title','Status','Category','Location','Source','ATS Score','Interview Likelihood'];
+  const q = v => { const s = (v === null || v === undefined) ? '' : String(v); return /[",\n]/.test(s) ? '"' + s.replace(/"/g,'""') + '"' : s; };
+  const lines = [head.join(',')].concat(filtered.map(r => r.map(q).join(',')));
+  if(dlApi){ try { await dlApi.save({filename: 'job_applications_filtered.csv', data: lines.join('\n')}); } catch(e) {} return; }
+  const url = URL.createObjectURL(new Blob([lines.join('\n')], {type: 'text/csv'}));
+  const link = document.createElement('a'); link.href = url; link.download = 'job_applications_filtered.csv'; link.click();
+  URL.revokeObjectURL(url);
+}
+
+async function start(){
+  try {
+    const r = await fetch('applications.json');
+    if(r.ok) allData = await r.json();
+  } catch(e) { /* opened from disk or no data file: keep the sample rows */ }
+  initSources();
+  filterTable();
+  computeMetrics();
+}
+start();
+</script>
+</body>
+</html>
