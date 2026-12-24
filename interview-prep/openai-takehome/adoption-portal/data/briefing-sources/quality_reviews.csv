@@ -1,0 +1,4 @@
+record_id,source_id,source_version,unit_id,period_start,period_end,updated_at,sample_size,reviewed_items_with_findings,review_method,owner_role,synthetic
+QUAL-001,QUALITY_REVIEWS,1,UNIT-A,2026-10-17,2026-10-23,2026-10-23T15:00:00-04:00,20,4,Non-random convenience sample of completed briefing-support work items; at least one checklist finding per flagged item.,Quality Lead,true
+QUAL-002,QUALITY_REVIEWS,1,UNIT-B,2026-10-17,2026-10-23,2026-10-23T15:00:00-04:00,25,3,Non-random convenience sample of completed briefing-support work items; at least one checklist finding per flagged item.,Quality Lead,true
+QUAL-003,QUALITY_REVIEWS,1,UNIT-C,2026-10-10,2026-10-16,2026-10-16T15:00:00-04:00,30,2,Non-random convenience sample of completed briefing-support work items; at least one checklist finding per flagged item.,Quality Lead,true

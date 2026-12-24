@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+Icon?
+
+# Python / Node environments
+.venv/
+__pycache__/
+node_modules/
+
+# Generated databases, backups, and archives (rebuildable or duplicated)
+*.sqlite
+*.sqlite.bak
+*.bak
+*.tar.gz
+*.zip
+
+# Secrets — never commit
+client_secret*.json
+.env
+.env.*
+*.pem
+*.key
+*.keyfile

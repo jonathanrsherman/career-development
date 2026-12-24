@@ -1,0 +1,87 @@
+{
+  "snapshot_id": "SNAP-fae8095c792d",
+  "pack_version": "1.0.0",
+  "cutoff_at": "2026-10-23T17:00:00-04:00",
+  "synthetic": true,
+  "members": [
+    "ISSUES_AND_ACTIONS:v1:ISS-001",
+    "ISSUES_AND_ACTIONS:v1:ISS-002",
+    "ISSUES_AND_ACTIONS:v1:ISS-003",
+    "OPERATIONAL_METRICS:v1:MET-01-1",
+    "OPERATIONAL_METRICS:v1:MET-01-2",
+    "OPERATIONAL_METRICS:v1:MET-02-1",
+    "OPERATIONAL_METRICS:v1:MET-02-2",
+    "OPERATIONAL_METRICS:v1:MET-03-1",
+    "OPERATIONAL_METRICS:v1:MET-03-2",
+    "QUALITY_REVIEWS:v1:QUAL-001",
+    "QUALITY_REVIEWS:v1:QUAL-002",
+    "QUALITY_REVIEWS:v1:QUAL-003",
+    "OWNERSHIP:v1:OWN-A-1",
+    "OWNERSHIP:v1:OWN-A-2",
+    "OWNERSHIP:v1:OWN-A-3",
+    "OWNERSHIP:v1:OWN-A-4",
+    "OWNERSHIP:v1:OWN-A-5",
+    "OWNERSHIP:v1:OWN-B-1",
+    "OWNERSHIP:v1:OWN-B-2",
+    "OWNERSHIP:v1:OWN-B-3",
+    "OWNERSHIP:v1:OWN-B-4",
+    "OWNERSHIP:v1:OWN-B-5",
+    "OWNERSHIP:v1:OWN-C-1",
+    "OWNERSHIP:v1:OWN-C-2",
+    "OWNERSHIP:v1:OWN-C-3",
+    "OWNERSHIP:v1:OWN-C-4",
+    "OWNERSHIP:v1:OWN-C-5",
+    "OPERATIONS:v1:OPS-001",
+    "OPERATIONS:v1:OPS-002",
+    "OPERATIONS:v1:OPS-003",
+    "OPERATIONS:v1:OPS-004",
+    "OPERATIONS:v1:OPS-005",
+    "OPERATIONS:v1:OPS-006",
+    "OPERATIONS:v1:OPS-007",
+    "TECHNOLOGY:v1:IT-001",
+    "TECHNOLOGY:v1:IT-002",
+    "TECHNOLOGY:v1:IT-003",
+    "TECHNOLOGY:v1:IT-004",
+    "WORKFORCE:v1:WF-001",
+    "WORKFORCE:v1:WF-002",
+    "WORKFORCE:v1:WF-003"
+  ],
+  "source_files": [
+    {
+      "path": "issues_and_actions.csv",
+      "sha256": "3b5b69a29ae2da95924dbbf5be3bfa03ecdc7e8409836d4911ad652f766bdb01"
+    },
+    {
+      "path": "operational_metrics.csv",
+      "sha256": "d27fa84439641f84890bc8576575c6694ec261c750445d44c84e11d102bca3ec"
+    },
+    {
+      "path": "quality_reviews.csv",
+      "sha256": "415c7cb27b8f98814229d3598f02e02020fdb575393b94717254c9143cf95edb"
+    },
+    {
+      "path": "reference/briefing_rules.json",
+      "sha256": "507e30098c5605ad5cf84b7a55851d4885b2b8944e910d4896e51786d8d0440a"
+    },
+    {
+      "path": "reference/metric_dictionary.json",
+      "sha256": "680ad0cf20da4c7e7078be7ad74aa6908caa455c9e8e42744d201931017a612f"
+    },
+    {
+      "path": "reference/ownership.csv",
+      "sha256": "1ada1e84613cc1aa93d2a6786892de393d8ab036c028a7fe45d7aa4f528046ea"
+    },
+    {
+      "path": "updates/operations.md",
+      "sha256": "6f705b567bfd7287786d79ba953588310b74cfeebade5f476f7c954316f9bd14"
+    },
+    {
+      "path": "updates/technology.md",
+      "sha256": "a52c8f1e0cdd72d6f2f99cb1c7b33cc97385d81de423563e7239085d52a5eb33"
+    },
+    {
+      "path": "updates/workforce.md",
+      "sha256": "03bbb5a08f8ab4349270da3620766cd80e0b94f24d2d4b8e95b9960605959483"
+    }
+  ]
+}

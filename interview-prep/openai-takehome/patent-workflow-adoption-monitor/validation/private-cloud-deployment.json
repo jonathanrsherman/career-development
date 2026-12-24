@@ -1,0 +1,9 @@
+{
+  "url": "https://patent-workflow-adoption-monitor.return-recor-9116.chatgpt.site",
+  "project_id": "appgprj_6adbceee96708191b833ac3f24c3071f",
+  "deployment_id": "appgdep_6adbcfdf6da08191b0d1e690599be4a2",
+  "status": "succeeded",
+  "access": "owner-private",
+  "cloud_source": "../patent-monitor-cloud",
+  "parity_cases": 39
+}

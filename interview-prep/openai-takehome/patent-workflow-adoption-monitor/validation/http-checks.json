@@ -1,0 +1,70 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "path": "/api/report",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "path": "/api/export.csv",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "path": "/data/synthetic_adoption.sqlite",
+      "status": 404,
+      "passed": true
+    },
+    {
+      "path": "/data/kpi_checks.json",
+      "status": 404,
+      "passed": true
+    },
+    {
+      "path": "/data-v2/workforce_access.csv",
+      "status": 404,
+      "passed": true
+    },
+    {
+      "path": "/data-v2/synthetic_adoption.sqlite",
+      "status": 404,
+      "passed": true
+    },
+    {
+      "path": "/../analytics.py",
+      "status": 404,
+      "passed": true
+    },
+    {
+      "path": "/%2e%2e/analytics.py",
+      "status": 404,
+      "passed": true
+    },
+    {
+      "path": "/README.md",
+      "status": 404,
+      "passed": true
+    },
+    {
+      "path": "/api/report?dataset=OTHER",
+      "status": 400,
+      "passed": true
+    },
+    {
+      "path": "/api/report?role=examiner",
+      "status": 400,
+      "passed": true
+    },
+    {
+      "path": "/api/report?wave=1&wave=2",
+      "status": 400,
+      "passed": true
+    },
+    {
+      "path": "/assets/fonts/OpenAISans-Regular.woff2",
+      "status": 200,
+      "passed": true
+    }
+  ]
+}

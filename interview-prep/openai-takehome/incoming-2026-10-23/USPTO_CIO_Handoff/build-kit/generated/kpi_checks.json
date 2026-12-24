@@ -1,0 +1,18 @@
+{
+  "synthetic": true,
+  "calculation_version": "1.0.0",
+  "cutoff": "2026-10-23T23:59:00+00:00",
+  "examiners": 300,
+  "applications": 6000,
+  "enabled_license_holders_at_cutoff": 272,
+  "completed_cycles": 2420,
+  "repeat_users_two_observed_weeks_count": 150,
+  "paired_effort_n": 1882,
+  "median_paired_effort_difference_minutes": 5.4,
+  "observed_paired_hours_difference": 197.747,
+  "negative_effort_pairs": 574,
+  "supported_claims_in_sample": 4609,
+  "sampled_claims": 4770,
+  "missed_critical_issues": 16,
+  "note": "Engineering fixture arithmetic only. Counts are not evidence of agency adoption or causal impact. Repeat user count is not a rate without opportunity adjusted denominator."
+}

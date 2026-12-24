@@ -1,0 +1,23 @@
+{
+  "brand": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"mutatedNodeIds\":[\"65:277\",\"65:333\",\"65:257\",\"65:272\",\"65:310\",\"65:328\",\"65:351\"],\"frames\":[{\"id\":\"65:257\",\"name\":\"01 / Identity\",\"width\":1440,\"height\":1000,\"x\":100,\"y\":100},{\"id\":\"65:272\",\"name\":\"02 / Color\",\"width\":1440,\"height\":1031,\"x\":1640,\"y\":100},{\"id\":\"65:310\",\"name\":\"03 / Typography\",\"width\":1440,\"height\":1105,\"x\":100,\"y\":1271},{\"id\":\"65:328\",\"name\":\"04 / Presentation structure\",\"width\":1440,\"height\":1000,\"x\":1640,\"y\":1271},{\"id\":\"65:351\",\"name\":\"05 / Logo reference and usage\",\"width\":1440,\"height\":1150.6103515625,\"x\":100,\"y\":2516}],\"counts\":{\"FRAME\":26,\"TEXT\":61,\"RECTANGLE\":16,\"VECTOR\":11},\"fonts\":[\"Inter\"],\"images\":[]}"
+      }
+    ]
+  },
+  "workflow": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"mutatedNodeIds\":[\"212:12\",\"212:85\",\"212:105\",\"212:131\",\"212:148\",\"212:151\",\"212:154\",\"212:157\",\"212:160\",\"212:163\",\"212:7\",\"212:46\",\"212:65\",\"212:80\",\"212:100\",\"212:123\",\"212:143\",\"212:171\"],\"frames\":[{\"id\":\"212:7\",\"name\":\"01 / Workflow map\",\"width\":1440,\"height\":1099,\"x\":100,\"y\":100},{\"id\":\"212:46\",\"name\":\"02 / Fictional input pack\",\"width\":1440,\"height\":1080,\"x\":1640,\"y\":100},{\"id\":\"212:65\",\"name\":\"03 / Prompt and output contract\",\"width\":1440,\"height\":1000,\"x\":100,\"y\":1339},{\"id\":\"212:80\",\"name\":\"04 / Sponsor storyboard — slide 1\",\"width\":1440,\"height\":1000,\"x\":1640,\"y\":1339},{\"id\":\"212:100\",\"name\":\"05 / Sponsor storyboard — slide 2\",\"width\":1440,\"height\":1057,\"x\":100,\"y\":2479},{\"id\":\"212:123\",\"name\":\"06 / Sponsor storyboard — slide 3\",\"width\":1440,\"height\":1000,\"x\":1640,\"y\":2479},{\"id\":\"212:143\",\"name\":\"07 / Workshop facilitation plan\",\"width\":1440,\"height\":1083,\"x\":100,\"y\":3676},{\"id\":\"212:171\",\"name\":\"08 / Research and assumptions\",\"width\":1440,\"height\":1000,\"x\":1640,\"y\":3676}],\"counts\":{\"FRAME\":49,\"TEXT\":116,\"RECTANGLE\":16},\"fonts\":[\"Inter\"],\"images\":[]}"
+      }
+    ]
+  },
+  "brandPage": "61:245",
+  "workflowPage": "208:212",
+  "startedUTC": "2026-10-22T16:13:46Z",
+  "checkedUTC": "2026-10-22T17:34:27Z",
+  "status": "Visually verified after row-sizing fixes; native editable nodes; Inter fallback disclosed"
+}

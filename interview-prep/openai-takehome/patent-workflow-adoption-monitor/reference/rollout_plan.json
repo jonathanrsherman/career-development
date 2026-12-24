@@ -1,0 +1,13 @@
+{
+  "version": "2.0.0",
+  "employees": 14000,
+  "contractors_total": 2000,
+  "contractors_in_scope": 1000,
+  "total_access_target": 15000,
+  "workflow_pilot_examiners": 300,
+  "workflow_pilot_applications": 6000,
+  "staffing_basis": "User-provided planning assumptions, not verified headcounts",
+  "role_allocation_basis": "300 workflow pilot examiners; remaining employee roles unspecified with monitoring, evaluation and analytics access. Contractor permissions are role-scoped; no patent decision authority implied.",
+  "group_allocation_basis": "30 pilot examiners per group is an illustrative allocation, not actual Technology Center staffing.",
+  "source": "https://www.uspto.gov/about-us/organizational-offices/office-commissioner-patents"
+}

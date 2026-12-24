@@ -1,0 +1,276 @@
+{
+  "version": "1.0.0",
+  "status": "proposed for owner validation",
+  "default_timezone": "America/New_York",
+  "event_storage_timezone": "UTC",
+  "synthetic_fixture_only": true,
+  "global_rules": [
+    "Filter dataset before aggregating",
+    "Resolve historical memberships and assignments at event time",
+    "Deduplicate source event IDs",
+    "Do not count local setup drafts as executed connections",
+    "Do not claim causality from adoption association",
+    "Do not average unit medians or unweighted percentages",
+    "Keep normal external waiting separate from internal blockage",
+    "Show quality and unresolved episodes beside speed",
+    "Use explicit denominator and missingness rules"
+  ],
+  "metrics": [
+    {
+      "id": "rollout_reach",
+      "name": "Rollout reach",
+      "definition": "Invited eligible examiners divided by all eligible examiners at cutoff",
+      "interpretation_and_owner": "Include uninvited users in the gap; operations owner",
+      "required_display": [
+        "window",
+        "cutoff",
+        "sample_or_denominator",
+        "provenance",
+        "missingness",
+        "freshness",
+        "metric_version"
+      ],
+      "null_policy": "Unknown stays null; zero is observed zero; denominator zero returns null, not zero percent."
+    },
+    {
+      "id": "access_readiness",
+      "name": "Access readiness",
+      "definition": "Eligible examiners with active enabled seat and approved access divided by eligible examiners",
+      "interpretation_and_owner": "Access is not adoption; IAM and license owner",
+      "required_display": [
+        "window",
+        "cutoff",
+        "sample_or_denominator",
+        "provenance",
+        "missingness",
+        "freshness",
+        "metric_version"
+      ],
+      "null_policy": "Unknown stays null; zero is observed zero; denominator zero returns null, not zero percent."
+    },
+    {
+      "id": "meaningful_weekly_adoption",
+      "name": "Meaningful weekly adoption",
+      "definition": "Eligible enabled examiners completing at least one human reviewed cycle in the week divided by eligible enabled examiners with a review opportunity",
+      "interpretation_and_owner": "Show denominator exclusions and opportunity coverage; operations owner",
+      "required_display": [
+        "window",
+        "cutoff",
+        "sample_or_denominator",
+        "provenance",
+        "missingness",
+        "freshness",
+        "metric_version"
+      ],
+      "null_policy": "Unknown stays null; zero is observed zero; denominator zero returns null, not zero percent."
+    },
+    {
+      "id": "repeat_use",
+      "name": "Repeat use",
+      "definition": "Enabled eligible examiners with completed reviewed cycles in two distinct weeks divided by enabled eligible examiners with at least two observed opportunity weeks",
+      "interpretation_and_owner": "Do not treat multiple clicks in one session as habit",
+      "required_display": [
+        "window",
+        "cutoff",
+        "sample_or_denominator",
+        "provenance",
+        "missingness",
+        "freshness",
+        "metric_version"
+      ],
+      "null_policy": "Unknown stays null; zero is observed zero; denominator zero returns null, not zero percent."
+    },
+    {
+      "id": "competency_readiness",
+      "name": "Competency readiness",
+      "definition": "Observed passes on source tracing and uncertainty tasks divided by assessed participants",
+      "interpretation_and_owner": "Show assessed coverage of invited cohort; training owner",
+      "required_display": [
+        "window",
+        "cutoff",
+        "sample_or_denominator",
+        "provenance",
+        "missingness",
+        "freshness",
+        "metric_version"
+      ],
+      "null_policy": "Unknown stays null; zero is observed zero; denominator zero returns null, not zero percent."
+    },
+    {
+      "id": "preparation_and_review_effort",
+      "name": "Preparation and review effort",
+      "definition": "Median total active preparation plus source verification, correction and review minutes for comparable completed tasks",
+      "interpretation_and_owner": "Report condition, distribution, sample size and source; evaluator",
+      "required_display": [
+        "window",
+        "cutoff",
+        "sample_or_denominator",
+        "provenance",
+        "missingness",
+        "freshness",
+        "metric_version"
+      ],
+      "null_policy": "Unknown stays null; zero is observed zero; denominator zero returns null, not zero percent."
+    },
+    {
+      "id": "paired_effort_difference",
+      "name": "Paired effort difference",
+      "definition": "Median of baseline minutes minus workflow minutes within each valid task pair",
+      "interpretation_and_owner": "Positive is less effort; never subtract aggregate medians and call it a paired effect",
+      "required_display": [
+        "window",
+        "cutoff",
+        "sample_or_denominator",
+        "provenance",
+        "missingness",
+        "freshness",
+        "metric_version"
+      ],
+      "null_policy": "Unknown stays null; zero is observed zero; denominator zero returns null, not zero percent."
+    },
+    {
+      "id": "time_recovered",
+      "name": "Time recovered",
+      "definition": "Sum of observed paired minute differences divided by 60 for included nonoverlapping task scopes",
+      "interpretation_and_owner": "May be negative; no extrapolation to all applications or salary savings",
+      "required_display": [
+        "window",
+        "cutoff",
+        "sample_or_denominator",
+        "provenance",
+        "missingness",
+        "freshness",
+        "metric_version"
+      ],
+      "null_policy": "Unknown stays null; zero is observed zero; denominator zero returns null, not zero percent."
+    },
+    {
+      "id": "resolution_time",
+      "name": "Resolution time",
+      "definition": "Median episode duration from verified finding opening to reported addressed, with evidence verified resolution shown separately",
+      "interpretation_and_owner": "Show unresolved count, age bands, reopen rate and censoring; operations owner",
+      "required_display": [
+        "window",
+        "cutoff",
+        "sample_or_denominator",
+        "provenance",
+        "missingness",
+        "freshness",
+        "metric_version"
+      ],
+      "null_policy": "Unknown stays null; zero is observed zero; denominator zero returns null, not zero percent."
+    },
+    {
+      "id": "quality",
+      "name": "Quality",
+      "definition": "Independently sampled supported material claims divided by sampled material claims, plus missed critical issue and correction counts",
+      "interpretation_and_owner": "Sampling plan, reviewer method and denominator required; quality owner",
+      "required_display": [
+        "window",
+        "cutoff",
+        "sample_or_denominator",
+        "provenance",
+        "missingness",
+        "freshness",
+        "metric_version"
+      ],
+      "null_policy": "Unknown stays null; zero is observed zero; denominator zero returns null, not zero percent."
+    },
+    {
+      "id": "data_exposure",
+      "name": "Data exposure",
+      "definition": "Confirmed unauthorized disclosure incidents, near misses, severity and containment time",
+      "interpretation_and_owner": "Counts are not rates without covered activity denominator; security owner",
+      "required_display": [
+        "window",
+        "cutoff",
+        "sample_or_denominator",
+        "provenance",
+        "missingness",
+        "freshness",
+        "metric_version"
+      ],
+      "null_policy": "Unknown stays null; zero is observed zero; denominator zero returns null, not zero percent."
+    },
+    {
+      "id": "governance_satisfaction",
+      "name": "Governance satisfaction",
+      "definition": "Positive clarity and usability responses divided by valid respondents, plus response rate",
+      "interpretation_and_owner": "Sentiment does not demonstrate compliance; enablement owner",
+      "required_display": [
+        "window",
+        "cutoff",
+        "sample_or_denominator",
+        "provenance",
+        "missingness",
+        "freshness",
+        "metric_version"
+      ],
+      "null_policy": "Unknown stays null; zero is observed zero; denominator zero returns null, not zero percent."
+    },
+    {
+      "id": "token_and_step_differences",
+      "name": "Token and step differences",
+      "definition": "Paired baseline minus workflow counts only when comparable actual counters exist",
+      "interpretation_and_owner": "Show telemetry coverage; fewer tokens are not necessarily better quality",
+      "required_display": [
+        "window",
+        "cutoff",
+        "sample_or_denominator",
+        "provenance",
+        "missingness",
+        "freshness",
+        "metric_version"
+      ],
+      "null_policy": "Unknown stays null; zero is observed zero; denominator zero returns null, not zero percent."
+    },
+    {
+      "id": "manual_effort_and_automation",
+      "name": "Manual effort and automation",
+      "definition": "Paired manual minutes and count of instrumented automated steps by task",
+      "interpretation_and_owner": "Avoid counting a proposed automatic step as executed; engineering owner",
+      "required_display": [
+        "window",
+        "cutoff",
+        "sample_or_denominator",
+        "provenance",
+        "missingness",
+        "freshness",
+        "metric_version"
+      ],
+      "null_policy": "Unknown stays null; zero is observed zero; denominator zero returns null, not zero percent."
+    },
+    {
+      "id": "cost_per_completed_cycle",
+      "name": "Cost per completed cycle",
+      "definition": "Attributable model, tool and allocated platform cost divided by completed cycles in the same window",
+      "interpretation_and_owner": "Include failed and retried work in numerator; separate license allocation assumptions",
+      "required_display": [
+        "window",
+        "cutoff",
+        "sample_or_denominator",
+        "provenance",
+        "missingness",
+        "freshness",
+        "metric_version"
+      ],
+      "null_policy": "Unknown stays null; zero is observed zero; denominator zero returns null, not zero percent."
+    },
+    {
+      "id": "operational_transition_time",
+      "name": "Operational transition time",
+      "definition": "Authoritative next stage event minus authoritative readiness or stage entry event, per defined interval",
+      "interpretation_and_owner": "Separate internal processing, external waiting and end to end application pendency",
+      "required_display": [
+        "window",
+        "cutoff",
+        "sample_or_denominator",
+        "provenance",
+        "missingness",
+        "freshness",
+        "metric_version"
+      ],
+      "null_policy": "Unknown stays null; zero is observed zero; denominator zero returns null, not zero percent."
+    }
+  ]
+}

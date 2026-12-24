@@ -1,0 +1,4 @@
+interface:
+  display_name: "Jonathan's Job Application Customizer"
+  short_description: "Tailor three original templates to any job opportunity"
+  default_prompt: "Use $job-opportunity-customizer to tailor my cover letter and both resume versions to this job opportunity."

@@ -1,0 +1,4 @@
+id,dataset_id,gate_day,owner_role,status,decision_at,evidence_refs,conditions
+SYN-USPTO-ROLLOUT-V1:GATE:30,SYN-USPTO-ROLLOUT-V1,30,proposed CIO sponsor,conditional,2026-08-24T14:00:00+00:00,"[""synthetic_quality_reviews"", ""synthetic_incidents"", ""synthetic_training""]",Synthetic gate fixture. Requires authorized owners to review evidence; no real approval granted.
+SYN-USPTO-ROLLOUT-V1:GATE:60,SYN-USPTO-ROLLOUT-V1,60,proposed CIO sponsor,revise,2026-09-23T14:00:00+00:00,"[""synthetic_quality_reviews"", ""synthetic_incidents"", ""synthetic_training""]",Synthetic gate fixture. Requires authorized owners to review evidence; no real approval granted.
+SYN-USPTO-ROLLOUT-V1:GATE:90,SYN-USPTO-ROLLOUT-V1,90,proposed CIO sponsor,pause_affected_use,2026-10-23T14:00:00+00:00,"[""synthetic_quality_reviews"", ""synthetic_incidents"", ""synthetic_training""]",Synthetic gate fixture. Requires authorized owners to review evidence; no real approval granted.

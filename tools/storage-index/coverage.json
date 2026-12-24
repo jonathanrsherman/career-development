@@ -1,0 +1,66 @@
+{
+  "built_at": "2026-10-11T13:58:21.354964+00:00",
+  "snapshot": "2026-10-10",
+  "scope": "Filename, path and metadata only; no file contents.",
+  "sources": {
+    "dropbox": {
+      "counts": {
+        "folder": 63204,
+        "file": 278696
+      },
+      "input": "/Users/jonathanrsherman/Documents/Drive Map 2026-10-10/Inventory_dropbox.tsv",
+      "sha256": "fcaa952ec99c54eef75ac0659eb12c845db029cf86c5c1e5c1e352eb0b1cc89a"
+    },
+    "gdrive": {
+      "counts": {
+        "folder": 14217,
+        "file": 144372
+      },
+      "input": "/Users/jonathanrsherman/Documents/Drive Map 2026-10-10/Inventory_gdrive.tsv",
+      "sha256": "516ffaccbce7b9fad84b653c8ca7ab434d845ca906c430583132c8922eaaf88b"
+    },
+    "gdrive_shared": {
+      "counts": {
+        "file": 159,
+        "folder": 3
+      },
+      "input": "/Users/jonathanrsherman/Documents/Drive Map 2026-10-10/Inventory_gdrive_shared.tsv",
+      "sha256": "5c9f28784d093383b07c3deb0d6aab69c669faa0d6a15c23b4cc2b3d013a47a3"
+    },
+    "github": {
+      "counts": {
+        "file": 116,
+        "folder": 7
+      },
+      "input": "gh CLI",
+      "crawled_at": "2026-10-11T13:58:17.553506+00:00"
+    },
+    "icloud": {
+      "counts": {
+        "file": 301,
+        "folder": 23
+      },
+      "input": "/Users/jonathanrsherman/Library/Mobile Documents/com~apple~CloudDocs",
+      "crawled_at": "2026-10-11T13:58:17.129249+00:00"
+    },
+    "local": {
+      "counts": {
+        "file": 35136,
+        "folder": 8491
+      },
+      "input": "/Users/jonathanrsherman",
+      "crawled_at": "2026-10-11T13:58:17.135602+00:00"
+    },
+    "onedrive": {
+      "counts": {
+        "file": 45,
+        "folder": 7
+      },
+      "input": "/Users/jonathanrsherman/Library/CloudStorage/OneDrive-Personal",
+      "crawled_at": "2026-10-11T13:58:17.134305+00:00"
+    }
+  },
+  "limitations": "# Drive Map \u2014 2026-10-10\n\nRead-only inventory of every connected storage location, built to support rebuilding resumes, cover letters and applications.\n\n## Files\n- `Career_Documents_Index.csv` \u2014 4,588 unique career documents across all sources (duplicates collapsed; `Copies` / `Found in` show where else each lives). Sorted newest first. Excludes applicant r\u00e9sum\u00e9s received by Return Records, Return Records financials, and code.\n- `Inventory_<source>.tsv` \u2014 full file/folder listing per source (type, path, size, modified).\n\n## Coverage\n| Source | Files | Folders | Notes |\n|---|---|---|---|\n| Google Drive | 144,387 | 14,217 | Complete for owned files; ~8% of paths still show `[?]/` (non-career). \"Shared with me\" partial (~150 items; connector paging bug). |\n| Dropbox | 278,700 | 63,204 | Crawl stopped at a usage limit inside an old iPhoto library. Not crawled: Camera Uploads, Adobe Lightroom (Back-Up), Movies, Engine Library, rekordbox, most of File requests (photographer uploads), My Mac (Desktop/Documents/Downloads, 2020), EPK/EPK. Vault is empty. Career search over all of Dropbox found nothing outside crawled folders. |\n| Local Mac | 35,119 | 8,448 | Home folder minus Library, Applications, aws-cli, hidden files, .git/node_modules. |\n| iCloud Drive | 301 | 23 | Complete. |\n| OneDrive (Personal) | 45 | 7 | Complete as synced. |\n| GitHub | 115 | \u2014 | 8 repos on jonathanrshermanthreadai. Thread-AI-Benefits-Helper is empty at HEAD; files recoverable from the 2026-08-03 commit. |\n\nNote: Dropbox \"Modified\" dates of 2023-07-17 are the date old backups were uploaded, not when the documents were written (most are 2011\u20132019).\n",
+  "total_records": 544777,
+  "integrity_check": "ok"
+}

@@ -1,0 +1,296 @@
+id,userId,day,date,team,workflow,caseId,baselineMinutes,draftMinutes,reviewMinutes,correctionMinutes,status,unsupportedFinalClaims,criticalIssueCovered,sourceCheckComplete,reviewerId,simulatedApiCost
+SYN-TASK-0001,SYN-USER-001,22,2026-11-16,Patent operations,Leadership briefing,SYN-PAT-0001,72,35,13,6,Approved,0,True,True,SYN-REVIEWER-01,0.081
+SYN-TASK-0002,SYN-USER-002,22,2026-11-16,Trademark operations,Leadership briefing,SYN-PAT-0002,47,27,15,2,Approved,0,True,True,SYN-REVIEWER-01,0.069
+SYN-TASK-0003,SYN-USER-003,22,2026-11-16,Policy & business services,Leadership briefing,SYN-PAT-0003,73,21,11,10,Approved,0,True,True,SYN-REVIEWER-01,0.117
+SYN-TASK-0004,SYN-USER-004,22,2026-11-16,Patent operations,Leadership briefing,SYN-PAT-0004,71,32,9,9,Rejected,2,False,False,SYN-REVIEWER-01,0.139
+SYN-TASK-0005,SYN-USER-005,22,2026-11-16,Trademark operations,Leadership briefing,SYN-PAT-0005,51,27,15,4,Approved,0,True,True,SYN-REVIEWER-01,0.04
+SYN-TASK-0006,SYN-USER-006,22,2026-11-16,Policy & business services,Leadership briefing,SYN-PAT-0006,51,16,14,7,Approved,0,True,True,SYN-REVIEWER-01,0.122
+SYN-TASK-0007,SYN-USER-007,22,2026-11-16,Patent operations,Leadership briefing,SYN-PAT-0007,60,16,15,8,Approved,0,True,True,SYN-REVIEWER-01,0.121
+SYN-TASK-0008,SYN-USER-009,22,2026-11-16,Policy & business services,Leadership briefing,SYN-PAT-0008,49,33,18,6,Approved,0,True,True,SYN-REVIEWER-01,0.027
+SYN-TASK-0009,SYN-USER-010,22,2026-11-16,Patent operations,Leadership briefing,SYN-PAT-0009,78,21,17,10,Approved,0,True,True,SYN-REVIEWER-01,0.113
+SYN-TASK-0010,SYN-USER-002,29,2026-11-23,Trademark operations,Leadership briefing,SYN-PAT-0010,81,29,10,6,Approved,0,True,True,SYN-REVIEWER-01,0.054
+SYN-TASK-0011,SYN-USER-003,29,2026-11-23,Policy & business services,Leadership briefing,SYN-PAT-0011,84,19,8,5,Approved,0,True,True,SYN-REVIEWER-01,0.105
+SYN-TASK-0012,SYN-USER-004,29,2026-11-23,Patent operations,Leadership briefing,SYN-PAT-0012,66,16,9,8,Approved,0,True,True,SYN-REVIEWER-01,0.1
+SYN-TASK-0013,SYN-USER-005,29,2026-11-23,Trademark operations,Leadership briefing,SYN-PAT-0013,82,34,15,4,Approved,0,True,True,SYN-REVIEWER-01,0.138
+SYN-TASK-0014,SYN-USER-007,29,2026-11-23,Patent operations,Leadership briefing,SYN-PAT-0014,63,30,13,9,Approved,0,True,True,SYN-REVIEWER-01,0.047
+SYN-TASK-0015,SYN-USER-008,29,2026-11-23,Trademark operations,Leadership briefing,SYN-PAT-0015,56,19,15,8,Approved,0,True,True,SYN-REVIEWER-01,0.069
+SYN-TASK-0016,SYN-USER-010,29,2026-11-23,Patent operations,Leadership briefing,SYN-PAT-0016,47,25,17,5,Approved,0,True,True,SYN-REVIEWER-01,0.051
+SYN-TASK-0017,SYN-USER-001,36,2026-11-30,Patent operations,Leadership briefing,SYN-PAT-0017,48,29,10,8,Approved,0,True,True,SYN-REVIEWER-01,0.099
+SYN-TASK-0018,SYN-USER-003,36,2026-11-30,Policy & business services,Leadership briefing,SYN-PAT-0018,58,30,19,6,Rejected,1,False,False,SYN-REVIEWER-01,0.077
+SYN-TASK-0019,SYN-USER-004,36,2026-11-30,Patent operations,Leadership briefing,SYN-PAT-0019,45,26,13,8,Approved,0,True,True,SYN-REVIEWER-01,0.14
+SYN-TASK-0020,SYN-USER-005,36,2026-11-30,Trademark operations,Leadership briefing,SYN-PAT-0020,79,18,8,10,Approved,0,True,True,SYN-REVIEWER-01,0.093
+SYN-TASK-0021,SYN-USER-006,36,2026-11-30,Policy & business services,Leadership briefing,SYN-PAT-0021,48,19,13,6,Approved,0,True,True,SYN-REVIEWER-01,0.083
+SYN-TASK-0022,SYN-USER-007,36,2026-11-30,Patent operations,Leadership briefing,SYN-PAT-0022,84,23,11,7,Needs review,0,False,False,SYN-REVIEWER-01,0.105
+SYN-TASK-0023,SYN-USER-008,36,2026-11-30,Trademark operations,Leadership briefing,SYN-PAT-0023,51,29,10,3,Approved,0,True,True,SYN-REVIEWER-01,0.069
+SYN-TASK-0024,SYN-USER-010,36,2026-11-30,Patent operations,Leadership briefing,SYN-PAT-0024,70,16,16,2,Rejected,2,False,False,SYN-REVIEWER-01,0.055
+SYN-TASK-0025,SYN-USER-001,43,2026-12-07,Patent operations,Leadership briefing,SYN-PAT-0025,52,18,19,7,Approved,0,True,True,SYN-REVIEWER-01,0.06
+SYN-TASK-0026,SYN-USER-002,43,2026-12-07,Trademark operations,Leadership briefing,SYN-PAT-0026,58,30,12,5,Approved,0,True,True,SYN-REVIEWER-01,0.043
+SYN-TASK-0027,SYN-USER-003,43,2026-12-07,Policy & business services,Leadership briefing,SYN-PAT-0027,55,17,18,7,Approved,0,True,True,SYN-REVIEWER-01,0.12
+SYN-TASK-0028,SYN-USER-007,43,2026-12-07,Patent operations,Leadership briefing,SYN-PAT-0028,66,34,19,8,Approved,0,True,True,SYN-REVIEWER-01,0.062
+SYN-TASK-0029,SYN-USER-009,43,2026-12-07,Policy & business services,Leadership briefing,SYN-PAT-0029,74,29,19,3,Approved,0,True,True,SYN-REVIEWER-01,0.136
+SYN-TASK-0030,SYN-USER-010,43,2026-12-07,Patent operations,Leadership briefing,SYN-PAT-0030,56,19,9,11,Approved,0,True,True,SYN-REVIEWER-01,0.108
+SYN-TASK-0031,SYN-USER-012,43,2026-12-07,Policy & business services,Leadership briefing,SYN-PAT-0031,48,34,14,6,Approved,0,True,True,SYN-REVIEWER-01,0.055
+SYN-TASK-0032,SYN-USER-017,43,2026-12-07,Trademark operations,Leadership briefing,SYN-PAT-0032,76,21,8,5,Needs review,0,False,False,SYN-REVIEWER-01,0.073
+SYN-TASK-0033,SYN-USER-023,43,2026-12-07,Trademark operations,Leadership briefing,SYN-PAT-0033,46,32,11,8,Approved,0,True,True,SYN-REVIEWER-01,0.045
+SYN-TASK-0034,SYN-USER-025,43,2026-12-07,Patent operations,Leadership briefing,SYN-PAT-0034,60,20,9,9,Approved,0,True,True,SYN-REVIEWER-01,0.139
+SYN-TASK-0035,SYN-USER-027,43,2026-12-07,Policy & business services,Leadership briefing,SYN-PAT-0035,85,19,19,12,Approved,0,True,True,SYN-REVIEWER-01,0.042
+SYN-TASK-0036,SYN-USER-001,50,2026-12-14,Patent operations,Leadership briefing,SYN-PAT-0036,55,27,17,10,Approved,0,True,True,SYN-REVIEWER-01,0.075
+SYN-TASK-0037,SYN-USER-002,50,2026-12-14,Trademark operations,Leadership briefing,SYN-PAT-0037,53,29,15,4,Approved,0,True,True,SYN-REVIEWER-01,0.121
+SYN-TASK-0038,SYN-USER-003,50,2026-12-14,Policy & business services,Leadership briefing,SYN-PAT-0038,64,28,9,7,Approved,0,True,True,SYN-REVIEWER-01,0.097
+SYN-TASK-0039,SYN-USER-004,50,2026-12-14,Patent operations,Leadership briefing,SYN-PAT-0039,58,34,15,6,Approved,0,True,True,SYN-REVIEWER-01,0.083
+SYN-TASK-0040,SYN-USER-005,50,2026-12-14,Trademark operations,Leadership briefing,SYN-PAT-0040,62,20,19,4,Approved,0,True,True,SYN-REVIEWER-01,0.087
+SYN-TASK-0041,SYN-USER-006,50,2026-12-14,Policy & business services,Leadership briefing,SYN-PAT-0041,45,26,15,5,Approved,0,True,True,SYN-REVIEWER-01,0.111
+SYN-TASK-0042,SYN-USER-008,50,2026-12-14,Trademark operations,Leadership briefing,SYN-PAT-0042,61,19,18,7,Approved,0,True,True,SYN-REVIEWER-01,0.025
+SYN-TASK-0043,SYN-USER-009,50,2026-12-14,Policy & business services,Leadership briefing,SYN-PAT-0043,54,27,10,8,Approved,0,True,True,SYN-REVIEWER-01,0.078
+SYN-TASK-0044,SYN-USER-012,50,2026-12-14,Policy & business services,Leadership briefing,SYN-PAT-0044,59,18,19,4,Approved,0,True,True,SYN-REVIEWER-01,0.056
+SYN-TASK-0045,SYN-USER-013,50,2026-12-14,Patent operations,Leadership briefing,SYN-PAT-0045,49,30,13,7,Needs review,0,False,False,SYN-REVIEWER-01,0.117
+SYN-TASK-0046,SYN-USER-015,50,2026-12-14,Policy & business services,Leadership briefing,SYN-PAT-0046,73,17,17,9,Approved,0,True,True,SYN-REVIEWER-01,0.028
+SYN-TASK-0047,SYN-USER-016,50,2026-12-14,Patent operations,Leadership briefing,SYN-PAT-0047,56,29,18,5,Approved,0,True,True,SYN-REVIEWER-01,0.109
+SYN-TASK-0048,SYN-USER-017,50,2026-12-14,Trademark operations,Leadership briefing,SYN-PAT-0048,62,18,11,5,Approved,0,True,True,SYN-REVIEWER-01,0.037
+SYN-TASK-0049,SYN-USER-019,50,2026-12-14,Patent operations,Leadership briefing,SYN-PAT-0049,45,31,13,4,Needs review,0,False,False,SYN-REVIEWER-01,0.05
+SYN-TASK-0050,SYN-USER-020,50,2026-12-14,Trademark operations,Leadership briefing,SYN-PAT-0050,57,29,19,12,Approved,0,True,True,SYN-REVIEWER-01,0.11
+SYN-TASK-0051,SYN-USER-021,50,2026-12-14,Policy & business services,Leadership briefing,SYN-PAT-0051,67,23,16,12,Needs review,0,False,False,SYN-REVIEWER-01,0.111
+SYN-TASK-0052,SYN-USER-022,50,2026-12-14,Patent operations,Leadership briefing,SYN-PAT-0052,47,20,16,10,Approved,0,True,True,SYN-REVIEWER-01,0.038
+SYN-TASK-0053,SYN-USER-025,50,2026-12-14,Patent operations,Leadership briefing,SYN-PAT-0053,56,19,11,5,Approved,0,True,True,SYN-REVIEWER-01,0.044
+SYN-TASK-0054,SYN-USER-026,50,2026-12-14,Trademark operations,Leadership briefing,SYN-PAT-0054,61,31,18,2,Approved,0,True,True,SYN-REVIEWER-01,0.032
+SYN-TASK-0055,SYN-USER-027,50,2026-12-14,Policy & business services,Leadership briefing,SYN-PAT-0055,68,28,19,8,Approved,0,True,True,SYN-REVIEWER-01,0.02
+SYN-TASK-0056,SYN-USER-029,50,2026-12-14,Trademark operations,Leadership briefing,SYN-PAT-0056,81,17,19,10,Approved,0,True,True,SYN-REVIEWER-01,0.025
+SYN-TASK-0057,SYN-USER-030,50,2026-12-14,Policy & business services,Leadership briefing,SYN-PAT-0057,50,19,10,9,Rejected,1,False,False,SYN-REVIEWER-01,0.091
+SYN-TASK-0058,SYN-USER-002,57,2026-12-21,Trademark operations,Leadership briefing,SYN-PAT-0058,46,23,8,9,Approved,0,True,True,SYN-REVIEWER-01,0.068
+SYN-TASK-0059,SYN-USER-003,57,2026-12-21,Policy & business services,Leadership briefing,SYN-PAT-0059,46,30,9,7,Approved,0,True,True,SYN-REVIEWER-01,0.069
+SYN-TASK-0060,SYN-USER-004,57,2026-12-21,Patent operations,Leadership briefing,SYN-PAT-0060,64,20,17,12,Approved,0,True,True,SYN-REVIEWER-01,0.066
+SYN-TASK-0061,SYN-USER-005,57,2026-12-21,Trademark operations,Leadership briefing,SYN-PAT-0061,49,31,10,7,Approved,0,True,True,SYN-REVIEWER-01,0.133
+SYN-TASK-0062,SYN-USER-006,57,2026-12-21,Policy & business services,Leadership briefing,SYN-PAT-0062,82,34,8,5,Approved,0,True,True,SYN-REVIEWER-01,0.104
+SYN-TASK-0063,SYN-USER-007,57,2026-12-21,Patent operations,Leadership briefing,SYN-PAT-0063,63,32,18,12,Approved,0,True,True,SYN-REVIEWER-01,0.033
+SYN-TASK-0064,SYN-USER-009,57,2026-12-21,Policy & business services,Leadership briefing,SYN-PAT-0064,63,21,10,12,Rejected,1,False,False,SYN-REVIEWER-01,0.024
+SYN-TASK-0065,SYN-USER-010,57,2026-12-21,Patent operations,Leadership briefing,SYN-PAT-0065,76,26,17,2,Approved,0,True,True,SYN-REVIEWER-01,0.043
+SYN-TASK-0066,SYN-USER-011,57,2026-12-21,Trademark operations,Leadership briefing,SYN-PAT-0066,85,25,16,8,Approved,0,True,True,SYN-REVIEWER-01,0.021
+SYN-TASK-0067,SYN-USER-012,57,2026-12-21,Policy & business services,Leadership briefing,SYN-PAT-0067,82,35,13,3,Approved,0,True,True,SYN-REVIEWER-01,0.085
+SYN-TASK-0068,SYN-USER-013,57,2026-12-21,Patent operations,Leadership briefing,SYN-PAT-0068,62,33,16,8,Approved,0,True,True,SYN-REVIEWER-01,0.076
+SYN-TASK-0069,SYN-USER-014,57,2026-12-21,Trademark operations,Leadership briefing,SYN-PAT-0069,56,29,18,4,Approved,0,True,True,SYN-REVIEWER-01,0.129
+SYN-TASK-0070,SYN-USER-015,57,2026-12-21,Policy & business services,Leadership briefing,SYN-PAT-0070,57,21,16,9,Needs review,0,False,False,SYN-REVIEWER-01,0.033
+SYN-TASK-0071,SYN-USER-016,57,2026-12-21,Patent operations,Leadership briefing,SYN-PAT-0071,46,31,17,12,Approved,0,True,True,SYN-REVIEWER-01,0.042
+SYN-TASK-0072,SYN-USER-018,57,2026-12-21,Policy & business services,Leadership briefing,SYN-PAT-0072,60,30,11,11,Approved,0,True,True,SYN-REVIEWER-01,0.122
+SYN-TASK-0073,SYN-USER-019,57,2026-12-21,Patent operations,Leadership briefing,SYN-PAT-0073,57,32,18,2,Approved,0,True,True,SYN-REVIEWER-01,0.044
+SYN-TASK-0074,SYN-USER-020,57,2026-12-21,Trademark operations,Leadership briefing,SYN-PAT-0074,56,29,13,11,Approved,0,True,True,SYN-REVIEWER-01,0.026
+SYN-TASK-0075,SYN-USER-021,57,2026-12-21,Policy & business services,Leadership briefing,SYN-PAT-0075,81,22,17,5,Approved,0,True,True,SYN-REVIEWER-01,0.111
+SYN-TASK-0076,SYN-USER-022,57,2026-12-21,Patent operations,Leadership briefing,SYN-PAT-0076,45,26,11,5,Approved,0,True,True,SYN-REVIEWER-01,0.104
+SYN-TASK-0077,SYN-USER-023,57,2026-12-21,Trademark operations,Leadership briefing,SYN-PAT-0077,79,17,9,9,Approved,0,True,True,SYN-REVIEWER-01,0.125
+SYN-TASK-0078,SYN-USER-025,57,2026-12-21,Patent operations,Leadership briefing,SYN-PAT-0078,45,25,17,10,Approved,0,True,True,SYN-REVIEWER-01,0.111
+SYN-TASK-0079,SYN-USER-026,57,2026-12-21,Trademark operations,Leadership briefing,SYN-PAT-0079,46,20,17,4,Needs review,0,False,False,SYN-REVIEWER-01,0.054
+SYN-TASK-0080,SYN-USER-027,57,2026-12-21,Policy & business services,Leadership briefing,SYN-PAT-0080,60,25,9,12,Approved,0,True,True,SYN-REVIEWER-01,0.02
+SYN-TASK-0081,SYN-USER-028,57,2026-12-21,Patent operations,Leadership briefing,SYN-PAT-0081,81,31,14,6,Approved,0,True,True,SYN-REVIEWER-01,0.038
+SYN-TASK-0082,SYN-USER-029,57,2026-12-21,Trademark operations,Leadership briefing,SYN-PAT-0082,54,20,14,9,Approved,0,True,True,SYN-REVIEWER-01,0.105
+SYN-TASK-0083,SYN-USER-030,57,2026-12-21,Policy & business services,Leadership briefing,SYN-PAT-0083,62,32,11,10,Approved,0,True,True,SYN-REVIEWER-01,0.065
+SYN-TASK-0084,SYN-USER-001,64,2026-12-28,Patent operations,Leadership briefing,SYN-PAT-0084,70,25,10,4,Needs review,0,False,False,SYN-REVIEWER-01,0.115
+SYN-TASK-0085,SYN-USER-002,64,2026-12-28,Trademark operations,Leadership briefing,SYN-PAT-0085,72,26,17,4,Approved,0,True,True,SYN-REVIEWER-01,0.032
+SYN-TASK-0086,SYN-USER-003,64,2026-12-28,Policy & business services,Leadership briefing,SYN-PAT-0086,64,18,11,3,Needs review,0,False,False,SYN-REVIEWER-01,0.07
+SYN-TASK-0087,SYN-USER-004,64,2026-12-28,Patent operations,Leadership briefing,SYN-PAT-0087,50,27,18,5,Approved,0,True,True,SYN-REVIEWER-01,0.068
+SYN-TASK-0088,SYN-USER-005,64,2026-12-28,Trademark operations,Leadership briefing,SYN-PAT-0088,58,16,9,5,Approved,0,True,True,SYN-REVIEWER-01,0.117
+SYN-TASK-0089,SYN-USER-006,64,2026-12-28,Policy & business services,Leadership briefing,SYN-PAT-0089,63,17,10,7,Approved,0,True,True,SYN-REVIEWER-01,0.077
+SYN-TASK-0090,SYN-USER-007,64,2026-12-28,Patent operations,Leadership briefing,SYN-PAT-0090,65,22,16,2,Approved,0,True,True,SYN-REVIEWER-01,0.128
+SYN-TASK-0091,SYN-USER-008,64,2026-12-28,Trademark operations,Leadership briefing,SYN-PAT-0091,81,24,8,12,Approved,0,True,True,SYN-REVIEWER-01,0.052
+SYN-TASK-0092,SYN-USER-009,64,2026-12-28,Policy & business services,Leadership briefing,SYN-PAT-0092,61,25,9,3,Approved,0,True,True,SYN-REVIEWER-01,0.061
+SYN-TASK-0093,SYN-USER-010,64,2026-12-28,Patent operations,Leadership briefing,SYN-PAT-0093,67,22,8,10,Approved,0,True,True,SYN-REVIEWER-01,0.12
+SYN-TASK-0094,SYN-USER-011,64,2026-12-28,Trademark operations,Leadership briefing,SYN-PAT-0094,53,28,10,10,Approved,0,True,True,SYN-REVIEWER-01,0.042
+SYN-TASK-0095,SYN-USER-012,64,2026-12-28,Policy & business services,Leadership briefing,SYN-PAT-0095,46,26,15,6,Approved,0,True,True,SYN-REVIEWER-01,0.07
+SYN-TASK-0096,SYN-USER-013,64,2026-12-28,Patent operations,Leadership briefing,SYN-PAT-0096,63,20,13,10,Approved,0,True,True,SYN-REVIEWER-01,0.029
+SYN-TASK-0097,SYN-USER-014,64,2026-12-28,Trademark operations,Leadership briefing,SYN-PAT-0097,49,34,14,5,Approved,0,True,True,SYN-REVIEWER-01,0.101
+SYN-TASK-0098,SYN-USER-016,64,2026-12-28,Patent operations,Leadership briefing,SYN-PAT-0098,71,19,12,4,Approved,0,True,True,SYN-REVIEWER-01,0.086
+SYN-TASK-0099,SYN-USER-017,64,2026-12-28,Trademark operations,Leadership briefing,SYN-PAT-0099,80,31,16,3,Approved,0,True,True,SYN-REVIEWER-01,0.123
+SYN-TASK-0100,SYN-USER-018,64,2026-12-28,Policy & business services,Leadership briefing,SYN-PAT-0100,61,20,17,5,Approved,0,True,True,SYN-REVIEWER-01,0.136
+SYN-TASK-0101,SYN-USER-019,64,2026-12-28,Patent operations,Leadership briefing,SYN-PAT-0101,50,20,17,11,Needs review,0,False,False,SYN-REVIEWER-01,0.104
+SYN-TASK-0102,SYN-USER-020,64,2026-12-28,Trademark operations,Leadership briefing,SYN-PAT-0102,49,29,14,2,Rejected,1,False,False,SYN-REVIEWER-01,0.056
+SYN-TASK-0103,SYN-USER-022,64,2026-12-28,Patent operations,Leadership briefing,SYN-PAT-0103,70,23,14,6,Approved,0,True,True,SYN-REVIEWER-01,0.061
+SYN-TASK-0104,SYN-USER-023,64,2026-12-28,Trademark operations,Leadership briefing,SYN-PAT-0104,69,23,15,5,Approved,0,True,True,SYN-REVIEWER-01,0.136
+SYN-TASK-0105,SYN-USER-024,64,2026-12-28,Policy & business services,Leadership briefing,SYN-PAT-0105,58,35,11,6,Approved,0,True,True,SYN-REVIEWER-01,0.107
+SYN-TASK-0106,SYN-USER-025,64,2026-12-28,Patent operations,Leadership briefing,SYN-PAT-0106,70,22,14,2,Approved,0,True,True,SYN-REVIEWER-01,0.084
+SYN-TASK-0107,SYN-USER-026,64,2026-12-28,Trademark operations,Leadership briefing,SYN-PAT-0107,74,26,15,6,Approved,0,True,True,SYN-REVIEWER-01,0.027
+SYN-TASK-0108,SYN-USER-027,64,2026-12-28,Policy & business services,Leadership briefing,SYN-PAT-0108,73,23,19,6,Approved,0,True,True,SYN-REVIEWER-01,0.034
+SYN-TASK-0109,SYN-USER-028,64,2026-12-28,Patent operations,Leadership briefing,SYN-PAT-0109,67,27,16,7,Approved,0,True,True,SYN-REVIEWER-01,0.047
+SYN-TASK-0110,SYN-USER-029,64,2026-12-28,Trademark operations,Leadership briefing,SYN-PAT-0110,49,16,19,10,Approved,0,True,True,SYN-REVIEWER-01,0.071
+SYN-TASK-0111,SYN-USER-030,64,2026-12-28,Policy & business services,Leadership briefing,SYN-PAT-0111,72,22,14,4,Rejected,1,False,False,SYN-REVIEWER-01,0.117
+SYN-TASK-0112,SYN-USER-001,71,2027-01-04,Patent operations,Leadership briefing,SYN-PAT-0112,46,28,19,7,Approved,0,True,True,SYN-REVIEWER-01,0.067
+SYN-TASK-0113,SYN-USER-002,71,2027-01-04,Trademark operations,Leadership briefing,SYN-PAT-0113,70,33,16,12,Approved,0,True,True,SYN-REVIEWER-01,0.066
+SYN-TASK-0114,SYN-USER-003,71,2027-01-04,Policy & business services,Leadership briefing,SYN-PAT-0114,76,16,19,4,Rejected,2,False,False,SYN-REVIEWER-01,0.048
+SYN-TASK-0115,SYN-USER-004,71,2027-01-04,Patent operations,Leadership briefing,SYN-PAT-0115,67,27,8,7,Needs review,0,False,False,SYN-REVIEWER-01,0.072
+SYN-TASK-0116,SYN-USER-005,71,2027-01-04,Trademark operations,Leadership briefing,SYN-PAT-0116,80,32,12,11,Rejected,2,False,False,SYN-REVIEWER-01,0.043
+SYN-TASK-0117,SYN-USER-007,71,2027-01-04,Patent operations,Leadership briefing,SYN-PAT-0117,58,19,15,2,Needs review,0,False,False,SYN-REVIEWER-01,0.126
+SYN-TASK-0118,SYN-USER-008,71,2027-01-04,Trademark operations,Leadership briefing,SYN-PAT-0118,46,27,8,8,Approved,0,True,True,SYN-REVIEWER-01,0.093
+SYN-TASK-0119,SYN-USER-009,71,2027-01-04,Policy & business services,Leadership briefing,SYN-PAT-0119,45,16,12,9,Approved,0,True,True,SYN-REVIEWER-01,0.037
+SYN-TASK-0120,SYN-USER-010,71,2027-01-04,Patent operations,Leadership briefing,SYN-PAT-0120,68,18,11,3,Rejected,1,False,False,SYN-REVIEWER-01,0.1
+SYN-TASK-0121,SYN-USER-011,71,2027-01-04,Trademark operations,Leadership briefing,SYN-PAT-0001,70,17,18,10,Needs review,0,False,False,SYN-REVIEWER-01,0.024
+SYN-TASK-0122,SYN-USER-012,71,2027-01-04,Policy & business services,Leadership briefing,SYN-PAT-0002,67,32,17,4,Rejected,2,False,False,SYN-REVIEWER-01,0.06
+SYN-TASK-0123,SYN-USER-016,71,2027-01-04,Patent operations,Leadership briefing,SYN-PAT-0003,49,16,15,9,Approved,0,True,True,SYN-REVIEWER-01,0.053
+SYN-TASK-0124,SYN-USER-017,71,2027-01-04,Trademark operations,Leadership briefing,SYN-PAT-0004,84,28,13,11,Approved,0,True,True,SYN-REVIEWER-01,0.126
+SYN-TASK-0125,SYN-USER-018,71,2027-01-04,Policy & business services,Leadership briefing,SYN-PAT-0005,63,31,16,2,Approved,0,True,True,SYN-REVIEWER-01,0.126
+SYN-TASK-0126,SYN-USER-019,71,2027-01-04,Patent operations,Leadership briefing,SYN-PAT-0006,49,18,12,3,Approved,0,True,True,SYN-REVIEWER-01,0.023
+SYN-TASK-0127,SYN-USER-020,71,2027-01-04,Trademark operations,Leadership briefing,SYN-PAT-0007,62,30,16,5,Approved,0,True,True,SYN-REVIEWER-01,0.04
+SYN-TASK-0128,SYN-USER-021,71,2027-01-04,Policy & business services,Leadership briefing,SYN-PAT-0008,75,20,15,9,Needs review,0,False,False,SYN-REVIEWER-01,0.054
+SYN-TASK-0129,SYN-USER-022,71,2027-01-04,Patent operations,Leadership briefing,SYN-PAT-0009,66,27,17,3,Needs review,0,False,False,SYN-REVIEWER-01,0.132
+SYN-TASK-0130,SYN-USER-024,71,2027-01-04,Policy & business services,Leadership briefing,SYN-PAT-0010,80,27,16,12,Approved,0,True,True,SYN-REVIEWER-01,0.101
+SYN-TASK-0131,SYN-USER-025,71,2027-01-04,Patent operations,Leadership briefing,SYN-PAT-0011,45,32,13,2,Approved,0,True,True,SYN-REVIEWER-01,0.135
+SYN-TASK-0132,SYN-USER-026,71,2027-01-04,Trademark operations,Leadership briefing,SYN-PAT-0012,78,28,16,6,Approved,0,True,True,SYN-REVIEWER-01,0.09
+SYN-TASK-0133,SYN-USER-027,71,2027-01-04,Policy & business services,Leadership briefing,SYN-PAT-0013,67,21,14,8,Approved,0,True,True,SYN-REVIEWER-01,0.046
+SYN-TASK-0134,SYN-USER-028,71,2027-01-04,Patent operations,Leadership briefing,SYN-PAT-0014,66,25,9,5,Approved,0,True,True,SYN-REVIEWER-01,0.088
+SYN-TASK-0135,SYN-USER-030,71,2027-01-04,Policy & business services,Leadership briefing,SYN-PAT-0015,74,28,12,3,Approved,0,True,True,SYN-REVIEWER-01,0.052
+SYN-TASK-0136,SYN-USER-041,71,2027-01-04,Trademark operations,Leadership briefing,SYN-PAT-0016,69,30,9,9,Needs review,0,False,False,SYN-REVIEWER-01,0.044
+SYN-TASK-0137,SYN-USER-044,71,2027-01-04,Trademark operations,Leadership briefing,SYN-PAT-0017,56,32,12,4,Approved,0,True,True,SYN-REVIEWER-01,0.085
+SYN-TASK-0138,SYN-USER-001,78,2027-01-11,Patent operations,Leadership briefing,SYN-PAT-0018,66,35,19,5,Needs review,0,False,False,SYN-REVIEWER-01,0.086
+SYN-TASK-0139,SYN-USER-002,78,2027-01-11,Trademark operations,Leadership briefing,SYN-PAT-0019,80,18,19,8,Approved,0,True,True,SYN-REVIEWER-01,0.091
+SYN-TASK-0140,SYN-USER-003,78,2027-01-11,Policy & business services,Leadership briefing,SYN-PAT-0020,61,34,11,3,Approved,0,True,True,SYN-REVIEWER-01,0.137
+SYN-TASK-0141,SYN-USER-004,78,2027-01-11,Patent operations,Leadership briefing,SYN-PAT-0021,71,18,17,3,Approved,0,True,True,SYN-REVIEWER-01,0.104
+SYN-TASK-0142,SYN-USER-005,78,2027-01-11,Trademark operations,Leadership briefing,SYN-PAT-0022,59,20,15,10,Approved,0,True,True,SYN-REVIEWER-01,0.038
+SYN-TASK-0143,SYN-USER-006,78,2027-01-11,Policy & business services,Leadership briefing,SYN-PAT-0023,57,24,10,6,Approved,0,True,True,SYN-REVIEWER-01,0.051
+SYN-TASK-0144,SYN-USER-007,78,2027-01-11,Patent operations,Leadership briefing,SYN-PAT-0024,51,20,9,5,Needs review,0,False,False,SYN-REVIEWER-01,0.061
+SYN-TASK-0145,SYN-USER-008,78,2027-01-11,Trademark operations,Leadership briefing,SYN-PAT-0025,58,17,15,11,Approved,0,True,True,SYN-REVIEWER-01,0.084
+SYN-TASK-0146,SYN-USER-009,78,2027-01-11,Policy & business services,Leadership briefing,SYN-PAT-0026,66,29,16,7,Approved,0,True,True,SYN-REVIEWER-01,0.061
+SYN-TASK-0147,SYN-USER-011,78,2027-01-11,Trademark operations,Leadership briefing,SYN-PAT-0027,64,22,11,2,Approved,0,True,True,SYN-REVIEWER-01,0.079
+SYN-TASK-0148,SYN-USER-012,78,2027-01-11,Policy & business services,Leadership briefing,SYN-PAT-0028,63,20,13,2,Approved,0,True,True,SYN-REVIEWER-01,0.029
+SYN-TASK-0149,SYN-USER-013,78,2027-01-11,Patent operations,Leadership briefing,SYN-PAT-0029,55,26,18,6,Needs review,0,False,False,SYN-REVIEWER-01,0.138
+SYN-TASK-0150,SYN-USER-014,78,2027-01-11,Trademark operations,Leadership briefing,SYN-PAT-0030,67,20,19,12,Approved,0,True,True,SYN-REVIEWER-01,0.131
+SYN-TASK-0151,SYN-USER-015,78,2027-01-11,Policy & business services,Leadership briefing,SYN-PAT-0031,70,21,12,4,Approved,0,True,True,SYN-REVIEWER-01,0.082
+SYN-TASK-0152,SYN-USER-016,78,2027-01-11,Patent operations,Leadership briefing,SYN-PAT-0032,58,16,16,12,Approved,0,True,True,SYN-REVIEWER-01,0.073
+SYN-TASK-0153,SYN-USER-017,78,2027-01-11,Trademark operations,Leadership briefing,SYN-PAT-0033,81,21,14,8,Approved,0,True,True,SYN-REVIEWER-01,0.065
+SYN-TASK-0154,SYN-USER-018,78,2027-01-11,Policy & business services,Leadership briefing,SYN-PAT-0034,51,23,17,6,Approved,0,True,True,SYN-REVIEWER-01,0.111
+SYN-TASK-0155,SYN-USER-019,78,2027-01-11,Patent operations,Leadership briefing,SYN-PAT-0035,66,27,16,11,Needs review,0,False,False,SYN-REVIEWER-01,0.084
+SYN-TASK-0156,SYN-USER-020,78,2027-01-11,Trademark operations,Leadership briefing,SYN-PAT-0036,50,23,12,12,Needs review,0,False,False,SYN-REVIEWER-01,0.044
+SYN-TASK-0157,SYN-USER-021,78,2027-01-11,Policy & business services,Leadership briefing,SYN-PAT-0037,79,20,10,5,Rejected,1,False,False,SYN-REVIEWER-01,0.086
+SYN-TASK-0158,SYN-USER-022,78,2027-01-11,Patent operations,Leadership briefing,SYN-PAT-0038,80,30,13,2,Approved,0,True,True,SYN-REVIEWER-01,0.093
+SYN-TASK-0159,SYN-USER-023,78,2027-01-11,Trademark operations,Leadership briefing,SYN-PAT-0039,48,28,14,6,Approved,0,True,True,SYN-REVIEWER-01,0.103
+SYN-TASK-0160,SYN-USER-024,78,2027-01-11,Policy & business services,Leadership briefing,SYN-PAT-0040,50,16,14,12,Rejected,2,False,False,SYN-REVIEWER-01,0.033
+SYN-TASK-0161,SYN-USER-025,78,2027-01-11,Patent operations,Leadership briefing,SYN-PAT-0041,81,30,16,2,Approved,0,True,True,SYN-REVIEWER-01,0.106
+SYN-TASK-0162,SYN-USER-027,78,2027-01-11,Policy & business services,Leadership briefing,SYN-PAT-0042,70,28,10,5,Approved,0,True,True,SYN-REVIEWER-01,0.069
+SYN-TASK-0163,SYN-USER-028,78,2027-01-11,Patent operations,Leadership briefing,SYN-PAT-0043,81,35,18,4,Approved,0,True,True,SYN-REVIEWER-01,0.029
+SYN-TASK-0164,SYN-USER-029,78,2027-01-11,Trademark operations,Leadership briefing,SYN-PAT-0044,72,30,13,7,Approved,0,True,True,SYN-REVIEWER-01,0.073
+SYN-TASK-0165,SYN-USER-030,78,2027-01-11,Policy & business services,Leadership briefing,SYN-PAT-0045,67,34,14,6,Approved,0,True,True,SYN-REVIEWER-01,0.045
+SYN-TASK-0166,SYN-USER-032,78,2027-01-11,Trademark operations,Leadership briefing,SYN-PAT-0046,60,19,17,3,Approved,0,True,True,SYN-REVIEWER-01,0.076
+SYN-TASK-0167,SYN-USER-033,78,2027-01-11,Policy & business services,Leadership briefing,SYN-PAT-0047,64,22,16,2,Approved,0,True,True,SYN-REVIEWER-01,0.025
+SYN-TASK-0168,SYN-USER-034,78,2027-01-11,Patent operations,Leadership briefing,SYN-PAT-0048,53,17,9,10,Approved,0,True,True,SYN-REVIEWER-01,0.063
+SYN-TASK-0169,SYN-USER-036,78,2027-01-11,Policy & business services,Leadership briefing,SYN-PAT-0049,65,23,12,6,Approved,0,True,True,SYN-REVIEWER-01,0.028
+SYN-TASK-0170,SYN-USER-037,78,2027-01-11,Patent operations,Leadership briefing,SYN-PAT-0050,85,35,8,12,Rejected,1,False,False,SYN-REVIEWER-01,0.039
+SYN-TASK-0171,SYN-USER-039,78,2027-01-11,Policy & business services,Leadership briefing,SYN-PAT-0051,51,29,18,3,Needs review,0,False,False,SYN-REVIEWER-01,0.13
+SYN-TASK-0172,SYN-USER-040,78,2027-01-11,Patent operations,Leadership briefing,SYN-PAT-0052,81,19,12,12,Approved,0,True,True,SYN-REVIEWER-01,0.022
+SYN-TASK-0173,SYN-USER-041,78,2027-01-11,Trademark operations,Leadership briefing,SYN-PAT-0053,68,35,12,8,Approved,0,True,True,SYN-REVIEWER-01,0.094
+SYN-TASK-0174,SYN-USER-043,78,2027-01-11,Patent operations,Leadership briefing,SYN-PAT-0054,74,22,9,7,Needs review,0,False,False,SYN-REVIEWER-01,0.077
+SYN-TASK-0175,SYN-USER-046,78,2027-01-11,Patent operations,Leadership briefing,SYN-PAT-0055,67,16,18,5,Approved,0,True,True,SYN-REVIEWER-01,0.118
+SYN-TASK-0176,SYN-USER-047,78,2027-01-11,Trademark operations,Leadership briefing,SYN-PAT-0056,54,21,19,3,Rejected,2,False,False,SYN-REVIEWER-01,0.115
+SYN-TASK-0177,SYN-USER-048,78,2027-01-11,Policy & business services,Leadership briefing,SYN-PAT-0057,57,23,11,2,Approved,0,True,True,SYN-REVIEWER-01,0.042
+SYN-TASK-0178,SYN-USER-049,78,2027-01-11,Patent operations,Leadership briefing,SYN-PAT-0058,69,21,19,4,Rejected,2,False,False,SYN-REVIEWER-01,0.107
+SYN-TASK-0179,SYN-USER-050,78,2027-01-11,Trademark operations,Leadership briefing,SYN-PAT-0059,75,28,16,7,Approved,0,True,True,SYN-REVIEWER-01,0.109
+SYN-TASK-0180,SYN-USER-051,78,2027-01-11,Policy & business services,Leadership briefing,SYN-PAT-0060,55,33,10,6,Rejected,1,False,False,SYN-REVIEWER-01,0.087
+SYN-TASK-0181,SYN-USER-053,78,2027-01-11,Trademark operations,Leadership briefing,SYN-PAT-0061,57,26,12,5,Approved,0,True,True,SYN-REVIEWER-01,0.022
+SYN-TASK-0182,SYN-USER-054,78,2027-01-11,Policy & business services,Leadership briefing,SYN-PAT-0062,83,16,19,2,Approved,0,True,True,SYN-REVIEWER-01,0.034
+SYN-TASK-0183,SYN-USER-055,78,2027-01-11,Patent operations,Leadership briefing,SYN-PAT-0063,68,17,12,10,Approved,0,True,True,SYN-REVIEWER-01,0.078
+SYN-TASK-0184,SYN-USER-056,78,2027-01-11,Trademark operations,Leadership briefing,SYN-PAT-0064,76,22,9,4,Approved,0,True,True,SYN-REVIEWER-01,0.063
+SYN-TASK-0185,SYN-USER-057,78,2027-01-11,Policy & business services,Leadership briefing,SYN-PAT-0065,63,25,12,12,Approved,0,True,True,SYN-REVIEWER-01,0.092
+SYN-TASK-0186,SYN-USER-058,78,2027-01-11,Patent operations,Leadership briefing,SYN-PAT-0066,63,23,12,8,Approved,0,True,True,SYN-REVIEWER-01,0.079
+SYN-TASK-0187,SYN-USER-059,78,2027-01-11,Trademark operations,Leadership briefing,SYN-PAT-0067,59,32,13,4,Approved,0,True,True,SYN-REVIEWER-01,0.033
+SYN-TASK-0188,SYN-USER-060,78,2027-01-11,Policy & business services,Leadership briefing,SYN-PAT-0068,80,22,8,4,Approved,0,True,True,SYN-REVIEWER-01,0.049
+SYN-TASK-0189,SYN-USER-001,85,2027-01-18,Patent operations,Leadership briefing,SYN-PAT-0069,78,22,14,10,Approved,0,True,True,SYN-REVIEWER-01,0.136
+SYN-TASK-0190,SYN-USER-002,85,2027-01-18,Trademark operations,Leadership briefing,SYN-PAT-0070,79,26,16,9,Approved,0,True,True,SYN-REVIEWER-01,0.133
+SYN-TASK-0191,SYN-USER-003,85,2027-01-18,Policy & business services,Leadership briefing,SYN-PAT-0071,71,34,11,3,Approved,0,True,True,SYN-REVIEWER-01,0.035
+SYN-TASK-0192,SYN-USER-004,85,2027-01-18,Patent operations,Leadership briefing,SYN-PAT-0072,70,19,11,8,Approved,0,True,True,SYN-REVIEWER-01,0.135
+SYN-TASK-0193,SYN-USER-005,85,2027-01-18,Trademark operations,Leadership briefing,SYN-PAT-0073,49,25,17,2,Approved,0,True,True,SYN-REVIEWER-01,0.117
+SYN-TASK-0194,SYN-USER-007,85,2027-01-18,Patent operations,Leadership briefing,SYN-PAT-0074,49,25,8,4,Approved,0,True,True,SYN-REVIEWER-01,0.111
+SYN-TASK-0195,SYN-USER-008,85,2027-01-18,Trademark operations,Leadership briefing,SYN-PAT-0075,53,34,14,12,Approved,0,True,True,SYN-REVIEWER-01,0.112
+SYN-TASK-0196,SYN-USER-009,85,2027-01-18,Policy & business services,Leadership briefing,SYN-PAT-0076,49,25,11,7,Approved,0,True,True,SYN-REVIEWER-01,0.122
+SYN-TASK-0197,SYN-USER-010,85,2027-01-18,Patent operations,Leadership briefing,SYN-PAT-0077,53,23,14,8,Needs review,0,False,False,SYN-REVIEWER-01,0.11
+SYN-TASK-0198,SYN-USER-011,85,2027-01-18,Trademark operations,Leadership briefing,SYN-PAT-0078,49,31,10,2,Approved,0,True,True,SYN-REVIEWER-01,0.105
+SYN-TASK-0199,SYN-USER-012,85,2027-01-18,Policy & business services,Leadership briefing,SYN-PAT-0079,64,28,15,2,Approved,0,True,True,SYN-REVIEWER-01,0.031
+SYN-TASK-0200,SYN-USER-013,85,2027-01-18,Patent operations,Leadership briefing,SYN-PAT-0080,47,35,16,6,Approved,0,True,True,SYN-REVIEWER-01,0.107
+SYN-TASK-0201,SYN-USER-014,85,2027-01-18,Trademark operations,Leadership briefing,SYN-PAT-0081,51,33,16,3,Needs review,0,False,False,SYN-REVIEWER-01,0.067
+SYN-TASK-0202,SYN-USER-015,85,2027-01-18,Policy & business services,Leadership briefing,SYN-PAT-0082,79,21,15,11,Approved,0,True,True,SYN-REVIEWER-01,0.062
+SYN-TASK-0203,SYN-USER-016,85,2027-01-18,Patent operations,Leadership briefing,SYN-PAT-0083,46,23,8,2,Approved,0,True,True,SYN-REVIEWER-01,0.121
+SYN-TASK-0204,SYN-USER-017,85,2027-01-18,Trademark operations,Leadership briefing,SYN-PAT-0084,62,22,11,10,Approved,0,True,True,SYN-REVIEWER-01,0.131
+SYN-TASK-0205,SYN-USER-018,85,2027-01-18,Policy & business services,Leadership briefing,SYN-PAT-0085,51,17,17,9,Approved,0,True,True,SYN-REVIEWER-01,0.134
+SYN-TASK-0206,SYN-USER-019,85,2027-01-18,Patent operations,Leadership briefing,SYN-PAT-0086,45,27,9,10,Approved,0,True,True,SYN-REVIEWER-01,0.113
+SYN-TASK-0207,SYN-USER-021,85,2027-01-18,Policy & business services,Leadership briefing,SYN-PAT-0087,73,32,13,4,Approved,0,True,True,SYN-REVIEWER-01,0.073
+SYN-TASK-0208,SYN-USER-022,85,2027-01-18,Patent operations,Leadership briefing,SYN-PAT-0088,70,28,19,6,Approved,0,True,True,SYN-REVIEWER-01,0.078
+SYN-TASK-0209,SYN-USER-023,85,2027-01-18,Trademark operations,Leadership briefing,SYN-PAT-0089,57,17,16,3,Approved,0,True,True,SYN-REVIEWER-01,0.044
+SYN-TASK-0210,SYN-USER-024,85,2027-01-18,Policy & business services,Leadership briefing,SYN-PAT-0090,76,24,17,11,Approved,0,True,True,SYN-REVIEWER-01,0.115
+SYN-TASK-0211,SYN-USER-025,85,2027-01-18,Patent operations,Leadership briefing,SYN-PAT-0091,60,21,8,3,Rejected,1,False,False,SYN-REVIEWER-01,0.09
+SYN-TASK-0212,SYN-USER-026,85,2027-01-18,Trademark operations,Leadership briefing,SYN-PAT-0092,85,33,17,10,Approved,0,True,True,SYN-REVIEWER-01,0.138
+SYN-TASK-0213,SYN-USER-027,85,2027-01-18,Policy & business services,Leadership briefing,SYN-PAT-0093,52,29,19,2,Needs review,0,False,False,SYN-REVIEWER-01,0.096
+SYN-TASK-0214,SYN-USER-028,85,2027-01-18,Patent operations,Leadership briefing,SYN-PAT-0094,46,17,15,3,Approved,0,True,True,SYN-REVIEWER-01,0.067
+SYN-TASK-0215,SYN-USER-030,85,2027-01-18,Policy & business services,Leadership briefing,SYN-PAT-0095,71,19,19,3,Approved,0,True,True,SYN-REVIEWER-01,0.115
+SYN-TASK-0216,SYN-USER-031,85,2027-01-18,Patent operations,Leadership briefing,SYN-PAT-0096,71,17,12,11,Approved,0,True,True,SYN-REVIEWER-01,0.067
+SYN-TASK-0217,SYN-USER-032,85,2027-01-18,Trademark operations,Leadership briefing,SYN-PAT-0097,82,29,11,9,Approved,0,True,True,SYN-REVIEWER-01,0.026
+SYN-TASK-0218,SYN-USER-034,85,2027-01-18,Patent operations,Leadership briefing,SYN-PAT-0098,57,20,18,10,Approved,0,True,True,SYN-REVIEWER-01,0.078
+SYN-TASK-0219,SYN-USER-035,85,2027-01-18,Trademark operations,Leadership briefing,SYN-PAT-0099,59,16,13,10,Approved,0,True,True,SYN-REVIEWER-01,0.033
+SYN-TASK-0220,SYN-USER-036,85,2027-01-18,Policy & business services,Leadership briefing,SYN-PAT-0100,76,26,10,8,Approved,0,True,True,SYN-REVIEWER-01,0.134
+SYN-TASK-0221,SYN-USER-037,85,2027-01-18,Patent operations,Leadership briefing,SYN-PAT-0101,66,35,16,6,Approved,0,True,True,SYN-REVIEWER-01,0.068
+SYN-TASK-0222,SYN-USER-038,85,2027-01-18,Trademark operations,Leadership briefing,SYN-PAT-0102,51,19,15,4,Approved,0,True,True,SYN-REVIEWER-01,0.042
+SYN-TASK-0223,SYN-USER-039,85,2027-01-18,Policy & business services,Leadership briefing,SYN-PAT-0103,78,23,8,3,Approved,0,True,True,SYN-REVIEWER-01,0.06
+SYN-TASK-0224,SYN-USER-040,85,2027-01-18,Patent operations,Leadership briefing,SYN-PAT-0104,71,35,8,5,Approved,0,True,True,SYN-REVIEWER-01,0.049
+SYN-TASK-0225,SYN-USER-041,85,2027-01-18,Trademark operations,Leadership briefing,SYN-PAT-0105,57,22,14,10,Approved,0,True,True,SYN-REVIEWER-01,0.024
+SYN-TASK-0226,SYN-USER-042,85,2027-01-18,Policy & business services,Leadership briefing,SYN-PAT-0106,47,18,17,7,Approved,0,True,True,SYN-REVIEWER-01,0.075
+SYN-TASK-0227,SYN-USER-043,85,2027-01-18,Patent operations,Leadership briefing,SYN-PAT-0107,56,33,15,8,Approved,0,True,True,SYN-REVIEWER-01,0.076
+SYN-TASK-0228,SYN-USER-044,85,2027-01-18,Trademark operations,Leadership briefing,SYN-PAT-0108,69,19,19,6,Approved,0,True,True,SYN-REVIEWER-01,0.069
+SYN-TASK-0229,SYN-USER-045,85,2027-01-18,Policy & business services,Leadership briefing,SYN-PAT-0109,61,35,17,6,Approved,0,True,True,SYN-REVIEWER-01,0.12
+SYN-TASK-0230,SYN-USER-046,85,2027-01-18,Patent operations,Leadership briefing,SYN-PAT-0110,76,18,13,8,Approved,0,True,True,SYN-REVIEWER-01,0.09
+SYN-TASK-0231,SYN-USER-048,85,2027-01-18,Policy & business services,Leadership briefing,SYN-PAT-0111,82,35,15,12,Needs review,0,False,False,SYN-REVIEWER-01,0.132
+SYN-TASK-0232,SYN-USER-050,85,2027-01-18,Trademark operations,Leadership briefing,SYN-PAT-0112,67,30,18,10,Approved,0,True,True,SYN-REVIEWER-01,0.097
+SYN-TASK-0233,SYN-USER-051,85,2027-01-18,Policy & business services,Leadership briefing,SYN-PAT-0113,53,27,15,12,Approved,0,True,True,SYN-REVIEWER-01,0.061
+SYN-TASK-0234,SYN-USER-052,85,2027-01-18,Patent operations,Leadership briefing,SYN-PAT-0114,55,32,11,7,Approved,0,True,True,SYN-REVIEWER-01,0.022
+SYN-TASK-0235,SYN-USER-054,85,2027-01-18,Policy & business services,Leadership briefing,SYN-PAT-0115,70,19,18,3,Approved,0,True,True,SYN-REVIEWER-01,0.118
+SYN-TASK-0236,SYN-USER-055,85,2027-01-18,Patent operations,Leadership briefing,SYN-PAT-0116,64,34,13,6,Approved,0,True,True,SYN-REVIEWER-01,0.082
+SYN-TASK-0237,SYN-USER-056,85,2027-01-18,Trademark operations,Leadership briefing,SYN-PAT-0117,75,26,16,4,Approved,0,True,True,SYN-REVIEWER-01,0.116
+SYN-TASK-0238,SYN-USER-057,85,2027-01-18,Policy & business services,Leadership briefing,SYN-PAT-0118,47,23,14,12,Needs review,0,False,False,SYN-REVIEWER-01,0.057
+SYN-TASK-0239,SYN-USER-058,85,2027-01-18,Patent operations,Leadership briefing,SYN-PAT-0119,84,25,9,9,Approved,0,True,True,SYN-REVIEWER-01,0.054
+SYN-TASK-0240,SYN-USER-059,85,2027-01-18,Trademark operations,Leadership briefing,SYN-PAT-0120,62,33,8,8,Approved,0,True,True,SYN-REVIEWER-01,0.032
+SYN-TASK-0241,SYN-USER-060,85,2027-01-18,Policy & business services,Leadership briefing,SYN-PAT-0001,79,23,18,5,Approved,0,True,True,SYN-REVIEWER-01,0.074
+SYN-TASK-0242,SYN-USER-001,90,2027-01-23,Patent operations,Leadership briefing,SYN-PAT-0002,83,19,19,10,Approved,0,True,True,SYN-REVIEWER-01,0.033
+SYN-TASK-0243,SYN-USER-002,90,2027-01-23,Trademark operations,Leadership briefing,SYN-PAT-0003,53,21,11,7,Approved,0,True,True,SYN-REVIEWER-01,0.022
+SYN-TASK-0244,SYN-USER-003,90,2027-01-23,Policy & business services,Leadership briefing,SYN-PAT-0004,64,21,15,11,Approved,0,True,True,SYN-REVIEWER-01,0.051
+SYN-TASK-0245,SYN-USER-004,90,2027-01-23,Patent operations,Leadership briefing,SYN-PAT-0005,53,23,18,9,Rejected,1,False,False,SYN-REVIEWER-01,0.108
+SYN-TASK-0246,SYN-USER-005,90,2027-01-23,Trademark operations,Leadership briefing,SYN-PAT-0006,74,28,18,9,Needs review,0,False,False,SYN-REVIEWER-01,0.117
+SYN-TASK-0247,SYN-USER-006,90,2027-01-23,Policy & business services,Leadership briefing,SYN-PAT-0007,76,35,13,12,Approved,0,True,True,SYN-REVIEWER-01,0.114
+SYN-TASK-0248,SYN-USER-007,90,2027-01-23,Patent operations,Leadership briefing,SYN-PAT-0008,76,18,19,3,Rejected,1,False,False,SYN-REVIEWER-01,0.126
+SYN-TASK-0249,SYN-USER-008,90,2027-01-23,Trademark operations,Leadership briefing,SYN-PAT-0009,67,20,15,7,Approved,0,True,True,SYN-REVIEWER-01,0.121
+SYN-TASK-0250,SYN-USER-009,90,2027-01-23,Policy & business services,Leadership briefing,SYN-PAT-0010,68,22,18,5,Needs review,0,False,False,SYN-REVIEWER-01,0.027
+SYN-TASK-0251,SYN-USER-010,90,2027-01-23,Patent operations,Leadership briefing,SYN-PAT-0011,57,27,11,11,Rejected,1,False,False,SYN-REVIEWER-01,0.107
+SYN-TASK-0252,SYN-USER-011,90,2027-01-23,Trademark operations,Leadership briefing,SYN-PAT-0012,74,24,18,11,Needs review,0,False,False,SYN-REVIEWER-01,0.027
+SYN-TASK-0253,SYN-USER-012,90,2027-01-23,Policy & business services,Leadership briefing,SYN-PAT-0013,59,29,15,7,Approved,0,True,True,SYN-REVIEWER-01,0.064
+SYN-TASK-0254,SYN-USER-013,90,2027-01-23,Patent operations,Leadership briefing,SYN-PAT-0014,56,29,17,12,Approved,0,True,True,SYN-REVIEWER-01,0.056
+SYN-TASK-0255,SYN-USER-014,90,2027-01-23,Trademark operations,Leadership briefing,SYN-PAT-0015,50,28,10,12,Rejected,2,False,False,SYN-REVIEWER-01,0.082
+SYN-TASK-0256,SYN-USER-015,90,2027-01-23,Policy & business services,Leadership briefing,SYN-PAT-0016,61,19,15,12,Rejected,2,False,False,SYN-REVIEWER-01,0.084
+SYN-TASK-0257,SYN-USER-016,90,2027-01-23,Patent operations,Leadership briefing,SYN-PAT-0017,85,27,11,8,Approved,0,True,True,SYN-REVIEWER-01,0.108
+SYN-TASK-0258,SYN-USER-017,90,2027-01-23,Trademark operations,Leadership briefing,SYN-PAT-0018,69,32,17,9,Approved,0,True,True,SYN-REVIEWER-01,0.103
+SYN-TASK-0259,SYN-USER-018,90,2027-01-23,Policy & business services,Leadership briefing,SYN-PAT-0019,79,32,13,9,Approved,0,True,True,SYN-REVIEWER-01,0.031
+SYN-TASK-0260,SYN-USER-019,90,2027-01-23,Patent operations,Leadership briefing,SYN-PAT-0020,48,35,18,5,Needs review,0,False,False,SYN-REVIEWER-01,0.082
+SYN-TASK-0261,SYN-USER-020,90,2027-01-23,Trademark operations,Leadership briefing,SYN-PAT-0021,53,34,11,2,Approved,0,True,True,SYN-REVIEWER-01,0.022
+SYN-TASK-0262,SYN-USER-021,90,2027-01-23,Policy & business services,Leadership briefing,SYN-PAT-0022,70,23,16,4,Approved,0,True,True,SYN-REVIEWER-01,0.089
+SYN-TASK-0263,SYN-USER-022,90,2027-01-23,Patent operations,Leadership briefing,SYN-PAT-0023,61,25,19,11,Approved,0,True,True,SYN-REVIEWER-01,0.069
+SYN-TASK-0264,SYN-USER-023,90,2027-01-23,Trademark operations,Leadership briefing,SYN-PAT-0024,56,19,18,7,Approved,0,True,True,SYN-REVIEWER-01,0.123
+SYN-TASK-0265,SYN-USER-024,90,2027-01-23,Policy & business services,Leadership briefing,SYN-PAT-0025,79,20,10,3,Approved,0,True,True,SYN-REVIEWER-01,0.118
+SYN-TASK-0266,SYN-USER-025,90,2027-01-23,Patent operations,Leadership briefing,SYN-PAT-0026,70,20,13,5,Approved,0,True,True,SYN-REVIEWER-01,0.034
+SYN-TASK-0267,SYN-USER-026,90,2027-01-23,Trademark operations,Leadership briefing,SYN-PAT-0027,60,30,16,8,Approved,0,True,True,SYN-REVIEWER-01,0.029
+SYN-TASK-0268,SYN-USER-027,90,2027-01-23,Policy & business services,Leadership briefing,SYN-PAT-0028,58,25,12,10,Approved,0,True,True,SYN-REVIEWER-01,0.075
+SYN-TASK-0269,SYN-USER-028,90,2027-01-23,Patent operations,Leadership briefing,SYN-PAT-0029,63,22,14,10,Approved,0,True,True,SYN-REVIEWER-01,0.139
+SYN-TASK-0270,SYN-USER-029,90,2027-01-23,Trademark operations,Leadership briefing,SYN-PAT-0030,60,19,8,7,Approved,0,True,True,SYN-REVIEWER-01,0.056
+SYN-TASK-0271,SYN-USER-030,90,2027-01-23,Policy & business services,Leadership briefing,SYN-PAT-0031,53,32,15,10,Rejected,1,False,False,SYN-REVIEWER-01,0.134
+SYN-TASK-0272,SYN-USER-033,90,2027-01-23,Policy & business services,Leadership briefing,SYN-PAT-0032,67,24,19,4,Approved,0,True,True,SYN-REVIEWER-01,0.049
+SYN-TASK-0273,SYN-USER-034,90,2027-01-23,Patent operations,Leadership briefing,SYN-PAT-0033,77,24,19,5,Approved,0,True,True,SYN-REVIEWER-01,0.063
+SYN-TASK-0274,SYN-USER-036,90,2027-01-23,Policy & business services,Leadership briefing,SYN-PAT-0034,75,21,10,12,Approved,0,True,True,SYN-REVIEWER-01,0.115
+SYN-TASK-0275,SYN-USER-037,90,2027-01-23,Patent operations,Leadership briefing,SYN-PAT-0035,46,31,8,11,Approved,0,True,True,SYN-REVIEWER-01,0.087
+SYN-TASK-0276,SYN-USER-038,90,2027-01-23,Trademark operations,Leadership briefing,SYN-PAT-0036,82,29,10,5,Approved,0,True,True,SYN-REVIEWER-01,0.078
+SYN-TASK-0277,SYN-USER-039,90,2027-01-23,Policy & business services,Leadership briefing,SYN-PAT-0037,73,18,9,9,Approved,0,True,True,SYN-REVIEWER-01,0.119
+SYN-TASK-0278,SYN-USER-041,90,2027-01-23,Trademark operations,Leadership briefing,SYN-PAT-0038,58,34,19,10,Approved,0,True,True,SYN-REVIEWER-01,0.078
+SYN-TASK-0279,SYN-USER-043,90,2027-01-23,Patent operations,Leadership briefing,SYN-PAT-0039,53,18,13,11,Approved,0,True,True,SYN-REVIEWER-01,0.027
+SYN-TASK-0280,SYN-USER-044,90,2027-01-23,Trademark operations,Leadership briefing,SYN-PAT-0040,78,31,9,4,Approved,0,True,True,SYN-REVIEWER-01,0.136
+SYN-TASK-0281,SYN-USER-045,90,2027-01-23,Policy & business services,Leadership briefing,SYN-PAT-0041,78,29,11,11,Approved,0,True,True,SYN-REVIEWER-01,0.058
+SYN-TASK-0282,SYN-USER-046,90,2027-01-23,Patent operations,Leadership briefing,SYN-PAT-0042,47,34,10,9,Needs review,0,False,False,SYN-REVIEWER-01,0.137
+SYN-TASK-0283,SYN-USER-047,90,2027-01-23,Trademark operations,Leadership briefing,SYN-PAT-0043,71,20,13,7,Approved,0,True,True,SYN-REVIEWER-01,0.089
+SYN-TASK-0284,SYN-USER-048,90,2027-01-23,Policy & business services,Leadership briefing,SYN-PAT-0044,78,27,12,4,Approved,0,True,True,SYN-REVIEWER-01,0.127
+SYN-TASK-0285,SYN-USER-050,90,2027-01-23,Trademark operations,Leadership briefing,SYN-PAT-0045,77,17,14,5,Approved,0,True,True,SYN-REVIEWER-01,0.099
+SYN-TASK-0286,SYN-USER-051,90,2027-01-23,Policy & business services,Leadership briefing,SYN-PAT-0046,72,27,13,2,Approved,0,True,True,SYN-REVIEWER-01,0.115
+SYN-TASK-0287,SYN-USER-052,90,2027-01-23,Patent operations,Leadership briefing,SYN-PAT-0047,69,21,14,10,Approved,0,True,True,SYN-REVIEWER-01,0.061
+SYN-TASK-0288,SYN-USER-053,90,2027-01-23,Trademark operations,Leadership briefing,SYN-PAT-0048,51,26,13,3,Approved,0,True,True,SYN-REVIEWER-01,0.101
+SYN-TASK-0289,SYN-USER-054,90,2027-01-23,Policy & business services,Leadership briefing,SYN-PAT-0049,47,23,18,4,Approved,0,True,True,SYN-REVIEWER-01,0.028
+SYN-TASK-0290,SYN-USER-055,90,2027-01-23,Patent operations,Leadership briefing,SYN-PAT-0050,50,31,19,4,Approved,0,True,True,SYN-REVIEWER-01,0.096
+SYN-TASK-0291,SYN-USER-056,90,2027-01-23,Trademark operations,Leadership briefing,SYN-PAT-0051,51,21,12,11,Approved,0,True,True,SYN-REVIEWER-01,0.036
+SYN-TASK-0292,SYN-USER-057,90,2027-01-23,Policy & business services,Leadership briefing,SYN-PAT-0052,54,33,13,10,Approved,0,True,True,SYN-REVIEWER-01,0.11
+SYN-TASK-0293,SYN-USER-058,90,2027-01-23,Patent operations,Leadership briefing,SYN-PAT-0053,47,26,17,2,Approved,0,True,True,SYN-REVIEWER-01,0.043
+SYN-TASK-0294,SYN-USER-059,90,2027-01-23,Trademark operations,Leadership briefing,SYN-PAT-0054,66,16,12,12,Approved,0,True,True,SYN-REVIEWER-01,0.031
+SYN-TASK-0295,SYN-USER-060,90,2027-01-23,Policy & business services,Leadership briefing,SYN-PAT-0055,48,32,14,9,Approved,0,True,True,SYN-REVIEWER-01,0.046

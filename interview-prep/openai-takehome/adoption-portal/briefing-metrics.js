@@ -1,0 +1,12 @@
+export const median=a=>{const s=[...a].sort((x,y)=>x-y);return s.length?(s[Math.floor((s.length-1)/2)]+s[Math.floor(s.length/2)])/2:null;};
+export function operational(data,unit='ALL',end='2026-10-23'){
+ const rows=data.records.filter(r=>r.kind==='operational_metrics'&&(unit==='ALL'||r.unit_id===unit));
+ const dates=[...new Set(rows.map(r=>r.period_end))].sort();const current=rows.filter(r=>r.period_end===end);const prior=rows.filter(r=>r.period_end===dates[dates.indexOf(end)-1]);
+ const sum=(a,k)=>a.reduce((n,r)=>n+r[k],0);const closing=sum(current,'closing_queue'),previous=sum(prior,'closing_queue'),aged=sum(current,'age_91_plus'),previousAged=sum(prior,'age_91_plus');
+ return {current,prior,closing,previous,aged,previousAged,incoming:sum(current,'incoming_items'),completed:sum(current,'completed_items'),exits:sum(current,'other_exits'),growth:prior.length&&previous?100*(closing-previous)/previous:null,change:prior.length?closing-previous:null,agedShare:closing?100*aged/closing:null,agedDelta:prior.length&&previous&&closing?100*(aged/closing-previousAged/previous):null,bands:['age_0_30','age_31_60','age_61_90','age_91_plus'].map(k=>sum(current,k))};
+}
+export function qualityState(row,cutoff,maxHours=168,period='2026-10-23') {const hours=(new Date(cutoff)-new Date(row.updated_at))/3600000;return {hours,stale:hours>maxHours,wrongPeriod:row.period_end!==period,rate:row.sample_size?100*row.reviewed_items_with_findings/row.sample_size:null};}
+export function pilotMetrics(data,day=60){const p=data.adoption.participants;const cycles=day>=60?2:day>=45?1:0;let tasks=[];for(const x of p){if(cycles>=1&&x.cycle1)tasks.push({participant:x.id,baseline:x.baseline_minutes,actual:x.cycle1_minutes});if(cycles>=2&&x.cycle2)tasks.push({participant:x.id,baseline:x.baseline_minutes,actual:x.cycle2_minutes});}
+ const baseline=median(tasks.map(x=>x.baseline)),actual=median(tasks.map(x=>x.actual));
+ return {eligible:p.length,trained:p.filter(x=>x.trained).length,verified:p.filter(x=>x.verified).length,repeat:cycles===2?p.filter(x=>x.cycle1&&x.cycle2).length:0,outputs:tasks.length,tasks,baseline,actual,reduction:baseline?(baseline-actual)/baseline*100:null,savedHours:tasks.reduce((n,x)=>n+x.baseline-x.actual,0)/60,clarity:day>=60?p.filter(x=>x.rules_clear).length:null,supportHours:day>=60?p.reduce((n,x)=>n+x.support_minutes,0)/60:null};}
+export function reviewValid({reviewer,rationale,checks}){return !!reviewer.trim()&&!!rationale.trim()&&checks.length===3&&checks.every(Boolean);}

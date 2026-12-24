@@ -1,0 +1,59 @@
+{
+  "source_title": "Office of the Commissioner for Patents",
+  "source_url": "https://www.uspto.gov/about-us/organizational-offices/office-commissioner-patents",
+  "reviewed_on": "2026-10-23",
+  "scope": "Nine Technology Centers and Central Reexamination Unit. Labels below are abbreviated subject summaries, not art-unit codes.",
+  "units": [
+    {
+      "code": "1600",
+      "label": "TC 1600 \u00b7 Biotechnology & organic chemistry",
+      "subjects": "Biotechnology & organic chemistry"
+    },
+    {
+      "code": "1700",
+      "label": "TC 1700 \u00b7 Chemical & materials engineering",
+      "subjects": "Chemical & materials engineering"
+    },
+    {
+      "code": "2100",
+      "label": "TC 2100 \u00b7 Computer architecture & software",
+      "subjects": "Computer architecture & software"
+    },
+    {
+      "code": "2400",
+      "label": "TC 2400 \u00b7 Networks, multiplexing, cable & security",
+      "subjects": "Networks, multiplexing, cable & security"
+    },
+    {
+      "code": "2600",
+      "label": "TC 2600 \u00b7 Communications",
+      "subjects": "Communications"
+    },
+    {
+      "code": "2800",
+      "label": "TC 2800 \u00b7 Semiconductors, electrical & optical systems",
+      "subjects": "Semiconductors, electrical & optical systems"
+    },
+    {
+      "code": "2900",
+      "label": "TC 2900 \u00b7 Design patents",
+      "subjects": "Design patents"
+    },
+    {
+      "code": "3600",
+      "label": "TC 3600 \u00b7 Transportation, construction, agriculture & commerce",
+      "subjects": "Transportation, construction, agriculture & commerce"
+    },
+    {
+      "code": "3700",
+      "label": "TC 3700 \u00b7 Mechanical engineering, manufacturing & medical devices",
+      "subjects": "Mechanical engineering, manufacturing & medical devices"
+    },
+    {
+      "code": "CRU",
+      "label": "CRU \u00b7 Reexamination, supplemental examination & reissue",
+      "subjects": "Reexamination, supplemental examination & reissue"
+    }
+  ],
+  "limitations": "Organization names are sourced. Cohort allocation, adoption, pricing, and outcomes are illustrative; no real center-level performance was retrieved."
+}

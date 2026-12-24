@@ -1,0 +1,15 @@
+{
+  "dataset_id": "SYN-USPTO-ROLLOUT-V1",
+  "synthetic": true,
+  "seed": 20261023,
+  "start_date": "2026-06-26",
+  "observation_days": 120,
+  "baseline_days": 30,
+  "examiners": 300,
+  "applications": 6000,
+  "units": 12,
+  "centers": 3,
+  "illustrative_input_usd_per_million": 1.0,
+  "illustrative_output_usd_per_million": 4.0,
+  "pricing_notice": "Scenario arithmetic only, not actual OpenAI prices or an enterprise quote. License cost is unknown."
+}

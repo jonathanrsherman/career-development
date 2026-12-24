@@ -1,0 +1,5 @@
+id,day,closedDay,type,severity,team,summary,resolution
+SYN-ISSUE-01,24,26,Source conflict,Medium,Patent operations,Operations and technology disagree on pilot readiness.,Workflow owner reconciled the source updates.
+SYN-ISSUE-02,38,40,Near miss,High,Trademark operations,A fictional restricted input was blocked before processing.,Approved-input checklist reinforced; no confirmed disclosure.
+SYN-ISSUE-03,54,58,Prompt quality,Low,Policy & business services,A draft omitted the requested decision owner.,Prompt updated to preserve unknown owners.
+SYN-ISSUE-04,72,,Source conflict,Medium,Patent operations,Two updates disagree on a readiness date.,

@@ -1,0 +1,17 @@
+{
+  "cover-letter-template.docx": {
+    "source": "/Users/jonathanrsherman/Downloads/Jonathan Sherman's Cover Letter [TEMPLATE].docx",
+    "sha256": "58eea79dfa45282c30f51c64559d2f7ce4eb8d6ac3f71468dee5551c0ea82799",
+    "copied": "2026-10-12"
+  },
+  "resume-1page-template.docx": {
+    "source": "/Users/jonathanrsherman/Downloads/Jonathan Sherman's Resume (1 Page) [TEMPLATE].docx",
+    "sha256": "27ca7d5ec6a8da23c722f1982c286597c7342377773f74f76fcc562a27d9b4f6",
+    "copied": "2026-10-12"
+  },
+  "resume-2page-template.docx": {
+    "source": "/Users/jonathanrsherman/Downloads/Jonathan Sherman's Resume (2 Pages) [TEMPLATE].docx",
+    "sha256": "67b2a72d5a97b92ba9b434fc207bc0c7fba9deebb89ce8fb8df1f7553b9843b7",
+    "copied": "2026-10-12"
+  }
+}

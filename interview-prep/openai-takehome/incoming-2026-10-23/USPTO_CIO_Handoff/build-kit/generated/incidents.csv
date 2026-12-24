@@ -1,0 +1,4 @@
+id,dataset_id,severity,confirmed,unauthorized_disclosure,detected_at,contained_at,source_coverage_known,description
+SYN-USPTO-ROLLOUT-V1:INC:0,SYN-USPTO-ROLLOUT-V1,low,0,0,2026-08-30T14:00:00+00:00,2026-08-30T16:00:00+00:00,1,Synthetic incident test scenario only; no actual disclosure occurred.
+SYN-USPTO-ROLLOUT-V1:INC:1,SYN-USPTO-ROLLOUT-V1,high,1,0,2026-09-09T14:00:00+00:00,2026-09-09T16:00:00+00:00,1,Synthetic incident test scenario only; no actual disclosure occurred.
+SYN-USPTO-ROLLOUT-V1:INC:2,SYN-USPTO-ROLLOUT-V1,high,1,1,2026-09-19T14:00:00+00:00,,1,Synthetic incident test scenario only; no actual disclosure occurred.

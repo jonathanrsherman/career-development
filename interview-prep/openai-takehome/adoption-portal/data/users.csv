@@ -1,0 +1,61 @@
+id,name,team,role,eligibleDay,activatedDay,trainedDay,champion
+SYN-USER-001,Pilot participant 01,Patent operations,Manager,1,3,14,True
+SYN-USER-002,Pilot participant 02,Trademark operations,Manager,1,4,18,False
+SYN-USER-003,Pilot participant 03,Policy & business services,Manager,1,8,19,False
+SYN-USER-004,Pilot participant 04,Patent operations,Reviewer,1,3,11,True
+SYN-USER-005,Pilot participant 05,Trademark operations,Manager,1,8,16,False
+SYN-USER-006,Pilot participant 06,Policy & business services,Manager,1,7,16,False
+SYN-USER-007,Pilot participant 07,Patent operations,Manager,1,5,15,True
+SYN-USER-008,Pilot participant 08,Trademark operations,Reviewer,1,9,16,False
+SYN-USER-009,Pilot participant 09,Policy & business services,Manager,1,7,11,False
+SYN-USER-010,Pilot participant 10,Patent operations,Manager,1,5,16,False
+SYN-USER-011,Pilot participant 11,Trademark operations,Manager,31,39,44,False
+SYN-USER-012,Pilot participant 12,Policy & business services,Reviewer,31,39,43,True
+SYN-USER-013,Pilot participant 13,Patent operations,Manager,31,38,47,False
+SYN-USER-014,Pilot participant 14,Trademark operations,Manager,31,36,44,False
+SYN-USER-015,Pilot participant 15,Policy & business services,Manager,31,40,47,False
+SYN-USER-016,Pilot participant 16,Patent operations,Reviewer,31,38,46,False
+SYN-USER-017,Pilot participant 17,Trademark operations,Manager,31,36,42,False
+SYN-USER-018,Pilot participant 18,Policy & business services,Manager,31,37,46,False
+SYN-USER-019,Pilot participant 19,Patent operations,Manager,31,34,47,False
+SYN-USER-020,Pilot participant 20,Trademark operations,Reviewer,31,37,45,False
+SYN-USER-021,Pilot participant 21,Policy & business services,Manager,31,39,46,False
+SYN-USER-022,Pilot participant 22,Patent operations,Manager,31,39,46,True
+SYN-USER-023,Pilot participant 23,Trademark operations,Manager,31,35,41,False
+SYN-USER-024,Pilot participant 24,Policy & business services,Reviewer,31,34,49,False
+SYN-USER-025,Pilot participant 25,Patent operations,Manager,31,35,43,False
+SYN-USER-026,Pilot participant 26,Trademark operations,Manager,31,35,48,False
+SYN-USER-027,Pilot participant 27,Policy & business services,Manager,31,35,41,False
+SYN-USER-028,Pilot participant 28,Patent operations,Reviewer,31,38,47,False
+SYN-USER-029,Pilot participant 29,Trademark operations,Manager,31,33,47,False
+SYN-USER-030,Pilot participant 30,Policy & business services,Manager,31,36,49,False
+SYN-USER-031,Pilot participant 31,Patent operations,Manager,61,62,79,False
+SYN-USER-032,Pilot participant 32,Trademark operations,Reviewer,61,65,72,False
+SYN-USER-033,Pilot participant 33,Policy & business services,Manager,61,69,73,False
+SYN-USER-034,Pilot participant 34,Patent operations,Manager,61,68,73,False
+SYN-USER-035,Pilot participant 35,Trademark operations,Manager,61,62,75,True
+SYN-USER-036,Pilot participant 36,Policy & business services,Reviewer,61,66,72,False
+SYN-USER-037,Pilot participant 37,Patent operations,Manager,61,67,72,False
+SYN-USER-038,Pilot participant 38,Trademark operations,Manager,61,66,75,False
+SYN-USER-039,Pilot participant 39,Policy & business services,Manager,61,69,72,False
+SYN-USER-040,Pilot participant 40,Patent operations,Reviewer,61,68,72,False
+SYN-USER-041,Pilot participant 41,Trademark operations,Manager,61,66,71,False
+SYN-USER-042,Pilot participant 42,Policy & business services,Manager,61,66,79,False
+SYN-USER-043,Pilot participant 43,Patent operations,Manager,61,67,72,False
+SYN-USER-044,Pilot participant 44,Trademark operations,Reviewer,61,66,71,False
+SYN-USER-045,Pilot participant 45,Policy & business services,Manager,61,62,79,False
+SYN-USER-046,Pilot participant 46,Patent operations,Manager,61,62,72,False
+SYN-USER-047,Pilot participant 47,Trademark operations,Manager,61,67,73,False
+SYN-USER-048,Pilot participant 48,Policy & business services,Reviewer,61,69,76,False
+SYN-USER-049,Pilot participant 49,Patent operations,Manager,61,68,78,False
+SYN-USER-050,Pilot participant 50,Trademark operations,Manager,61,62,74,False
+SYN-USER-051,Pilot participant 51,Policy & business services,Manager,61,63,78,False
+SYN-USER-052,Pilot participant 52,Patent operations,Reviewer,61,66,79,False
+SYN-USER-053,Pilot participant 53,Trademark operations,Manager,61,67,78,False
+SYN-USER-054,Pilot participant 54,Policy & business services,Manager,61,68,73,False
+SYN-USER-055,Pilot participant 55,Patent operations,Manager,61,67,75,False
+SYN-USER-056,Pilot participant 56,Trademark operations,Reviewer,61,68,78,False
+SYN-USER-057,Pilot participant 57,Policy & business services,Manager,61,68,77,False
+SYN-USER-058,Pilot participant 58,Patent operations,Manager,61,70,78,False
+SYN-USER-059,Pilot participant 59,Trademark operations,Manager,61,63,73,False
+SYN-USER-060,Pilot participant 60,Policy & business services,Reviewer,61,67,76,False

@@ -1,0 +1,16 @@
+record_id,source_id,source_version,unit_id,period_start,period_end,updated_at,owner_role,responsibility,synthetic
+OWN-A-1,OWNERSHIP,1,UNIT-A,2026-10-10,2026-10-23,2026-10-23T16:00:00-04:00,Operations Lead,Queue reporting and readiness reconciliation,true
+OWN-A-2,OWNERSHIP,1,UNIT-A,2026-10-10,2026-10-23,2026-10-23T16:00:00-04:00,Technology Lead,Access validation and technical evidence,true
+OWN-A-3,OWNERSHIP,1,UNIT-A,2026-10-10,2026-10-23,2026-10-23T16:00:00-04:00,Workforce Lead,Training completion and dated commitments,true
+OWN-A-4,OWNERSHIP,1,UNIT-A,2026-10-10,2026-10-23,2026-10-23T16:00:00-04:00,Quality Lead,Sampling methodology and quality evidence,true
+OWN-A-5,OWNERSHIP,1,UNIT-A,2026-10-10,2026-10-23,2026-10-23T16:00:00-04:00,CIO Sponsor,Pilot authorization and escalation decisions,true
+OWN-B-1,OWNERSHIP,1,UNIT-B,2026-10-10,2026-10-23,2026-10-23T16:00:00-04:00,Operations Lead,Queue reporting and readiness reconciliation,true
+OWN-B-2,OWNERSHIP,1,UNIT-B,2026-10-10,2026-10-23,2026-10-23T16:00:00-04:00,Technology Lead,Access validation and technical evidence,true
+OWN-B-3,OWNERSHIP,1,UNIT-B,2026-10-10,2026-10-23,2026-10-23T16:00:00-04:00,Workforce Lead,Training completion and dated commitments,true
+OWN-B-4,OWNERSHIP,1,UNIT-B,2026-10-10,2026-10-23,2026-10-23T16:00:00-04:00,Quality Lead,Sampling methodology and quality evidence,true
+OWN-B-5,OWNERSHIP,1,UNIT-B,2026-10-10,2026-10-23,2026-10-23T16:00:00-04:00,CIO Sponsor,Pilot authorization and escalation decisions,true
+OWN-C-1,OWNERSHIP,1,UNIT-C,2026-10-10,2026-10-23,2026-10-23T16:00:00-04:00,Operations Lead,Queue reporting and readiness reconciliation,true
+OWN-C-2,OWNERSHIP,1,UNIT-C,2026-10-10,2026-10-23,2026-10-23T16:00:00-04:00,Technology Lead,Access validation and technical evidence,true
+OWN-C-3,OWNERSHIP,1,UNIT-C,2026-10-10,2026-10-23,2026-10-23T16:00:00-04:00,Workforce Lead,Training completion and dated commitments,true
+OWN-C-4,OWNERSHIP,1,UNIT-C,2026-10-10,2026-10-23,2026-10-23T16:00:00-04:00,Quality Lead,Sampling methodology and quality evidence,true
+OWN-C-5,OWNERSHIP,1,UNIT-C,2026-10-10,2026-10-23,2026-10-23T16:00:00-04:00,CIO Sponsor,Pilot authorization and escalation decisions,true

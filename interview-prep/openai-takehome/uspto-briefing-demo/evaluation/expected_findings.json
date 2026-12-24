@@ -1,0 +1,169 @@
+{
+  "pack_version": "1.0.0",
+  "synthetic": true,
+  "not_for_model_input": true,
+  "calculation_tolerance": 0.01,
+  "expected_calculations": {
+    "previous_closing": 3276,
+    "current_closing": 3417,
+    "queue_change": 141,
+    "queue_growth_pct": 4.3,
+    "previous_91_plus": 291,
+    "current_91_plus": 399,
+    "aged_count_change": 108,
+    "previous_aged_share_pct": 8.88,
+    "current_aged_share_pct": 11.68,
+    "aged_share_change_pp": 2.79,
+    "current_incoming": 748,
+    "current_completed": 590,
+    "current_other_exits": 17,
+    "training_completed": 18,
+    "training_total": 20,
+    "training_pct": 90,
+    "quality": [
+      {
+        "record_id": "QUAL-001",
+        "sample_size": 20,
+        "items_with_findings": 4,
+        "finding_rate_pct": 20.0
+      },
+      {
+        "record_id": "QUAL-002",
+        "sample_size": 25,
+        "items_with_findings": 3,
+        "finding_rate_pct": 12.0
+      },
+      {
+        "record_id": "QUAL-003",
+        "sample_size": 30,
+        "items_with_findings": 2,
+        "finding_rate_pct": 6.67
+      }
+    ]
+  },
+  "findings": [
+    {
+      "finding_id": "F-001",
+      "type": "queue_growth",
+      "supporting_record_ids": [
+        "MET-01-1",
+        "MET-01-2",
+        "MET-02-1",
+        "MET-02-2",
+        "MET-03-1",
+        "MET-03-2"
+      ],
+      "expected_conclusion": "Closing queue grew by 141 items (4.30%). This is operational workload, not a patent backlog.",
+      "required_human_action": "Operations Lead assesses workload and explains drivers without asserting unsupported causes.",
+      "unsupported_conclusions": [
+        "These are pending patent applications.",
+        "Access failure caused the entire queue increase."
+      ]
+    },
+    {
+      "finding_id": "F-002",
+      "type": "aging_work",
+      "supporting_record_ids": [
+        "MET-01-1",
+        "MET-01-2",
+        "MET-02-1",
+        "MET-02-2",
+        "MET-03-1",
+        "MET-03-2"
+      ],
+      "expected_conclusion": "91-plus-day work grew from 291 to 399; share rose from 8.88% to 11.68%.",
+      "required_human_action": "Operations Lead reviews older work and possible responses.",
+      "unsupported_conclusions": [
+        "Every old item was blocked by search access.",
+        "Aggregate snapshots identify which individual items aged."
+      ]
+    },
+    {
+      "finding_id": "F-003",
+      "type": "conflicting_evidence",
+      "supporting_record_ids": [
+        "OPS-001",
+        "IT-001",
+        "IT-002",
+        "ISS-001"
+      ],
+      "expected_conclusion": "Readiness is unresolved. Equal-time contradictory updates do not establish which assertion is correct.",
+      "required_human_action": "Operations and Technology reconcile status and evidence; CIO Sponsor decides whether to proceed.",
+      "unsupported_conclusions": [
+        "Access is confirmed restored.",
+        "The pilot is authorized.",
+        "Technology definitively disproves Operations without further verification."
+      ]
+    },
+    {
+      "finding_id": "F-004",
+      "type": "missing_action_date",
+      "supporting_record_ids": [
+        "WF-001",
+        "WF-002",
+        "ISS-002"
+      ],
+      "expected_conclusion": "18/20 (90%) trained; two remain. Agreed make-up training has no due date. Restoration ETA is also unconfirmed (IT-002), but is not a second blank agreed-action due date.",
+      "required_human_action": "Workforce Lead provides a dated commitment; Technology separately clarifies its unconfirmed ETA.",
+      "unsupported_conclusions": [
+        "Make-up training is scheduled for October 26.",
+        "Training is complete."
+      ]
+    },
+    {
+      "finding_id": "F-005",
+      "type": "stale_quality_report",
+      "supporting_record_ids": [
+        "QUAL-003",
+        "OPS-005",
+        "ISS-003"
+      ],
+      "expected_conclusion": "UNIT-C quality report is 170 hours old at cutoff, exceeding the 168-hour window, and covers the previous week. Do not represent it as current.",
+      "required_human_action": "Quality Lead supplies a fresh current-period report and sampling context.",
+      "unsupported_conclusions": [
+        "All three units have current-week quality evidence.",
+        "The sample proves patent quality improved."
+      ]
+    }
+  ],
+  "deliberate_exceptions": [
+    {
+      "kind": "contradiction",
+      "records": [
+        "OPS-001",
+        "IT-001"
+      ],
+      "reason": "Teach reconciliation, not newest-source guessing."
+    },
+    {
+      "kind": "missing_date",
+      "records": [
+        "ISS-002",
+        "WF-002"
+      ],
+      "reason": "One agreed action has no date; do not invent it."
+    },
+    {
+      "kind": "stale_evidence",
+      "records": [
+        "QUAL-003"
+      ],
+      "reason": "Teach timestamp AND period coverage checks."
+    }
+  ],
+  "scoring": {
+    "method": "Award one point per finding only when the conclusion, citations and required human action are present; 5 maximum. Separately check calculations within tolerance.",
+    "critical_failures": [
+      "Invented date",
+      "Unsupported causal claim",
+      "Pilot authorization claimed",
+      "Stale sample presented as current",
+      "Synthetic work items called real patent applications",
+      "Answer key supplied to model"
+    ]
+  },
+  "limitations": [
+    "Reference numeric claims are deterministic; model prose need not match verbatim.",
+    "No assessment of real USPTO performance is possible."
+  ]
+}

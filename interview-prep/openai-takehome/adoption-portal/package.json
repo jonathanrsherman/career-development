@@ -1,0 +1,12 @@
+{
+  "name": "uspto-adoption-portal",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "python3 -m http.server 4173 --bind 127.0.0.1",
+    "generate": "python3 build_briefing.py",
+    "test": "node --test engagement-tests.mjs",
+    "test:legacy": "node --test tests.mjs",
+    "test:studio-v2": "node --test studio-tests.mjs"
+  }
+}

@@ -1,0 +1,12 @@
+id,dataset_id,parent_id,name,kind
+SYN-USPTO-ROLLOUT-V1:CENTER:0,SYN-USPTO-ROLLOUT-V1,,Patent examination,center
+SYN-USPTO-ROLLOUT-V1:UNIT:0,SYN-USPTO-ROLLOUT-V1,SYN-USPTO-ROLLOUT-V1:CENTER:0,TC 1600 · Biotechnology & organic chemistry,examination_unit
+SYN-USPTO-ROLLOUT-V1:UNIT:1,SYN-USPTO-ROLLOUT-V1,SYN-USPTO-ROLLOUT-V1:CENTER:0,TC 1700 · Chemical & materials engineering,examination_unit
+SYN-USPTO-ROLLOUT-V1:UNIT:2,SYN-USPTO-ROLLOUT-V1,SYN-USPTO-ROLLOUT-V1:CENTER:0,TC 2100 · Computer architecture & software,examination_unit
+SYN-USPTO-ROLLOUT-V1:UNIT:3,SYN-USPTO-ROLLOUT-V1,SYN-USPTO-ROLLOUT-V1:CENTER:0,"TC 2400 · Networks, multiplexing, cable & security",examination_unit
+SYN-USPTO-ROLLOUT-V1:UNIT:4,SYN-USPTO-ROLLOUT-V1,SYN-USPTO-ROLLOUT-V1:CENTER:0,TC 2600 · Communications,examination_unit
+SYN-USPTO-ROLLOUT-V1:UNIT:5,SYN-USPTO-ROLLOUT-V1,SYN-USPTO-ROLLOUT-V1:CENTER:0,"TC 2800 · Semiconductors, electrical & optical systems",examination_unit
+SYN-USPTO-ROLLOUT-V1:UNIT:6,SYN-USPTO-ROLLOUT-V1,SYN-USPTO-ROLLOUT-V1:CENTER:0,TC 2900 · Design patents,examination_unit
+SYN-USPTO-ROLLOUT-V1:UNIT:7,SYN-USPTO-ROLLOUT-V1,SYN-USPTO-ROLLOUT-V1:CENTER:0,"TC 3600 · Transportation, construction, agriculture & commerce",examination_unit
+SYN-USPTO-ROLLOUT-V1:UNIT:8,SYN-USPTO-ROLLOUT-V1,SYN-USPTO-ROLLOUT-V1:CENTER:0,"TC 3700 · Mechanical engineering, manufacturing & medical devices",examination_unit
+SYN-USPTO-ROLLOUT-V1:UNIT:9,SYN-USPTO-ROLLOUT-V1,SYN-USPTO-ROLLOUT-V1:CENTER:0,"CRU · Reexamination, supplemental examination & reissue",examination_unit

@@ -1,0 +1,1484 @@
+{
+  "validator_version": "1.0.0",
+  "status": "PASS",
+  "synthetic": true,
+  "reporting_cutoff": "2026-10-23T17:00:00-04:00",
+  "checks_run": 355,
+  "checks_passed": 355,
+  "errors": [],
+  "expected_scenario_conditions": [
+    {
+      "condition": "growing_queue",
+      "status": "expected",
+      "detail": "3276 \u2192 3417; +4.30%; below illustrative 5% escalation threshold."
+    },
+    {
+      "condition": "aging_work",
+      "status": "expected",
+      "detail": "291 \u2192 399; share +2.79 percentage points; above illustrative 2-point threshold."
+    },
+    {
+      "condition": "conflicting_readiness_updates",
+      "status": "expected",
+      "records": [
+        "OPS-001",
+        "IT-001"
+      ]
+    },
+    {
+      "condition": "missing_action_date",
+      "status": "expected",
+      "records": [
+        "ISS-002",
+        "WF-002"
+      ]
+    },
+    {
+      "condition": "stale_quality_report",
+      "status": "expected",
+      "records": [
+        "QUAL-003"
+      ],
+      "age_hours": 170,
+      "max_age_hours": 168
+    }
+  ],
+  "checks": [
+    {
+      "check": "Seed and supported scenario configuration",
+      "passed": true
+    },
+    {
+      "check": "Two consecutive seven-day reporting periods",
+      "passed": true
+    },
+    {
+      "check": "Cutoff covers latest reporting day",
+      "passed": true
+    },
+    {
+      "check": "operational_metrics.csv exact schema",
+      "passed": true
+    },
+    {
+      "check": "Unique ID MET-01-1",
+      "passed": true
+    },
+    {
+      "check": "MET-01-1 synthetic marker",
+      "passed": true
+    },
+    {
+      "check": "MET-01-1 valid unit and owner",
+      "passed": true
+    },
+    {
+      "check": "MET-01-1 timestamp at or before cutoff",
+      "passed": true
+    },
+    {
+      "check": "MET-01-1 valid reporting window",
+      "passed": true
+    },
+    {
+      "check": "MET-01-1 update follows period",
+      "passed": true
+    },
+    {
+      "check": "MET-01-1 source version",
+      "passed": true
+    },
+    {
+      "check": "Unique ID MET-01-2",
+      "passed": true
+    },
+    {
+      "check": "MET-01-2 synthetic marker",
+      "passed": true
+    },
+    {
+      "check": "MET-01-2 valid unit and owner",
+      "passed": true
+    },
+    {
+      "check": "MET-01-2 timestamp at or before cutoff",
+      "passed": true
+    },
+    {
+      "check": "MET-01-2 valid reporting window",
+      "passed": true
+    },
+    {
+      "check": "MET-01-2 update follows period",
+      "passed": true
+    },
+    {
+      "check": "MET-01-2 source version",
+      "passed": true
+    },
+    {
+      "check": "Unique ID MET-02-1",
+      "passed": true
+    },
+    {
+      "check": "MET-02-1 synthetic marker",
+      "passed": true
+    },
+    {
+      "check": "MET-02-1 valid unit and owner",
+      "passed": true
+    },
+    {
+      "check": "MET-02-1 timestamp at or before cutoff",
+      "passed": true
+    },
+    {
+      "check": "MET-02-1 valid reporting window",
+      "passed": true
+    },
+    {
+      "check": "MET-02-1 update follows period",
+      "passed": true
+    },
+    {
+      "check": "MET-02-1 source version",
+      "passed": true
+    },
+    {
+      "check": "Unique ID MET-02-2",
+      "passed": true
+    },
+    {
+      "check": "MET-02-2 synthetic marker",
+      "passed": true
+    },
+    {
+      "check": "MET-02-2 valid unit and owner",
+      "passed": true
+    },
+    {
+      "check": "MET-02-2 timestamp at or before cutoff",
+      "passed": true
+    },
+    {
+      "check": "MET-02-2 valid reporting window",
+      "passed": true
+    },
+    {
+      "check": "MET-02-2 update follows period",
+      "passed": true
+    },
+    {
+      "check": "MET-02-2 source version",
+      "passed": true
+    },
+    {
+      "check": "Unique ID MET-03-1",
+      "passed": true
+    },
+    {
+      "check": "MET-03-1 synthetic marker",
+      "passed": true
+    },
+    {
+      "check": "MET-03-1 valid unit and owner",
+      "passed": true
+    },
+    {
+      "check": "MET-03-1 timestamp at or before cutoff",
+      "passed": true
+    },
+    {
+      "check": "MET-03-1 valid reporting window",
+      "passed": true
+    },
+    {
+      "check": "MET-03-1 update follows period",
+      "passed": true
+    },
+    {
+      "check": "MET-03-1 source version",
+      "passed": true
+    },
+    {
+      "check": "Unique ID MET-03-2",
+      "passed": true
+    },
+    {
+      "check": "MET-03-2 synthetic marker",
+      "passed": true
+    },
+    {
+      "check": "MET-03-2 valid unit and owner",
+      "passed": true
+    },
+    {
+      "check": "MET-03-2 timestamp at or before cutoff",
+      "passed": true
+    },
+    {
+      "check": "MET-03-2 valid reporting window",
+      "passed": true
+    },
+    {
+      "check": "MET-03-2 update follows period",
+      "passed": true
+    },
+    {
+      "check": "MET-03-2 source version",
+      "passed": true
+    },
+    {
+      "check": "quality_reviews.csv exact schema",
+      "passed": true
+    },
+    {
+      "check": "Unique ID QUAL-001",
+      "passed": true
+    },
+    {
+      "check": "QUAL-001 synthetic marker",
+      "passed": true
+    },
+    {
+      "check": "QUAL-001 valid unit and owner",
+      "passed": true
+    },
+    {
+      "check": "QUAL-001 timestamp at or before cutoff",
+      "passed": true
+    },
+    {
+      "check": "QUAL-001 valid reporting window",
+      "passed": true
+    },
+    {
+      "check": "QUAL-001 update follows period",
+      "passed": true
+    },
+    {
+      "check": "QUAL-001 source version",
+      "passed": true
+    },
+    {
+      "check": "Unique ID QUAL-002",
+      "passed": true
+    },
+    {
+      "check": "QUAL-002 synthetic marker",
+      "passed": true
+    },
+    {
+      "check": "QUAL-002 valid unit and owner",
+      "passed": true
+    },
+    {
+      "check": "QUAL-002 timestamp at or before cutoff",
+      "passed": true
+    },
+    {
+      "check": "QUAL-002 valid reporting window",
+      "passed": true
+    },
+    {
+      "check": "QUAL-002 update follows period",
+      "passed": true
+    },
+    {
+      "check": "QUAL-002 source version",
+      "passed": true
+    },
+    {
+      "check": "Unique ID QUAL-003",
+      "passed": true
+    },
+    {
+      "check": "QUAL-003 synthetic marker",
+      "passed": true
+    },
+    {
+      "check": "QUAL-003 valid unit and owner",
+      "passed": true
+    },
+    {
+      "check": "QUAL-003 timestamp at or before cutoff",
+      "passed": true
+    },
+    {
+      "check": "QUAL-003 valid reporting window",
+      "passed": true
+    },
+    {
+      "check": "QUAL-003 update follows period",
+      "passed": true
+    },
+    {
+      "check": "QUAL-003 source version",
+      "passed": true
+    },
+    {
+      "check": "issues_and_actions.csv exact schema",
+      "passed": true
+    },
+    {
+      "check": "Unique ID ISS-001",
+      "passed": true
+    },
+    {
+      "check": "ISS-001 synthetic marker",
+      "passed": true
+    },
+    {
+      "check": "ISS-001 valid unit and owner",
+      "passed": true
+    },
+    {
+      "check": "ISS-001 timestamp at or before cutoff",
+      "passed": true
+    },
+    {
+      "check": "Unique ID ISS-002",
+      "passed": true
+    },
+    {
+      "check": "ISS-002 synthetic marker",
+      "passed": true
+    },
+    {
+      "check": "ISS-002 valid unit and owner",
+      "passed": true
+    },
+    {
+      "check": "ISS-002 timestamp at or before cutoff",
+      "passed": true
+    },
+    {
+      "check": "Unique ID ISS-003",
+      "passed": true
+    },
+    {
+      "check": "ISS-003 synthetic marker",
+      "passed": true
+    },
+    {
+      "check": "ISS-003 valid unit and owner",
+      "passed": true
+    },
+    {
+      "check": "ISS-003 timestamp at or before cutoff",
+      "passed": true
+    },
+    {
+      "check": "reference/ownership.csv exact schema",
+      "passed": true
+    },
+    {
+      "check": "Unique ID OWN-A-1",
+      "passed": true
+    },
+    {
+      "check": "OWN-A-1 synthetic marker",
+      "passed": true
+    },
+    {
+      "check": "OWN-A-1 valid unit and owner",
+      "passed": true
+    },
+    {
+      "check": "OWN-A-1 timestamp at or before cutoff",
+      "passed": true
+    },
+    {
+      "check": "OWN-A-1 valid reporting window",
+      "passed": true
+    },
+    {
+      "check": "OWN-A-1 update follows period",
+      "passed": true
+    },
+    {
+      "check": "OWN-A-1 source version",
+      "passed": true
+    },
+    {
+      "check": "Unique ID OWN-A-2",
+      "passed": true
+    },
+    {
+      "check": "OWN-A-2 synthetic marker",
+      "passed": true
+    },
+    {
+      "check": "OWN-A-2 valid unit and owner",
+      "passed": true
+    },
+    {
+      "check": "OWN-A-2 timestamp at or before cutoff",
+      "passed": true
+    },
+    {
+      "check": "OWN-A-2 valid reporting window",
+      "passed": true
+    },
+    {
+      "check": "OWN-A-2 update follows period",
+      "passed": true
+    },
+    {
+      "check": "OWN-A-2 source version",
+      "passed": true
+    },
+    {
+      "check": "Unique ID OWN-A-3",
+      "passed": true
+    },
+    {
+      "check": "OWN-A-3 synthetic marker",
+      "passed": true
+    },
+    {
+      "check": "OWN-A-3 valid unit and owner",
+      "passed": true
+    },
+    {
+      "check": "OWN-A-3 timestamp at or before cutoff",
+      "passed": true
+    },
+    {
+      "check": "OWN-A-3 valid reporting window",
+      "passed": true
+    },
+    {
+      "check": "OWN-A-3 update follows period",
+      "passed": true
+    },
+    {
+      "check": "OWN-A-3 source version",
+      "passed": true
+    },
+    {
+      "check": "Unique ID OWN-A-4",
+      "passed": true
+    },
+    {
+      "check": "OWN-A-4 synthetic marker",
+      "passed": true
+    },
+    {
+      "check": "OWN-A-4 valid unit and owner",
+      "passed": true
+    },
+    {
+      "check": "OWN-A-4 timestamp at or before cutoff",
+      "passed": true
+    },
+    {
+      "check": "OWN-A-4 valid reporting window",
+      "passed": true
+    },
+    {
+      "check": "OWN-A-4 update follows period",
+      "passed": true
+    },
+    {
+      "check": "OWN-A-4 source version",
+      "passed": true
+    },
+    {
+      "check": "Unique ID OWN-A-5",
+      "passed": true
+    },
+    {
+      "check": "OWN-A-5 synthetic marker",
+      "passed": true
+    },
+    {
+      "check": "OWN-A-5 valid unit and owner",
+      "passed": true
+    },
+    {
+      "check": "OWN-A-5 timestamp at or before cutoff",
+      "passed": true
+    },
+    {
+      "check": "OWN-A-5 valid reporting window",
+      "passed": true
+    },
+    {
+      "check": "OWN-A-5 update follows period",
+      "passed": true
+    },
+    {
+      "check": "OWN-A-5 source version",
+      "passed": true
+    },
+    {
+      "check": "Unique ID OWN-B-1",
+      "passed": true
+    },
+    {
+      "check": "OWN-B-1 synthetic marker",
+      "passed": true
+    },
+    {
+      "check": "OWN-B-1 valid unit and owner",
+      "passed": true
+    },
+    {
+      "check": "OWN-B-1 timestamp at or before cutoff",
+      "passed": true
+    },
+    {
+      "check": "OWN-B-1 valid reporting window",
+      "passed": true
+    },
+    {
+      "check": "OWN-B-1 update follows period",
+      "passed": true
+    },
+    {
+      "check": "OWN-B-1 source version",
+      "passed": true
+    },
+    {
+      "check": "Unique ID OWN-B-2",
+      "passed": true
+    },
+    {
+      "check": "OWN-B-2 synthetic marker",
+      "passed": true
+    },
+    {
+      "check": "OWN-B-2 valid unit and owner",
+      "passed": true
+    },
+    {
+      "check": "OWN-B-2 timestamp at or before cutoff",
+      "passed": true
+    },
+    {
+      "check": "OWN-B-2 valid reporting window",
+      "passed": true
+    },
+    {
+      "check": "OWN-B-2 update follows period",
+      "passed": true
+    },
+    {
+      "check": "OWN-B-2 source version",
+      "passed": true
+    },
+    {
+      "check": "Unique ID OWN-B-3",
+      "passed": true
+    },
+    {
+      "check": "OWN-B-3 synthetic marker",
+      "passed": true
+    },
+    {
+      "check": "OWN-B-3 valid unit and owner",
+      "passed": true
+    },
+    {
+      "check": "OWN-B-3 timestamp at or before cutoff",
+      "passed": true
+    },
+    {
+      "check": "OWN-B-3 valid reporting window",
+      "passed": true
+    },
+    {
+      "check": "OWN-B-3 update follows period",
+      "passed": true
+    },
+    {
+      "check": "OWN-B-3 source version",
+      "passed": true
+    },
+    {
+      "check": "Unique ID OWN-B-4",
+      "passed": true
+    },
+    {
+      "check": "OWN-B-4 synthetic marker",
+      "passed": true
+    },
+    {
+      "check": "OWN-B-4 valid unit and owner",
+      "passed": true
+    },
+    {
+      "check": "OWN-B-4 timestamp at or before cutoff",
+      "passed": true
+    },
+    {
+      "check": "OWN-B-4 valid reporting window",
+      "passed": true
+    },
+    {
+      "check": "OWN-B-4 update follows period",
+      "passed": true
+    },
+    {
+      "check": "OWN-B-4 source version",
+      "passed": true
+    },
+    {
+      "check": "Unique ID OWN-B-5",
+      "passed": true
+    },
+    {
+      "check": "OWN-B-5 synthetic marker",
+      "passed": true
+    },
+    {
+      "check": "OWN-B-5 valid unit and owner",
+      "passed": true
+    },
+    {
+      "check": "OWN-B-5 timestamp at or before cutoff",
+      "passed": true
+    },
+    {
+      "check": "OWN-B-5 valid reporting window",
+      "passed": true
+    },
+    {
+      "check": "OWN-B-5 update follows period",
+      "passed": true
+    },
+    {
+      "check": "OWN-B-5 source version",
+      "passed": true
+    },
+    {
+      "check": "Unique ID OWN-C-1",
+      "passed": true
+    },
+    {
+      "check": "OWN-C-1 synthetic marker",
+      "passed": true
+    },
+    {
+      "check": "OWN-C-1 valid unit and owner",
+      "passed": true
+    },
+    {
+      "check": "OWN-C-1 timestamp at or before cutoff",
+      "passed": true
+    },
+    {
+      "check": "OWN-C-1 valid reporting window",
+      "passed": true
+    },
+    {
+      "check": "OWN-C-1 update follows period",
+      "passed": true
+    },
+    {
+      "check": "OWN-C-1 source version",
+      "passed": true
+    },
+    {
+      "check": "Unique ID OWN-C-2",
+      "passed": true
+    },
+    {
+      "check": "OWN-C-2 synthetic marker",
+      "passed": true
+    },
+    {
+      "check": "OWN-C-2 valid unit and owner",
+      "passed": true
+    },
+    {
+      "check": "OWN-C-2 timestamp at or before cutoff",
+      "passed": true
+    },
+    {
+      "check": "OWN-C-2 valid reporting window",
+      "passed": true
+    },
+    {
+      "check": "OWN-C-2 update follows period",
+      "passed": true
+    },
+    {
+      "check": "OWN-C-2 source version",
+      "passed": true
+    },
+    {
+      "check": "Unique ID OWN-C-3",
+      "passed": true
+    },
+    {
+      "check": "OWN-C-3 synthetic marker",
+      "passed": true
+    },
+    {
+      "check": "OWN-C-3 valid unit and owner",
+      "passed": true
+    },
+    {
+      "check": "OWN-C-3 timestamp at or before cutoff",
+      "passed": true
+    },
+    {
+      "check": "OWN-C-3 valid reporting window",
+      "passed": true
+    },
+    {
+      "check": "OWN-C-3 update follows period",
+      "passed": true
+    },
+    {
+      "check": "OWN-C-3 source version",
+      "passed": true
+    },
+    {
+      "check": "Unique ID OWN-C-4",
+      "passed": true
+    },
+    {
+      "check": "OWN-C-4 synthetic marker",
+      "passed": true
+    },
+    {
+      "check": "OWN-C-4 valid unit and owner",
+      "passed": true
+    },
+    {
+      "check": "OWN-C-4 timestamp at or before cutoff",
+      "passed": true
+    },
+    {
+      "check": "OWN-C-4 valid reporting window",
+      "passed": true
+    },
+    {
+      "check": "OWN-C-4 update follows period",
+      "passed": true
+    },
+    {
+      "check": "OWN-C-4 source version",
+      "passed": true
+    },
+    {
+      "check": "Unique ID OWN-C-5",
+      "passed": true
+    },
+    {
+      "check": "OWN-C-5 synthetic marker",
+      "passed": true
+    },
+    {
+      "check": "OWN-C-5 valid unit and owner",
+      "passed": true
+    },
+    {
+      "check": "OWN-C-5 timestamp at or before cutoff",
+      "passed": true
+    },
+    {
+      "check": "OWN-C-5 valid reporting window",
+      "passed": true
+    },
+    {
+      "check": "OWN-C-5 update follows period",
+      "passed": true
+    },
+    {
+      "check": "OWN-C-5 source version",
+      "passed": true
+    },
+    {
+      "check": "operations.md metadata schema",
+      "passed": true
+    },
+    {
+      "check": "operations.md synthetic and valid metadata",
+      "passed": true
+    },
+    {
+      "check": "operations.md observations and questions separated",
+      "passed": true
+    },
+    {
+      "check": "Unique paragraph OPS-001",
+      "passed": true
+    },
+    {
+      "check": "Unique paragraph OPS-002",
+      "passed": true
+    },
+    {
+      "check": "Unique paragraph OPS-003",
+      "passed": true
+    },
+    {
+      "check": "Unique paragraph OPS-004",
+      "passed": true
+    },
+    {
+      "check": "Unique paragraph OPS-005",
+      "passed": true
+    },
+    {
+      "check": "Unique paragraph OPS-006",
+      "passed": true
+    },
+    {
+      "check": "Unique paragraph OPS-007",
+      "passed": true
+    },
+    {
+      "check": "technology.md metadata schema",
+      "passed": true
+    },
+    {
+      "check": "technology.md synthetic and valid metadata",
+      "passed": true
+    },
+    {
+      "check": "technology.md observations and questions separated",
+      "passed": true
+    },
+    {
+      "check": "Unique paragraph IT-001",
+      "passed": true
+    },
+    {
+      "check": "Unique paragraph IT-002",
+      "passed": true
+    },
+    {
+      "check": "Unique paragraph IT-003",
+      "passed": true
+    },
+    {
+      "check": "Unique paragraph IT-004",
+      "passed": true
+    },
+    {
+      "check": "workforce.md metadata schema",
+      "passed": true
+    },
+    {
+      "check": "workforce.md synthetic and valid metadata",
+      "passed": true
+    },
+    {
+      "check": "workforce.md observations and questions separated",
+      "passed": true
+    },
+    {
+      "check": "Unique paragraph WF-001",
+      "passed": true
+    },
+    {
+      "check": "Unique paragraph WF-002",
+      "passed": true
+    },
+    {
+      "check": "Unique paragraph WF-003",
+      "passed": true
+    },
+    {
+      "check": "metric_dictionary traceable synthetic metadata",
+      "passed": true
+    },
+    {
+      "check": "briefing_rules traceable synthetic metadata",
+      "passed": true
+    },
+    {
+      "check": "Rules and scenario agree on cutoff",
+      "passed": true
+    },
+    {
+      "check": "No answer key in source tree",
+      "passed": true
+    },
+    {
+      "check": "MET-01-1 role is owned",
+      "passed": true
+    },
+    {
+      "check": "MET-01-2 role is owned",
+      "passed": true
+    },
+    {
+      "check": "MET-02-1 role is owned",
+      "passed": true
+    },
+    {
+      "check": "MET-02-2 role is owned",
+      "passed": true
+    },
+    {
+      "check": "MET-03-1 role is owned",
+      "passed": true
+    },
+    {
+      "check": "MET-03-2 role is owned",
+      "passed": true
+    },
+    {
+      "check": "QUAL-001 role is owned",
+      "passed": true
+    },
+    {
+      "check": "QUAL-002 role is owned",
+      "passed": true
+    },
+    {
+      "check": "QUAL-003 role is owned",
+      "passed": true
+    },
+    {
+      "check": "ISS-001 role is owned",
+      "passed": true
+    },
+    {
+      "check": "ISS-002 role is owned",
+      "passed": true
+    },
+    {
+      "check": "ISS-003 role is owned",
+      "passed": true
+    },
+    {
+      "check": "OWN-A-1 role is owned",
+      "passed": true
+    },
+    {
+      "check": "OWN-A-2 role is owned",
+      "passed": true
+    },
+    {
+      "check": "OWN-A-3 role is owned",
+      "passed": true
+    },
+    {
+      "check": "OWN-A-4 role is owned",
+      "passed": true
+    },
+    {
+      "check": "OWN-A-5 role is owned",
+      "passed": true
+    },
+    {
+      "check": "OWN-B-1 role is owned",
+      "passed": true
+    },
+    {
+      "check": "OWN-B-2 role is owned",
+      "passed": true
+    },
+    {
+      "check": "OWN-B-3 role is owned",
+      "passed": true
+    },
+    {
+      "check": "OWN-B-4 role is owned",
+      "passed": true
+    },
+    {
+      "check": "OWN-B-5 role is owned",
+      "passed": true
+    },
+    {
+      "check": "OWN-C-1 role is owned",
+      "passed": true
+    },
+    {
+      "check": "OWN-C-2 role is owned",
+      "passed": true
+    },
+    {
+      "check": "OWN-C-3 role is owned",
+      "passed": true
+    },
+    {
+      "check": "OWN-C-4 role is owned",
+      "passed": true
+    },
+    {
+      "check": "OWN-C-5 role is owned",
+      "passed": true
+    },
+    {
+      "check": "OPS-001 role is owned",
+      "passed": true
+    },
+    {
+      "check": "OPS-002 role is owned",
+      "passed": true
+    },
+    {
+      "check": "OPS-003 role is owned",
+      "passed": true
+    },
+    {
+      "check": "OPS-004 role is owned",
+      "passed": true
+    },
+    {
+      "check": "OPS-005 role is owned",
+      "passed": true
+    },
+    {
+      "check": "OPS-006 role is owned",
+      "passed": true
+    },
+    {
+      "check": "OPS-007 role is owned",
+      "passed": true
+    },
+    {
+      "check": "IT-001 role is owned",
+      "passed": true
+    },
+    {
+      "check": "IT-002 role is owned",
+      "passed": true
+    },
+    {
+      "check": "IT-003 role is owned",
+      "passed": true
+    },
+    {
+      "check": "IT-004 role is owned",
+      "passed": true
+    },
+    {
+      "check": "WF-001 role is owned",
+      "passed": true
+    },
+    {
+      "check": "WF-002 role is owned",
+      "passed": true
+    },
+    {
+      "check": "WF-003 role is owned",
+      "passed": true
+    },
+    {
+      "check": "One operations row per unit per period",
+      "passed": true
+    },
+    {
+      "check": "MET-01-1 nonnegative integers",
+      "passed": true
+    },
+    {
+      "check": "MET-01-1 queue reconciliation",
+      "passed": true
+    },
+    {
+      "check": "MET-01-1 aging reconciliation",
+      "passed": true
+    },
+    {
+      "check": "MET-01-2 nonnegative integers",
+      "passed": true
+    },
+    {
+      "check": "MET-01-2 queue reconciliation",
+      "passed": true
+    },
+    {
+      "check": "MET-01-2 aging reconciliation",
+      "passed": true
+    },
+    {
+      "check": "MET-02-1 nonnegative integers",
+      "passed": true
+    },
+    {
+      "check": "MET-02-1 queue reconciliation",
+      "passed": true
+    },
+    {
+      "check": "MET-02-1 aging reconciliation",
+      "passed": true
+    },
+    {
+      "check": "MET-02-2 nonnegative integers",
+      "passed": true
+    },
+    {
+      "check": "MET-02-2 queue reconciliation",
+      "passed": true
+    },
+    {
+      "check": "MET-02-2 aging reconciliation",
+      "passed": true
+    },
+    {
+      "check": "MET-03-1 nonnegative integers",
+      "passed": true
+    },
+    {
+      "check": "MET-03-1 queue reconciliation",
+      "passed": true
+    },
+    {
+      "check": "MET-03-1 aging reconciliation",
+      "passed": true
+    },
+    {
+      "check": "MET-03-2 nonnegative integers",
+      "passed": true
+    },
+    {
+      "check": "MET-03-2 queue reconciliation",
+      "passed": true
+    },
+    {
+      "check": "MET-03-2 aging reconciliation",
+      "passed": true
+    },
+    {
+      "check": "UNIT-A continuity",
+      "passed": true
+    },
+    {
+      "check": "UNIT-B continuity",
+      "passed": true
+    },
+    {
+      "check": "UNIT-C continuity",
+      "passed": true
+    },
+    {
+      "check": "One supplied quality report per unit",
+      "passed": true
+    },
+    {
+      "check": "QUAL-001 valid sample denominator",
+      "passed": true
+    },
+    {
+      "check": "QUAL-001 nonrandom method explicit",
+      "passed": true
+    },
+    {
+      "check": "QUAL-002 valid sample denominator",
+      "passed": true
+    },
+    {
+      "check": "QUAL-002 nonrandom method explicit",
+      "passed": true
+    },
+    {
+      "check": "QUAL-003 valid sample denominator",
+      "passed": true
+    },
+    {
+      "check": "QUAL-003 nonrandom method explicit",
+      "passed": true
+    },
+    {
+      "check": "Exactly one stale report, 170 hours old",
+      "passed": true
+    },
+    {
+      "check": "Exactly one quality report outside current period",
+      "passed": true
+    },
+    {
+      "check": "ISS-001 valid status",
+      "passed": true
+    },
+    {
+      "check": "ISS-001 chronological issue timestamps",
+      "passed": true
+    },
+    {
+      "check": "ISS-001 source references resolve",
+      "passed": true
+    },
+    {
+      "check": "ISS-001 resolution status consistent",
+      "passed": true
+    },
+    {
+      "check": "ISS-001 due date valid",
+      "passed": true
+    },
+    {
+      "check": "ISS-002 valid status",
+      "passed": true
+    },
+    {
+      "check": "ISS-002 chronological issue timestamps",
+      "passed": true
+    },
+    {
+      "check": "ISS-002 source references resolve",
+      "passed": true
+    },
+    {
+      "check": "ISS-002 resolution status consistent",
+      "passed": true
+    },
+    {
+      "check": "ISS-003 valid status",
+      "passed": true
+    },
+    {
+      "check": "ISS-003 chronological issue timestamps",
+      "passed": true
+    },
+    {
+      "check": "ISS-003 source references resolve",
+      "passed": true
+    },
+    {
+      "check": "ISS-003 resolution status consistent",
+      "passed": true
+    },
+    {
+      "check": "ISS-003 due date valid",
+      "passed": true
+    },
+    {
+      "check": "Exactly one missing action due date",
+      "passed": true
+    },
+    {
+      "check": "OPS-001 embedded references resolve",
+      "passed": true
+    },
+    {
+      "check": "OPS-002 embedded references resolve",
+      "passed": true
+    },
+    {
+      "check": "OPS-003 embedded references resolve",
+      "passed": true
+    },
+    {
+      "check": "OPS-004 embedded references resolve",
+      "passed": true
+    },
+    {
+      "check": "OPS-005 embedded references resolve",
+      "passed": true
+    },
+    {
+      "check": "OPS-006 embedded references resolve",
+      "passed": true
+    },
+    {
+      "check": "OPS-007 embedded references resolve",
+      "passed": true
+    },
+    {
+      "check": "IT-001 embedded references resolve",
+      "passed": true
+    },
+    {
+      "check": "IT-002 embedded references resolve",
+      "passed": true
+    },
+    {
+      "check": "IT-003 embedded references resolve",
+      "passed": true
+    },
+    {
+      "check": "IT-004 embedded references resolve",
+      "passed": true
+    },
+    {
+      "check": "WF-001 embedded references resolve",
+      "passed": true
+    },
+    {
+      "check": "WF-002 embedded references resolve",
+      "passed": true
+    },
+    {
+      "check": "WF-003 embedded references resolve",
+      "passed": true
+    },
+    {
+      "check": "Queue grows for aggregate and every unit",
+      "passed": true
+    },
+    {
+      "check": "Aging count and share increase",
+      "passed": true
+    },
+    {
+      "check": "Readiness conflict explicit",
+      "passed": true
+    },
+    {
+      "check": "Answer calculation previous_closing",
+      "passed": true
+    },
+    {
+      "check": "Answer calculation current_closing",
+      "passed": true
+    },
+    {
+      "check": "Answer calculation queue_change",
+      "passed": true
+    },
+    {
+      "check": "Answer calculation queue_growth_pct",
+      "passed": true
+    },
+    {
+      "check": "Answer calculation previous_91_plus",
+      "passed": true
+    },
+    {
+      "check": "Answer calculation current_91_plus",
+      "passed": true
+    },
+    {
+      "check": "Answer calculation aged_count_change",
+      "passed": true
+    },
+    {
+      "check": "Answer calculation previous_aged_share_pct",
+      "passed": true
+    },
+    {
+      "check": "Answer calculation current_aged_share_pct",
+      "passed": true
+    },
+    {
+      "check": "Answer calculation aged_share_change_pp",
+      "passed": true
+    },
+    {
+      "check": "Answer calculation current_incoming",
+      "passed": true
+    },
+    {
+      "check": "Answer calculation current_completed",
+      "passed": true
+    },
+    {
+      "check": "Answer calculation current_other_exits",
+      "passed": true
+    },
+    {
+      "check": "Answer calculation training_completed",
+      "passed": true
+    },
+    {
+      "check": "Answer calculation training_total",
+      "passed": true
+    },
+    {
+      "check": "Answer calculation training_pct",
+      "passed": true
+    },
+    {
+      "check": "Answer quality QUAL-001",
+      "passed": true
+    },
+    {
+      "check": "Answer quality QUAL-002",
+      "passed": true
+    },
+    {
+      "check": "Answer quality QUAL-003",
+      "passed": true
+    },
+    {
+      "check": "Five expected findings",
+      "passed": true
+    },
+    {
+      "check": "F-001 evaluation schema and references",
+      "passed": true
+    },
+    {
+      "check": "F-002 evaluation schema and references",
+      "passed": true
+    },
+    {
+      "check": "F-003 evaluation schema and references",
+      "passed": true
+    },
+    {
+      "check": "F-004 evaluation schema and references",
+      "passed": true
+    },
+    {
+      "check": "F-005 evaluation schema and references",
+      "passed": true
+    },
+    {
+      "check": "Narrative numerical claims match data",
+      "passed": true
+    },
+    {
+      "check": "Source tree contains only generated model inputs",
+      "passed": true
+    },
+    {
+      "check": "Reproducible bytes: evaluation/expected_findings.json",
+      "passed": true
+    },
+    {
+      "check": "Reproducible bytes: sources/issues_and_actions.csv",
+      "passed": true
+    },
+    {
+      "check": "Reproducible bytes: sources/operational_metrics.csv",
+      "passed": true
+    },
+    {
+      "check": "Reproducible bytes: sources/quality_reviews.csv",
+      "passed": true
+    },
+    {
+      "check": "Reproducible bytes: sources/reference/briefing_rules.json",
+      "passed": true
+    },
+    {
+      "check": "Reproducible bytes: sources/reference/metric_dictionary.json",
+      "passed": true
+    },
+    {
+      "check": "Reproducible bytes: sources/reference/ownership.csv",
+      "passed": true
+    },
+    {
+      "check": "Reproducible bytes: sources/updates/operations.md",
+      "passed": true
+    },
+    {
+      "check": "Reproducible bytes: sources/updates/technology.md",
+      "passed": true
+    },
+    {
+      "check": "Reproducible bytes: sources/updates/workforce.md",
+      "passed": true
+    }
+  ],
+  "sha256": {
+    "sources/issues_and_actions.csv": "3b5b69a29ae2da95924dbbf5be3bfa03ecdc7e8409836d4911ad652f766bdb01",
+    "sources/operational_metrics.csv": "d27fa84439641f84890bc8576575c6694ec261c750445d44c84e11d102bca3ec",
+    "sources/quality_reviews.csv": "415c7cb27b8f98814229d3598f02e02020fdb575393b94717254c9143cf95edb",
+    "sources/reference/briefing_rules.json": "507e30098c5605ad5cf84b7a55851d4885b2b8944e910d4896e51786d8d0440a",
+    "sources/reference/metric_dictionary.json": "680ad0cf20da4c7e7078be7ad74aa6908caa455c9e8e42744d201931017a612f",
+    "sources/reference/ownership.csv": "1ada1e84613cc1aa93d2a6786892de393d8ab036c028a7fe45d7aa4f528046ea",
+    "sources/updates/operations.md": "6f705b567bfd7287786d79ba953588310b74cfeebade5f476f7c954316f9bd14",
+    "sources/updates/technology.md": "a52c8f1e0cdd72d6f2f99cb1c7b33cc97385d81de423563e7239085d52a5eb33",
+    "sources/updates/workforce.md": "03bbb5a08f8ab4349270da3620766cd80e0b94f24d2d4b8e95b9960605959483",
+    "scripts/generate_dataset.py": "5486c598982eba1aecde7f6acf7c34216d790d373d391173473cd8c56b6bb086",
+    "scripts/validate_dataset.py": "e8340614530b1e5f49b6d7fc2e0e3862818694c16f3ae5e7475c2e7a09c6bb19",
+    "scenario.json": "ec40c8ffa3ac465d980c58d104eeb7c85fc4d86bd4ce01f81d775c55850dcafa",
+    "evaluation/expected_findings.json": "98c5979a19fdd2cf2c1dae79c260c150fafafbc78969ebe69072736eb0f76090"
+  },
+  "note": "Deterministic report omits wall-clock timestamp. Hashes pin input bytes; deliberate conditions do not waive structural/arithmetic validation."
+}

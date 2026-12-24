@@ -1,0 +1,123 @@
+{
+  "status": "passed",
+  "dataset": "SYN-USPTO-ROLLOUT-V1",
+  "dataset_validation": {
+    "status": "passed",
+    "checks": [
+      "file hashes",
+      "row counts",
+      "foreign keys",
+      "timestamp order",
+      "run completion and effort",
+      "case isolation",
+      "evidence membership",
+      "source cutoff",
+      "missing telemetry",
+      "positive and negative effort pairs",
+      "reopened findings",
+      "open barriers",
+      "open incidents",
+      "quality denominator"
+    ],
+    "dataset_id": "SYN-USPTO-ROLLOUT-V1",
+    "not_validated": [
+      "production IAM",
+      "actual agency data",
+      "causal inference",
+      "statutory compliance",
+      "production performance"
+    ],
+    "kpi_checks": "kpi_checks.json"
+  },
+  "analytical_tests": {
+    "count": 23,
+    "status": "passed",
+    "log": "unit-tests.txt"
+  },
+  "http_checks": {
+    "status": "passed",
+    "checks": [
+      {
+        "path": "/api/report",
+        "status": 200,
+        "passed": true
+      },
+      {
+        "path": "/api/export.csv",
+        "status": 200,
+        "passed": true
+      },
+      {
+        "path": "/data/synthetic_adoption.sqlite",
+        "status": 404,
+        "passed": true
+      },
+      {
+        "path": "/data/kpi_checks.json",
+        "status": 404,
+        "passed": true
+      },
+      {
+        "path": "/../analytics.py",
+        "status": 404,
+        "passed": true
+      },
+      {
+        "path": "/%2e%2e/analytics.py",
+        "status": 404,
+        "passed": true
+      },
+      {
+        "path": "/README.md",
+        "status": 404,
+        "passed": true
+      },
+      {
+        "path": "/api/report?dataset=OTHER",
+        "status": 400,
+        "passed": true
+      },
+      {
+        "path": "/api/report?role=examiner",
+        "status": 400,
+        "passed": true
+      },
+      {
+        "path": "/api/report?wave=1&wave=2",
+        "status": 400,
+        "passed": true
+      },
+      {
+        "path": "/assets/fonts/OpenAISans-Regular.woff2",
+        "status": 200,
+        "passed": true
+      }
+    ]
+  },
+  "browser_checks": {
+    "status": "passed",
+    "views": 7,
+    "verified": [
+      "metric definition dialog",
+      "small cohort suppression",
+      "filter reset",
+      "workflow stage callout",
+      "desktop layout",
+      "mobile layout without document overflow",
+      "no browser console errors"
+    ],
+    "screenshot": "dashboard-preview.png"
+  },
+  "limitations": [
+    "Simulated role scope, not production IAM",
+    "No formal repeated-query privacy guarantee",
+    "No agency integrations, live telemetry, or causal evidence",
+    "No full accessibility certification or production load testing"
+  ],
+  "reproducibility": {
+    "all_csv_and_edge_contract_hashes_match": true,
+    "sqlite_binary_matches": false,
+    "note": "All 23 CSV tables and edge-case contract are byte-identical to handoff. SQLite binary representation differs; local database matches its own generated manifest.",
+    "sqlite_runtime": "3.51.0"
+  }
+}

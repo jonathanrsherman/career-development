@@ -1,0 +1,14 @@
+{
+  "synthetic": true,
+  "observed_zero": 0,
+  "missing_token_count": null,
+  "duplicate_event_policy": "Deduplicate before aggregation; no duplicate raw IDs are inserted.",
+  "late_event_policy": "Use occurred and recorded time; restate affected aggregates.",
+  "production_required_cases": [
+    "reassignment",
+    "access_revocation",
+    "late_event",
+    "permission_denial",
+    "complementary_suppression"
+  ]
+}

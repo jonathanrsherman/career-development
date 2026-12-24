@@ -1,0 +1,18 @@
+{
+  "pack_version": "1.0.0",
+  "source_version": 1,
+  "seed": 42,
+  "synthetic": true,
+  "scenario_name": "USPTO CIO patent-operations briefing-support demonstration",
+  "cohort": "Fictional internal patent-operations management cohort",
+  "units": ["UNIT-A", "UNIT-B", "UNIT-C"],
+  "reporting_dates": ["2026-10-16", "2026-10-23"],
+  "periods": [
+    {"start": "2026-10-10", "end": "2026-10-16"},
+    {"start": "2026-10-17", "end": "2026-10-23"}
+  ],
+  "reporting_cutoff": "2026-10-23T17:00:00-04:00",
+  "stale_quality_unit": "UNIT-C",
+  "scenario_features": ["growing_queue", "aging_work", "conflicting_readiness_updates", "missing_action_date", "stale_quality_report"],
+  "generation_contract": "Version 1 supports this fixed scenario and calendar. Seed varies numerical records deterministically. Other calendar, unit or condition changes require generator and validator updates plus a new pack version. Configuration and evaluation are not model inputs."
+}

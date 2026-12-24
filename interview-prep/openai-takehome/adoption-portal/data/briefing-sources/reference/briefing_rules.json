@@ -1,0 +1,45 @@
+{
+  "metadata": {
+    "source_id": "BRIEFING_RULES",
+    "source_version": 1,
+    "unit_id": "ALL",
+    "period_start": "2026-10-10",
+    "period_end": "2026-10-23",
+    "updated_at": "2026-10-23T16:00:00-04:00",
+    "owner_role": "CIO Sponsor",
+    "synthetic": true
+  },
+  "reporting_cutoff": "2026-10-23T17:00:00-04:00",
+  "latest_period": {
+    "start": "2026-10-17",
+    "end": "2026-10-23"
+  },
+  "freshness": {
+    "quality_max_age_hours": 168,
+    "age_basis": "Elapsed time from updated_at to reporting_cutoff; strictly greater than 168 hours is stale. Also identify reports whose period_end does not match latest_period.end. Both checks apply independently.",
+    "future_timestamp_policy": "No source updated_at may be after the reporting cutoff."
+  },
+  "illustrative_escalation_thresholds": {
+    "queue_growth_pct_at_least": 5,
+    "aged_share_increase_percentage_points_at_least": 2,
+    "readiness_conflict": "Any unresolved contradiction requires reconciliation before a readiness recommendation.",
+    "missing_action_date": "Any agreed action without a due date requires owner clarification.",
+    "stale_quality": "Request refresh; do not substitute old findings for current quality."
+  },
+  "output": {
+    "sections": [
+      "Decision requested",
+      "Observed changes with citations",
+      "Conflicts and evidence limitations",
+      "Actions, role owners and dates",
+      "Human verification checklist"
+    ],
+    "max_words": 500,
+    "citation_policy": "Use exact row or paragraph IDs for factual statements, plus rule source_id for freshness and escalation rules.",
+    "human_gate": "Named role owners clarify facts; CIO Sponsor authorizes pilot decisions. ChatGPT drafts, calculates and flags issues, but does not authorize action.",
+    "missing_dates": "Write not supplied or unconfirmed. Never invent a date.",
+    "causality": "Separate observations, hypotheses, proposed actions and unresolved questions. Do not infer that access or training caused queue growth.",
+    "quality": "Small non-random samples describe sampled briefing-support work items only; never generalize to patent quality or agency-wide performance.",
+    "privacy": "Synthetic training only; no real people, applications or confidential material."
+  }
+}

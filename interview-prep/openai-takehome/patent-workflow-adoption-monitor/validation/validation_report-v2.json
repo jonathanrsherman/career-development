@@ -1,0 +1,52 @@
+{
+  "version": "2.0.0",
+  "status": "passed",
+  "analytical_tests": 27,
+  "http_checks": 13,
+  "dataset_validation": {
+    "status": "passed",
+    "checks": [
+      "file hashes",
+      "row counts",
+      "foreign keys",
+      "timestamp order",
+      "run completion and effort",
+      "case isolation",
+      "evidence membership",
+      "source cutoff",
+      "missing telemetry",
+      "positive and negative effort pairs",
+      "reopened findings",
+      "open barriers",
+      "open incidents",
+      "quality denominator"
+    ],
+    "dataset_id": "SYN-USPTO-ROLLOUT-V1",
+    "not_validated": [
+      "production IAM",
+      "actual agency data",
+      "causal inference",
+      "statutory compliance",
+      "production performance"
+    ],
+    "kpi_checks": "kpi_checks.json"
+  },
+  "browser_checks": [
+    "all seven views render without synthetic or fictional labels",
+    "updated supplied logos and fonts render",
+    "15,000-person access summary displayed",
+    "TC 2100 filter yields 30 pilot examiners with global access scope retained",
+    "reset restores full pilot",
+    "no console errors"
+  ],
+  "scope": {
+    "employee_target": 14000,
+    "contractor_target": 1000,
+    "workflow_pilot": 300,
+    "applications": 6000,
+    "examination_groups": 10
+  },
+  "screenshot": "dashboard-preview-v2.png",
+  "source": "https://www.uspto.gov/about-us/organizational-offices/office-commissioner-patents",
+  "note": "Organization labels sourced; workforce assumptions user-provided; outcomes and group allocation illustrative."
+}
