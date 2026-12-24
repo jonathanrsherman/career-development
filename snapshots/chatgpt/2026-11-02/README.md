@@ -1,0 +1,2 @@
+# Job application snapshot (2026-11-02)
+786 reconstructed records; source is the saved ChatGPT handoff, not a live pipeline or complete platform export. All rows, column names, companies, roles, dates and statuses retained. Contact, Notes and Source cells are blanked for data minimization. Original unmodified source retained separately. Use a keyed merge with newer tracker data; do not overwrite or concatenate live records.
