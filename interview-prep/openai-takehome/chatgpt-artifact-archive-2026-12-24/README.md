@@ -1,0 +1,2 @@
+# Original ChatGPT patent evidence review artifacts
+Saved October 22, 2026. The interactive roadmap and presentation are historical independent interview portfolio work using illustrative inputs and synthetic evidence. They supplement the existing adoption-portal and other USPTO prototypes; nothing here represents a production agency deployment. Open the HTML locally. Retain the existing editable project as the primary implementation.
