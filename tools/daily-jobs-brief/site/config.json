@@ -1,0 +1,87 @@
+{
+ "_about": "Everything personal lives here. The sample describes a made-up learning and program manager.",
+ "time_zone": "America/New_York",
+ "first_month": "2027-01",
+ "bar": 85,
+ "most": 20,
+ "lanes": [
+  "Program Management",
+  "Learning and Development",
+  "Change Management"
+ ],
+ "cities": [
+  "Chicago",
+  "Denver",
+  "Atlanta"
+ ],
+ "industries": [
+  "Healthcare",
+  "Education",
+  "Technology",
+  "Financial services",
+  "Nonprofit",
+  "Consumer goods"
+ ],
+ "skills": [
+  "Training design",
+  "Facilitation",
+  "Program management",
+  "Change management",
+  "Data analysis",
+  "Stakeholder management",
+  "Vendor management",
+  "Budgeting"
+ ],
+ "gaps": [
+  "Industry experience",
+  "People management",
+  "Technical depth",
+  "Certificate"
+ ],
+ "proof": {
+  "Training design": "You built a course that 80 people finished.",
+  "Facilitation": "You ran 30 workshops in two years.",
+  "Program management": "You led a rollout across 5 offices.",
+  "Change management": "You moved 3 teams to a new system.",
+  "Data analysis": "You built the monthly results report.",
+  "Stakeholder management": "You worked with 4 department heads.",
+  "Vendor management": "You managed 6 training suppliers.",
+  "Budgeting": "You ran a yearly training budget."
+ },
+ "close": {
+  "Industry experience": "Open with the work that carries over to any industry.",
+  "People management": "Name the people you coached and what they delivered.",
+  "Technical depth": "Lead with the reports you built yourself.",
+  "Certificate": "Name the certificate you are studying for and the exam date."
+ },
+ "held": [
+  "Bachelor’s degree"
+ ],
+ "lane_kind": {
+  "Learning and Development": "Learning and training",
+  "Program Management": "Program and project",
+  "Change Management": "Change and transformation"
+ },
+ "kinds": [
+  [
+   "Learning and training",
+   "learning|training|enablement|instructional"
+  ],
+  [
+   "Change and transformation",
+   "change|transformation|adoption"
+  ],
+  [
+   "Program and project",
+   "program|project|pmo|scrum|agile"
+  ],
+  [
+   "Everything technical",
+   "engineer|developer|architect|scientist"
+  ]
+ ],
+ "history": {
+  "since": "2026-01-01",
+  "leave_out": ""
+ }
+}
