@@ -1,0 +1,36 @@
+{
+ "as_of": "2027-01-03",
+ "sent": 180,
+ "answered": 9,
+ "kinds": [
+  {
+   "kind": "Learning and training",
+   "sent": 60,
+   "answered": 5
+  },
+  {
+   "kind": "Change and transformation",
+   "sent": 40,
+   "answered": 2
+  },
+  {
+   "kind": "Program and project",
+   "sent": 50,
+   "answered": 2
+  },
+  {
+   "kind": "Everything technical",
+   "sent": 30,
+   "answered": 0
+  },
+  {
+   "kind": "Everything else",
+   "sent": 0,
+   "answered": 0
+  }
+ ],
+ "firms": {
+  "examplehealth": 2,
+  "sampleuniversity": 1
+ }
+}

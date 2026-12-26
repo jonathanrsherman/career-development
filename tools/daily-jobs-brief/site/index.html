@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily jobs brief</title>
+<meta name="description" content="A daily jobs brief: the best open roles of the day, summed up on a title page, with sort, filter, insights and the link to apply.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap">
+<style>
+/* The look of every edition lives in this file. Daily runs change data files only, never this page.
+   THEME: Anthropic brand kit, December 26, 2026. Headers Serif Display, sub-headers Sans, paragraphs Serif.
+   The Anthropic fonts show where they are installed; Source Serif 4 and Figtree stand in elsewhere. */
+:root{color-scheme:light dark;
+--ink:#141413;--paper:#FAF9F5;--cream:#E4DED4;--clay:#AD684D;--orange:#D97757;
+--g0:light-dark(#FAF9F5,#141413);--g1:light-dark(#DADAD6,#1F1E1D);--g2:light-dark(#ADBDB7,#22302C);--g3:light-dark(#E8DFD1,#2C2620);--g4:light-dark(#D4A27F,#43301F);
+--t1:#B36E55;--t2:light-dark(#86A095,#6F8A80);--t3:#D4A27F;--t4:#AD684D;
+--text:light-dark(#141413,#FAF9F5);--body:light-dark(#30312F,#DEDBD2);--rule:light-dark(#8E4C34,#E59A7E);--rule2:light-dark(#2F4A42,#B9CEC5);--rule4:light-dark(#5A2A19,#F0B493);--hair:light-dark(#14141355,#FAF9F544);
+--head:"Anthropic Serif Display","Source Serif 4",Georgia,serif;--sans:"Anthropic Sans Display","Anthropic Sans",Figtree,"Helvetica Neue",Arial,sans-serif;--serif:"Anthropic Serif Text","Anthropic Serif","Source Serif 4",Georgia,serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--g0);color:var(--text);font:17px/1.5 var(--serif);overflow-x:clip}
+p,h1,h2,h3,ul{margin:0;padding:0}ul{list-style:none}
+a{color:inherit}a:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+svg{display:block;overflow:visible}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:clamp(18px,5vw,64px)}
+/* cover */
+.cover{background:var(--clay);color:var(--ink);overflow:hidden}
+.cover .wrap{padding-block:26px 34px}
+.mast{white-space:nowrap;display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px;border-top:3px solid var(--ink);padding-top:12px;font:700 20px/1.3 var(--sans);letter-spacing:-.01em}
+.mast span{color:var(--paper);font-weight:600}
+.hero{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center;padding-block:clamp(26px,4.5vw,60px)}
+.cover h1{color:#fff;font:400 clamp(42px,7.2vw,96px)/1.04 var(--head);letter-spacing:-.015em;text-wrap:balance}
+.cover .deck{font:600 clamp(19px,1.8vw,23px)/1.4 var(--sans);color:var(--ink);max-width:30em;margin-top:24px}
+/* cover figures */
+.sum{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px 0;border-top:1px solid var(--cream);padding-top:20px}
+.sum section{padding-inline:20px;border-left:1px solid var(--cream)}.sum section:nth-child(4n+1){padding-left:0;border:0}
+.sum h2{font:600 16px/1.3 var(--sans);color:var(--ink)}
+.sum .big{font:700 clamp(23px,2.2vw,30px)/1.12 var(--head);color:#fff;margin:4px 0 8px;text-wrap:balance}
+.pick{display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;min-height:36px;padding:5px 0;border:0;border-top:1px solid #E4DED480;background:none;color:var(--ink);font:600 16px/1.25 var(--sans);text-align:left;cursor:pointer}
+.pick b{font-weight:700;font-size:19px;color:#fff;font-variant-numeric:tabular-nums}
+.pick:hover span,.line:hover .nm,.ref:hover{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}
+button:focus-visible,select:focus-visible,h2:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+/* sections */
+.sec{overflow:hidden;padding-block:clamp(30px,4vw,54px) clamp(36px,4.4vw,60px);scroll-margin-top:0}
+.top{display:grid;grid-template-columns:minmax(0,1fr) clamp(100px,15vw,190px);gap:24px;align-items:end;margin-bottom:clamp(20px,2.4vw,30px)}
+.top h2{font:700 clamp(31px,5vw,62px)/1.06 var(--head);letter-spacing:-.015em;text-wrap:balance}
+.top h2::after{content:"";display:block;width:84px;height:3px;background:var(--a);margin-top:20px}
+/* insights */
+.ins{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px clamp(28px,5vw,72px)}
+.card{border-top:1px solid var(--hair);padding-top:14px}
+.card.wide{grid-column:1/-1}
+.card h3{font:700 26px/1.16 var(--head);letter-spacing:-.005em;text-wrap:balance}
+.card.wide h3{font-size:clamp(29px,3.4vw,42px);line-height:1.1}
+.kick{font:600 16px/1.3 var(--sans);color:var(--a);margin-bottom:7px}
+.card p.t{margin-top:9px;color:var(--body);max-width:38em}.wide p.t{font-size:19px}
+.basis{margin-top:12px;font:400 15px/1.45 var(--serif);color:var(--body);max-width:40em}
+.ref{border:0;background:none;padding:0;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.go{display:inline-flex;align-items:center;min-height:44px;border:0;background:none;padding:0;margin-top:4px;color:var(--a);font:700 16px/1.3 var(--sans);text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.rows{margin-top:10px}
+.rows>li{border-top:1px solid var(--hair);padding:10px 0}.rows>li:first-child{border:0}
+.rows .h{display:flex;justify-content:space-between;gap:14px;align-items:baseline;width:100%;min-height:28px;font:600 17px/1.3 var(--sans)}
+.rows .h b{flex:none;font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+.rows p{color:var(--body);font-size:16px;line-height:1.45;margin-top:3px}
+.bar{height:8px;margin-top:6px;background:color-mix(in srgb,var(--text) 14%,transparent)}.bar i{display:block;height:100%;background:var(--a)}
+/* roles */
+.tools{display:flex;flex-wrap:wrap;gap:12px 14px;align-items:end;margin-bottom:14px}
+.tools label{font:600 15px/1.2 var(--sans);display:grid;gap:5px;flex:1 1 140px;max-width:230px}
+select{appearance:none;width:100%;min-height:44px;border:1px solid var(--text);border-radius:0;color:var(--text);background:var(--g0) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23AD684D' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 12px center;font:600 16px/1.2 var(--sans);padding:0 32px 0 12px;text-overflow:ellipsis}
+.state{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;min-height:44px;font:600 17px/1.3 var(--sans)}
+.chip{display:inline-flex;gap:9px;align-items:center;min-height:44px;border:1px solid var(--text);background:var(--text);color:var(--g0);padding:0 14px;font:600 16px/1.2 var(--sans);cursor:pointer}
+.list{border-bottom:1px solid var(--hair)}
+.role{border-top:1px solid var(--hair);scroll-margin-top:12px}
+.line{display:grid;grid-template-columns:62px minmax(0,1fr) 170px 118px 18px;gap:6px 18px;align-items:center;width:100%;padding:14px 0;border:0;background:none;color:inherit;text-align:left;font:600 16px/1.3 var(--sans);cursor:pointer}
+.fit{font:700 40px/1 var(--head);color:var(--a);font-variant-numeric:tabular-nums}
+.nm{display:block;font:700 23px/1.16 var(--head)}
+.sb{display:block;margin-top:4px;font-weight:600}
+.tag{color:var(--a);font-weight:700}
+.ch{font-variant-numeric:tabular-nums}
+.chev{width:11px;height:11px;border:solid var(--a);border-width:0 3px 3px 0;transform:rotate(45deg) translate(-3px,-3px)}
+[aria-expanded=true] .chev{transform:rotate(225deg) translate(-3px,-3px)}
+.role h3{margin:0}
+.more{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:22px clamp(28px,5vw,64px);padding:4px 0 30px 80px}
+.more[hidden]{display:none}
+.more h4{margin:0 0 3px;font:700 17px/1.3 var(--sans)}
+.more section+section{margin-top:18px}.more p+p{margin-top:7px}.more p+.small{margin-top:2px}
+.more p,.more li{color:var(--body)}
+.more ul.pts{list-style:disc;padding-left:1.15em}.pts li::marker{color:var(--a)}
+.small{font-size:15px;line-height:1.45}
+.apply{display:inline-flex;align-items:center;min-height:48px;margin-top:18px;padding:0 20px;background:var(--text);color:var(--g0);font:700 17px/1.2 var(--sans);text-decoration:none}
+.apply:hover{text-decoration:underline;text-underline-offset:4px}
+.facts{margin:0;font:600 16px/1.35 var(--sans)}
+.facts div{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:12px;padding-block:9px;border-top:1px solid var(--hair)}
+.facts div:first-child{border:0;padding-top:0}
+.facts dt{font-weight:400}.facts dd{margin:0}
+.none{font:600 20px/1.4 var(--sans);max-width:36em;padding-block:18px}
+.back{padding-block:30px 40px}
+.note{font:400 15px/1.5 var(--serif);color:var(--body);max-width:70ch}
+.msg{font:600 20px/1.4 var(--sans);padding-block:40px 60px}
+@media(max-width:900px){.sum{grid-template-columns:repeat(2,minmax(0,1fr))}.sum section:nth-child(odd){padding-left:0;border:0}.line{grid-template-columns:56px minmax(0,1fr) 110px 18px}.line .py{grid-area:2/2}.line .ch{grid-area:1/3}.line .chev{grid-area:1/4}.more{padding-left:0}}
+@media(max-width:620px){
+.hero{grid-template-columns:minmax(0,1fr)}.hero>svg{width:min(56vw,220px);height:auto;margin-left:auto;grid-area:1/1}.hero>div{grid-area:2/1}
+.sum section{padding-inline:12px 0}.sum section:nth-child(odd){padding-right:12px}.pick{min-height:44px;font-size:15px}.rows button.h{min-height:44px;align-items:center}
+.ins,.more{grid-template-columns:minmax(0,1fr)}
+.top{gap:14px;grid-template-columns:minmax(0,1fr) 92px}.top h2::after{margin-top:14px;width:60px}
+.tools{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.tools label{max-width:none}
+.line{grid-template-columns:44px minmax(0,1fr) 14px;gap:3px 12px;align-items:start}.fit{font-size:31px}.nm{font-size:21px}.line .py{grid-area:2/2}.line .ch{grid-area:3/2}.line .chev{grid-area:1/3;margin-top:8px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<main id="app">
+<section class="cover"><div class="wrap"><p class="mast">Daily Jobs Brief</p><p class="msg" id="msg">Opening the latest edition.</p></div></section>
+</main>
+<script>
+{
+const app=document.getElementById("app");
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])).replace(/'/g,"\u2019");
+const safe=u=>/^https:\/\/[^\s"'<>]+$/.test(u||"")?u.replace(/&/g,"&amp;"):"";
+const link=(u,t)=>safe(u)?`<a href="${safe(u)}" target="_blank" rel="noopener">${esc(t)}</a>`:esc(t);
+const day=(d,o)=>new Date(d+"T12:00:00Z").toLocaleDateString("en-US",{timeZone:"UTC",...o});
+const long=d=>day(d,{weekday:"long",month:"long",day:"numeric",year:"numeric"});
+
+/* Art: loose black brush lines over flat, rough-edged cutouts, after the brand kit drawings. */
+const smooth=(p,n=9)=>{const o=[],g=i=>p[Math.max(0,Math.min(p.length-1,i))];for(let i=0;i<p.length-1;i++)for(let k=0;k<n;k++){const t=k/n,[a,b,c,d]=[g(i-1),g(i),g(i+1),g(i+2)];o.push([0,1].map(j=>.5*(2*b[j]+(c[j]-a[j])*t+(2*a[j]-5*b[j]+4*c[j]-d[j])*t*t+(3*b[j]-a[j]-3*c[j]+d[j])*t**3)))}o.push(p[p.length-1]);return o};
+const pairs=s=>s.split(" ").map(q=>q.split(",").map(Number));
+const poly=(q,c)=>`<path d="M${q.map(v=>v.map(n=>n.toFixed(1)).join(" ")).join("L")}Z" fill="${c}"/>`;
+const B=(s,w=15,c="var(--ink)")=>{const q=smooth(pairs(s)),L=[],R=[],N=q.length;q.forEach(([x,y],i)=>{const a=q[Math.max(0,i-1)],b=q[Math.min(N-1,i+1)],h=Math.hypot(b[0]-a[0],b[1]-a[1])||1,nx=(a[1]-b[1])/h,ny=(b[0]-a[0])/h,e=Math.min(1,.45+Math.min(i,N-1-i)/5),r=w/2*e*(1+.17*Math.sin(i*.55+x*.02)+.08*Math.sin(i*1.9));L.push([x+nx*r,y+ny*r]);R.unshift([x-nx*r,y-ny*r])});return poly(L.concat(R),c)};
+const ring=(x,y,r,w,c)=>B(Array.from({length:14},(_,i)=>{const a=i*Math.PI/6.4-1.2,k=r*(1+.018*Math.sin(i*2.3));return (x+k*Math.cos(a)).toFixed(1)+","+(y+k*Math.sin(a)).toFixed(1)}).join(" "),w,c);
+const blob=(x,y,r,c)=>poly(Array.from({length:40},(_,i)=>{const a=i*Math.PI/20,k=r*(1+.022*Math.sin(a*3+x)+.012*Math.sin(a*7));return [x+k*Math.cos(a),y+k*Math.sin(a)]}),c);
+const cut=(s,c)=>{const p=pairs(s),o=[];p.forEach((a,i)=>{const b=p[(i+1)%p.length],n=9;for(let k=0;k<n;k++){const j=k?2.6*Math.sin(k*2.1+i*3+a[0]):0;o.push([a[0]+(b[0]-a[0])*k/n+j,a[1]+(b[1]-a[1])*k/n+j*.8])}});return poly(o,c)};
+const W="var(--cream)";
+const ART={
+cover:["An open door at the top of the stairs",()=>cut("214,92 412,84 420,430 210,434",W)+B("204,438 206,300 202,180 208,84 310,78 424,82 428,200 424,320 430,436",18)+B("208,84 150,120 118,150 122,290 118,420 122,496 164,466 206,438",16)+blob(142,312,13,"var(--ink)")+B("120,498 240,440 430,438",10)+B("176,476 320,470 474,474",16)+B("474,474 472,496 476,516",13)+B("128,520 300,512 524,518",17)+B("524,518 522,540 526,558",13)+B("74,564 280,556 576,562",19)],
+apply:["A briefcase",()=>cut("82,212 520,204 528,482 76,488",W)+B("76,206 220,198 380,204 524,196 534,340 526,486 380,482 220,492 74,488 66,350 76,206",19)+B("212,196 208,140 226,108 300,102 376,106 394,138 390,192",19)+B("72,330 170,352 262,356",13)+B("342,356 430,350 528,326",13)+cut("264,326 340,324 342,388 262,390","var(--ink)")+B("286,356 302,357 318,355",9,W)],
+look:["A magnifying glass over a page",()=>cut("96,84 392,76 400,470 104,478",W)+B("90,82 240,74 396,78 402,270 398,474 250,470 96,482 88,280 92,84",18)+[150,206,262].map((y,i)=>B(`140,${y} 220,${y-3} ${i==1?300:270},${y+1}`,12)).join("")+blob(366,344,104,"var(--clay)")+ring(366,344,112,20)+B("446,424 494,472 548,530",30)]
+};
+const field=n=>`var(--g${n})`;
+const TILE=["","30,44 574,28 582,556 22,574","26,30 580,46 570,574 34,560","36,24 570,40 580,566 20,556","28,36 572,24 578,564 24,578"];
+const art=(k,f)=>{const[t,fn]=ART[k];return `<svg viewBox="0 0 600 600" ${f?'aria-hidden="true"':`role="img" aria-label="${t}"`}>${f?cut(TILE[f],`var(--t${f})`)+`<g transform="translate(48 46) scale(.84)">${fn()}</g>`:fn()}</svg>`};
+
+/* Resume lines, gap advice, degrees held and lanes all come from config.json. */
+let CFG={proof:{},close:{},held:[],lane_kind:{},bar:85,first_month:"2027-01",time_zone:"America/New_York"};
+
+/* Every figure is counted from the roles in the edition, so the title page and the list always agree. */
+const K=n=>"$"+Math.round(n/1000)+"K";
+const sum=(a,f)=>a.reduce((t,x)=>t+f(x),0);
+const words=a=>a.length<2?a.join(""):a.slice(0,-1).join(", ")+" and "+a[a.length-1];
+const level=r=>/director/i.test(r.title)?"Director":/manager/i.test(r.title)?"Manager":/lead|principal/i.test(r.title)?"Lead":"Specialist or consultant";
+const band=(v,b)=>b.find(x=>v>=x[0])[1];
+const FITB=[[90,"90 or more"],[87,"87 to 89"],[0,"85 to 86"]],CHB=[[45,"45% or more"],[40,"40% to 44%"],[0,"Under 40%"]],PAYB=[[200000,"Reaches $200K"],[150000,"Reaches $150K"],[1,"Under $150K"],[0,"Not posted"]];
+/* key: [name on the control, values of a role] */
+const DIM={
+fit:["Fit",r=>[band(r.fit,FITB)]],chance:["Interview chance",r=>[band(r.chance,CHB)]],
+person:["People",r=>[r.knows&&"You may know someone",r.person?(r.person.sure=="possible"?"Possible contact":"Likely leader"):"No name found"].filter(Boolean)],
+industry:["Industry",r=>[r.industry]],city:["Location",r=>[r.city]],lane:["Kind",r=>[r.lane]],level:["Level",r=>[level(r)]],
+pay:["Pay",r=>[band(r.pay_high||0,PAYB)]],skill:["Skill",r=>r.skills],cert:["Certificate",r=>r.certs.map(c=>c.name)],
+gap:["Gap",r=>r.gaps],status:["Status",r=>[r.status=="new"?"New to the list":"Still open"]],past:["History",r=>[r.past?"Applied there before":"Not in your dashboard"]]};
+const count=(R,k)=>{const m=new Map;R.forEach(r=>new Set(DIM[k][1](r)).forEach(v=>m.set(v,(m.get(v)||0)+1)));return [...m].sort((a,b)=>b[1]-a[1])};
+const inOrder=(c,b)=>b.map(x=>c.find(y=>y[0]==x[1])).filter(Boolean);
+const pick=(k,v,n)=>`<button class="pick" type="button" data-k="${k}" data-v="${esc(v)}"><span>${esc(v)}</span><b>${n}</b></button>`;
+const range=(a,f)=>{const l=Math.min(...a),h=Math.max(...a);return l==h?f(l):f(l)+" to "+f(h)};
+const who=k=>(k.name?`${k.name}, ${k.title}. `:"")+k.note;
+const more=(c,n)=>c.length>n+1?c.slice(0,n):c;
+
+function summary(R){
+  const T=[],add=(h,big,rows)=>T.push(`<section><h2>${h}</h2><p class="big">${esc(big)}</p>${rows}</section>`),P=(k,c)=>c.map(x=>pick(k,x[0],x[1])).join("");
+  const c=k=>count(R,k),paid=R.filter(r=>r.pay_low),named=R.filter(r=>r.person).length,lane=c("lane"),city=c("city"),ind=c("industry"),sk=c("skill"),ce=c("cert").filter(x=>!/degree/.test(x[0]));
+  add("Fit score, estimated",range(R.map(r=>r.fit),n=>n),P("fit",inOrder(c("fit"),FITB)));
+  add("Interview chance, estimated",range(R.map(r=>r.chance),n=>n+"%"),P("chance",inOrder(c("chance"),CHB)));
+  add("People to connect with",`A name for ${named} of ${R.length}`,P("person",["You may know someone","Likely leader","Possible contact","No name found"].map(v=>c("person").find(x=>x[0]==v)).filter(Boolean)));
+  add("Pay range",paid.length?K(Math.min(...paid.map(r=>r.pay_low)))+" to "+K(Math.max(...paid.map(r=>r.pay_high))):"Not posted",P("pay",inOrder(c("pay"),PAYB)));
+  add("Locations",city.length>1?(city[0][1]>city[1][1]?"Most in "+city[0][0]:city.length+" areas"):"All in "+city[0][0],P("city",city));
+  add("Titles",lane.length>1?(lane[0][1]>lane[1][1]?"Mostly "+lane[0][0]:lane.length+" kinds"):"All "+lane[0][0],P("lane",lane));
+  add("Industries",`${ind.length} ${ind.length==1?"industry":"industries"}`,P("industry",more(ind,4)));
+  add("Skills and certificates",sk[0][0],P("skill",sk.slice(0,3))+P("cert",ce.slice(0,2)));
+  return `<div class="sum">${T.join("")}</div>`;
+}
+
+function insights(e,R){
+  const n=R.length,C=[],row=(h,b,t,bar,at)=>`<li><${at?`button type="button" class="ref h" ${at}`:'div class="h"'}><span>${esc(h)}</span><b>${b}</b></${at?"button":"div"}>${bar==null?"":`<div class="bar"><i style="width:${bar}%"></i></div>`}${t?`<p>${esc(t)}</p>`:""}</li>`,at=(k,v)=>`data-k="${k}" data-v="${esc(v)}"`;
+  const p=e.pick&&R.find(r=>r.id==e.pick.role||r.title+" at "+r.company==e.pick.role);
+  if(p)C.push(`<article class="card wide"><p class="kick">Where to start, in Claude\u2019s view</p><h3>${esc(p.title)} at ${esc(p.company)}</h3><p class="t">${esc(e.pick.text)}</p><button class="go" type="button" data-open="${esc(p.id)}">Open this role</button></article>`);
+  const via=R.filter(r=>r.past||r.knows).sort((a,b)=>!!b.knows-!!a.knows||b.fit-a.fit||b.past-a.past),fresh=R.filter(r=>!r.past).length,tot=sum(R,r=>r.past);
+  if(via.length)C.push(`<article class="card"><p class="kick">Your history with these employers</p><h3>Go through a person at ${words(via.map(r=>esc(r.company)).filter((x,i,a)=>a.indexOf(x)==i).slice(0,4))}</h3><ul class="rows">${via.slice(0,4).map(r=>row(r.company,r.past?r.past+" earlier":"",r.knows?who(r.knows):"No one you know turned up in the contacts Claude can read.",null,`data-open="${esc(r.id)}"`)).join("")}</ul><p class="basis">${tot?`Your dashboard holds ${tot} earlier applications to these employers. `:""}${fresh?`The other ${fresh} are not in it, so the form is a fair first try there. `:""}</p></article>`);
+  const s=count(R,"skill").filter(x=>x[1]>1).slice(0,4);
+  if(s.length)C.push(`<article class="card"><p class="kick">Your strengths they ask for most</p><h3>${esc(s[0][0])} comes up in ${s[0][1]} of ${n}</h3><ul class="rows">${s.map(x=>row(x[0],x[1]+" of "+n,CFG.proof[x[0]],100*x[1]/n,at("skill",x[0]))).join("")}</ul></article>`);
+  const g=count(R,"gap").filter(x=>x[1]>1).slice(0,4);
+  if(g.length)C.push(`<article class="card"><p class="kick">The gaps that keep coming up</p><h3>${esc(g[0][0])} is a stretch in ${g[0][1]} of ${n}</h3><ul class="rows">${g.map(x=>row(x[0],x[1]+" of "+n,CFG.close[x[0]],100*x[1]/n,at("gap",x[0]))).join("")}</ul><p class="basis">Claude judged each gap by reading the posting beside your resume.</p></article>`);
+  const h=e.record;
+  if(h&&h.sent){const rt=k=>100*k.answered/k.sent,ks=h.kinds.filter(k=>k.sent>=30&&k.kind!="Everything else").sort((a,b)=>rt(b)-rt(a)),all=rt(h),top=ks[0],mx=rt(top),m=R.filter(r=>CFG.lane_kind[r.lane]==top.kind).length;
+    C.push(`<article class="card"><p class="kick">Where your applications reached interviews</p><h3>${esc(top.kind)} titles do best, and ${m} of ${n} today are that kind</h3><ul class="rows">${ks.map(k=>row(k.kind,k.answered+" of "+k.sent,"",mx?100*rt(k)/mx:0)).join("")}</ul><p class="basis">${rt(top).toFixed(1)}% reached an interview, against ${all.toFixed(1)}% across all ${h.sent.toLocaleString("en-US")} applications with a job title in your dashboard, up to ${day(h.as_of,{month:"long",day:"numeric"})}. That is only ${h.answered} in all, so read these as hints.</p></article>`)}
+  return C.length?`<section class="sec" id="sec-insights" style="background:var(--g2);--a:var(--rule2)"><div class="wrap"><div class="top"><h2>Insights for You</h2>${art("look",2)}</div><div class="ins">${C.join("")}</div></div></section>`:"";
+}
+
+const SORT={fit:["Best fit",(a,b)=>b.fit-a.fit||b.chance-a.chance],chance:["Interview chance",(a,b)=>b.chance-a.chance||b.fit-a.fit],pay:["Highest pay",(a,b)=>(b.pay_high||0)-(a.pay_high||0)],date:["Newest posting",(a,b)=>(b.posted||"0")<(a.posted||"0")?-1:(b.posted||"0")>(a.posted||"0")?1:0],close:["Closing soonest",(a,b)=>(a.closes||"9")<(b.closes||"9")?-1:(a.closes||"9")>(b.closes||"9")?1:b.fit-a.fit]};
+const md=d=>day(d,{month:"long",day:"numeric"});
+const pay=r=>r.pay_low?(r.pay_low==r.pay_high?K(r.pay_low):K(r.pay_low)+" to "+K(r.pay_high)):"Pay not posted";
+const SURE={named:"Named in the posting",likely:"Likely leader",possible:"Possible contact"};
+function detail(r){
+  const F=[["Pay",r.pay_low?`$${r.pay_low.toLocaleString("en-US")} to $${r.pay_high.toLocaleString("en-US")}${r.pay_note?", "+r.pay_note:""}`:"Not posted"],["Location",r.place],["Posted",r.posted?md(r.posted):r.posted_note||"Not shown"],["Closes",r.closes&&md(r.closes)],["Experience",r.years],["Skills",r.skills.join(", ")],["Certificates",r.certs.map(c=>`${c.name}, ${c.need}${CFG.held.includes(c.name)?", you have it":""}`).join(". ")],["Industry",r.industry],["Your history",r.past?`${r.past} earlier ${r.past==1?"application":"applications"} in your dashboard`:"None in your dashboard"]].filter(f=>f[1]);
+  const p=r.person;
+  return `<div><section><h4>Why it fits</h4><p>${esc(r.why)}</p></section><section><h4>Where it falls short</h4><p>${esc(r.gap)}</p></section><section><h4>Highlight in your resume</h4><ul class="pts">${r.highlight.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></section>
+<section><h4>Who to connect with</h4>${r.knows?`<p>${esc(who(r.knows))} <span class="tag">You may know them.</span></p>`:""}${p?`<p>${link(p.profile,p.name)}, ${esc(p.title)}. <span class="tag">${SURE[p.sure]}.</span></p><p class="small">${esc(p.why)}</p>`:`<p>No name found.</p>`}<p class="small">Team: ${esc(r.team)}.</p></section></div>
+<div><dl class="facts">${F.map(f=>`<div><dt>${f[0]}</dt><dd>${esc(f[1])}</dd></div>`).join("")}</dl>${r.check?`<p class="small" style="margin-top:12px">${esc(r.check)}</p>`:""}${safe(r.url)?`<a class="apply" href="${safe(r.url)}" target="_blank" rel="noopener">Apply at ${esc(r.site)}</a>`:""}</div>`;
+}
+const line=r=>`<li class="role" id="role-${esc(r.id)}"><h3><button class="line" type="button" aria-expanded="false" aria-controls="more-${esc(r.id)}"><span class="fit" aria-label="Fit ${r.fit}">${r.fit}</span><span><span class="nm">${esc(r.title)}</span><span class="sb">${esc(r.company)}, ${esc(r.town)}${R.every(x=>x.status=="new")?"":`. <span class="tag">${r.status=="new"?"New to the list":"Still open"}</span>`}</span></span><span class="py">${pay(r)}</span><span class="ch">${r.chance}% chance</span><span class="chev" aria-hidden="true"></span></button></h3><div class="more" id="more-${esc(r.id)}" hidden></div></li>`;
+
+let R=[],F={},S="fit";
+const $=q=>app.querySelector(q);
+function list(){
+  const a=R.filter(r=>Object.entries(F).every(([k,v])=>DIM[k][1](r).includes(v))).sort(SORT[S][1]);
+  $("#list").innerHTML=a.map(line).join("");
+  $("#none").hidden=a.length>0;
+  const on=Object.entries(F);
+  $("#count").textContent=on.length?`${a.length} of ${R.length} roles`:`All ${R.length} roles`;
+  $("#chips").innerHTML=on.map(([k,v])=>`<button class="chip" type="button" data-off="${k}" aria-label="Remove ${esc(DIM[k][0])}, ${esc(v)}">${esc(DIM[k][0])}: ${esc(v)}<span aria-hidden="true">\u00d7</span></button>`).join("");
+  app.querySelectorAll("select[data-f]").forEach(s=>{s.value=F[s.dataset.f]||""});
+}
+function toggle(li,open){const b=li.querySelector(".line"),m=li.querySelector(".more"),on=open??m.hidden;if(on&&!m.innerHTML)m.innerHTML=detail(R.find(r=>"role-"+r.id==li.id));m.hidden=!on;b.setAttribute("aria-expanded",on)}
+const show=el=>el&&el.scrollIntoView({block:"start"});
+app.addEventListener("click",ev=>{
+  const b=ev.target.closest("button");if(!b)return;const d=b.dataset;
+  if(d.k){F={[d.k]:d.v};list();show($("#sec-roles"));$("#roles-h").focus({preventScroll:true})}
+  else if(d.off){delete F[d.off];list();$("#roles-h").focus({preventScroll:true})}
+  else if(d.open){F={};list();const li=document.getElementById("role-"+d.open);if(li){toggle(li,true);show(li);li.querySelector(".line").focus({preventScroll:true})}}
+  else if(b.classList.contains("line"))toggle(b.closest(".role"));
+});
+app.addEventListener("change",ev=>{const s=ev.target;if(s.id=="sort")S=s.value;else if(s.dataset.f){if(s.value)F[s.dataset.f]=s.value;else delete F[s.dataset.f]}list()});
+
+function draw(e){
+  R=e.roles||[];F={};S="fit";
+  const n=R.length,nw=R.filter(r=>r.status=="new").length,sel=k=>{const c=count(R,k);return c.length>1?`<label>${DIM[k][0]}<select data-f="${k}"><option value="">All</option>${c.map(x=>`<option value="${esc(x[0])}">${esc(x[0])} (${x[1]})</option>`).join("")}</select></label>`:""};
+  app.innerHTML=`
+<section class="cover"><div class="wrap">
+<p class="mast">Daily Jobs Brief <span>${long(e.date)}</span></p>
+<div class="hero"><div><h1>${n?`${n} open ${n==1?"role fits":"roles fit"} you today`:"No role clears your bar today"}</h1><p class="deck">${n?`Each one scores ${CFG.bar} or more in your job lane. ${nw==n?"":nw?`${nw} ${nw==1?"is":"are"} new to the list. `:"All were on the last list too. "}Press any figure to see its roles.`:esc(e.note||`Claude checked your job lane and nothing open scored ${CFG.bar} or more.`)}</p></div>${art("cover",0)}</div>
+${n?summary(R):""}
+</div></section>
+${n?insights(e,R)+`<section class="sec" id="sec-roles" style="background:var(--g3);--a:var(--rule)"><div class="wrap">
+<div class="top"><h2 id="roles-h" tabindex="-1">Today\u2019s Roles</h2>${art("apply",4)}</div>
+<div class="tools"><label>Sort by<select id="sort">${Object.entries(SORT).map(([k,v])=>`<option value="${k}">${v[0]}</option>`).join("")}</select></label>${["city","lane","industry","person","status"].map(sel).join("")}</div>
+<div class="state"><span id="count" role="status"></span><span id="chips" style="display:contents"></span></div>
+<ul class="list" id="list"></ul><p class="none" id="none" hidden>No role matches all of these. Remove one to see more.</p>
+${e.note?`<p class="basis">${esc(e.note)}</p>`:""}</div></section>`:""}
+<footer class="wrap back"><p class="note">Claude finds these roles and estimates each fit score from the posting and your resume. Check the posting before you apply. Not made or endorsed by Anthropic.</p></footer>`;
+  if(n)list();
+  document.title="Daily jobs brief";
+}
+
+const months={};
+const step=(m,n)=>{let[y,k]=m.split("-").map(Number);k+=n;while(k<1){k+=12;y--}while(k>12){k-=12;y++}return y+"-"+String(k).padStart(2,"0")};
+async function load(m){
+  if(months[m])return months[m];
+  try{const r=await fetch("data/"+m+".json",{cache:"no-cache"});if(!r.ok)throw 0;const j=await r.json();
+    const seen=new Set;months[m]=(j.editions||[]).filter(e=>/^\d{4}-\d\d-\d\d$/.test(e.date)&&!seen.has(e.date)&&seen.add(e.date)).sort((a,b)=>a.date<b.date?1:-1)}
+  catch{return[]}
+  return months[m];
+}
+let now;
+let ready;
+async function go(){
+  ready??=fetch("config.json",{cache:"no-cache"}).then(q=>q.json()).then(j=>{Object.assign(CFG,j)}).catch(()=>{});await ready;
+  const h=location.hash.slice(1),want=/^\d{4}-\d\d-\d\d$/.test(h)?h:"";
+  if(now&&!want){const t=h&&document.getElementById(h);if(t)t.scrollIntoView();return}
+  let e;
+  if(want)e=(await load(want.slice(0,7))).find(x=>x.date==want);
+  if(!e){let m=new Date().toLocaleDateString("en-CA",{timeZone:CFG.time_zone}).slice(0,7);if(m<CFG.first_month)m=CFG.first_month;
+    for(let i=0;i<12&&!e&&m>=CFG.first_month;i++,m=step(m,-1))e=(await load(m))[0]}
+  if(!e){const x=document.getElementById("msg");if(x)x.textContent="The edition did not load. Reload the page to try again.";return}
+  now=e;draw(e);
+  if(want)scrollTo({top:0,behavior:"instant"});else if(h)document.getElementById(h)?.scrollIntoView();
+}
+addEventListener("hashchange",go);go();
+}
+</script>
+</body>
+</html>

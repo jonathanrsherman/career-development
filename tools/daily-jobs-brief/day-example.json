@@ -1,0 +1,283 @@
+{
+ "date": "2027-01-04",
+ "keep": [],
+ "change": {},
+ "roles": [
+  {
+   "lane": "Learning and Development",
+   "title": "Learning Program Manager",
+   "company": "Example Health",
+   "industry": "Healthcare",
+   "city": "Chicago",
+   "town": "Chicago",
+   "place": "Chicago, 3 office days a week",
+   "pay_low": 95000,
+   "pay_high": 120000,
+   "pay_note": "plus bonus",
+   "posted": "2027-01-02",
+   "posted_note": "",
+   "closes": "",
+   "years": "5+ years in a similar role",
+   "skills": [
+    "Training design",
+    "Facilitation",
+    "Program management",
+    "Stakeholder management"
+   ],
+   "certs": [
+    {
+     "name": "Bachelor’s degree",
+     "need": "required"
+    }
+   ],
+   "gaps": [
+    "Industry experience"
+   ],
+   "fit": 92,
+   "chance": 50,
+   "why": "Builds and runs staff training across five sites, close to your last role.",
+   "gap": "Prefers healthcare experience, which is not on your resume.",
+   "highlight": [
+    "A course that 80 people finished",
+    "A rollout led across 5 offices"
+   ],
+   "team": "Learning and Development",
+   "person": {
+    "name": "Sample Person One",
+    "title": "Director of Learning",
+    "profile": "",
+    "sure": "named",
+    "why": "The posting names this person as the manager."
+   },
+   "knows": {
+    "name": "Sample Friend",
+    "title": "Nurse Educator",
+    "note": "You worked together two years ago."
+   },
+   "check": "",
+   "site": "Example Health",
+   "url": "https://careers.example.com/example-health-learning-program-manager"
+  },
+  {
+   "lane": "Change Management",
+   "title": "Change Lead",
+   "company": "Sample University",
+   "industry": "Education",
+   "city": "Denver",
+   "town": "Denver",
+   "place": "Denver, 3 office days a week",
+   "pay_low": 88000,
+   "pay_high": 104000,
+   "pay_note": "plus bonus",
+   "posted": "2026-12-28",
+   "posted_note": "",
+   "closes": "2027-01-08",
+   "years": "5+ years in a similar role",
+   "skills": [
+    "Change management",
+    "Stakeholder management",
+    "Facilitation"
+   ],
+   "certs": [
+    {
+     "name": "Change management certificate",
+     "need": "preferred"
+    }
+   ],
+   "gaps": [
+    "Certificate"
+   ],
+   "fit": 90,
+   "chance": 45,
+   "why": "Helps departments move to a new student system, like the move you led for three teams.",
+   "gap": "Prefers a change management certificate.",
+   "highlight": [
+    "Moving 3 teams to a new system"
+   ],
+   "team": "Office of the Registrar",
+   "person": {
+    "name": "Sample Person Two",
+    "title": "Associate Vice President",
+    "profile": "",
+    "sure": "likely",
+    "why": "Leads the office this role sits in."
+   },
+   "knows": null,
+   "check": "",
+   "site": "Sample University",
+   "url": "https://careers.example.com/sample-university-change-lead"
+  },
+  {
+   "lane": "Program Management",
+   "title": "Senior Program Manager, Training Operations",
+   "company": "Placeholder Software",
+   "industry": "Technology",
+   "city": "Atlanta",
+   "town": "Atlanta",
+   "place": "Atlanta, 3 office days a week",
+   "pay_low": 125000,
+   "pay_high": 150000,
+   "pay_note": "plus bonus",
+   "posted": "2026-12-20",
+   "posted_note": "",
+   "closes": "",
+   "years": "5+ years in a similar role",
+   "skills": [
+    "Program management",
+    "Vendor management",
+    "Budgeting",
+    "Data analysis"
+   ],
+   "certs": [],
+   "gaps": [
+    "Technical depth",
+    "People management"
+   ],
+   "fit": 88,
+   "chance": 40,
+   "why": "Runs suppliers, budget and reporting for a training team, all work you have done.",
+   "gap": "Wants someone who has led direct reports and built dashboards.",
+   "highlight": [
+    "Managing 6 training suppliers",
+    "The monthly results report"
+   ],
+   "team": "Training Operations",
+   "person": {
+    "name": "Sample Person Three",
+    "title": "Recruiter",
+    "profile": "",
+    "sure": "possible",
+    "why": "Recruits for the company. Not confirmed for this opening."
+   },
+   "knows": null,
+   "check": "",
+   "site": "Placeholder Software",
+   "url": "https://careers.example.com/placeholder-software-senior-program-manager-training-operations"
+  },
+  {
+   "lane": "Learning and Development",
+   "title": "Instructional Design Lead",
+   "company": "Demo Bank",
+   "industry": "Financial services",
+   "city": "Chicago",
+   "town": "Chicago",
+   "place": "Chicago, 3 office days a week",
+   "pay_low": null,
+   "pay_high": null,
+   "pay_note": "",
+   "posted": "",
+   "posted_note": "Not shown",
+   "closes": "",
+   "years": "5+ years in a similar role",
+   "skills": [
+    "Training design",
+    "Program management",
+    "Data analysis"
+   ],
+   "certs": [],
+   "gaps": [
+    "Industry experience"
+   ],
+   "fit": 87,
+   "chance": 38,
+   "why": "Designs courses for branch staff and measures results.",
+   "gap": "Asks for banking experience, and pay is not posted.",
+   "highlight": [
+    "A course that 80 people finished"
+   ],
+   "team": "Branch Learning. Ask for the head of learning",
+   "person": null,
+   "knows": null,
+   "check": "",
+   "site": "Demo Bank",
+   "url": "https://careers.example.com/demo-bank-instructional-design-lead"
+  },
+  {
+   "lane": "Program Management",
+   "title": "Program Manager, Volunteer Training",
+   "company": "Sample Relief Fund",
+   "industry": "Nonprofit",
+   "city": "Denver",
+   "town": "Denver",
+   "place": "Denver, 3 office days a week",
+   "pay_low": 72000,
+   "pay_high": 84000,
+   "pay_note": "plus bonus",
+   "posted": "2026-12-15",
+   "posted_note": "",
+   "closes": "",
+   "years": "5+ years in a similar role",
+   "skills": [
+    "Program management",
+    "Facilitation",
+    "Stakeholder management",
+    "Budgeting"
+   ],
+   "certs": [],
+   "gaps": [],
+   "fit": 86,
+   "chance": 48,
+   "why": "Plans volunteer training in three states, with a budget you would own.",
+   "gap": "The pay is lower than the other roles today.",
+   "highlight": [
+    "30 workshops in two years"
+   ],
+   "team": "Volunteer Services",
+   "person": {
+    "name": "Sample Person Four",
+    "title": "Director of Volunteer Services",
+    "profile": "",
+    "sure": "likely",
+    "why": "Leads the team this role sits in."
+   },
+   "knows": null,
+   "check": "",
+   "site": "Sample Relief Fund",
+   "url": "https://careers.example.com/sample-relief-fund-program-manager-volunteer-training"
+  },
+  {
+   "lane": "Change Management",
+   "title": "Change and Adoption Manager",
+   "company": "Placeholder Foods",
+   "industry": "Consumer goods",
+   "city": "Atlanta",
+   "town": "Atlanta",
+   "place": "Atlanta, 3 office days a week",
+   "pay_low": 98000,
+   "pay_high": 118000,
+   "pay_note": "plus bonus",
+   "posted": "2026-11-30",
+   "posted_note": "",
+   "closes": "",
+   "years": "5+ years in a similar role",
+   "skills": [
+    "Change management",
+    "Training design",
+    "Stakeholder management"
+   ],
+   "certs": [],
+   "gaps": [
+    "People management"
+   ],
+   "fit": 85,
+   "chance": 32,
+   "why": "Trains plant managers on a new planning tool.",
+   "gap": "The posting is over a month old and asks for direct reports.",
+   "highlight": [
+    "A rollout led across 5 offices"
+   ],
+   "team": "Operations. Ask for the change lead",
+   "person": null,
+   "knows": null,
+   "check": "",
+   "site": "Placeholder Foods",
+   "url": "https://careers.example.com/placeholder-foods-change-and-adoption-manager"
+  }
+ ],
+ "pick": {
+  "role": "Learning Program Manager at Example Health",
+  "text": "The highest fit today, two days old, and you know someone there. A short note to them before you apply is the best use of an hour."
+ },
+ "show_record": true,
+ "note": "Example data. Every company, person and number here is made up."
+}
