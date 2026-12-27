@@ -1,0 +1,297 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Job Search CRM</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<style>
+/* Layout: summary strip, toolbar, horizontally scrolling pipeline board (list on phones), side sheet for one role */
+:root{
+  --bg:#F5F4EF; --surface:#FFFFFF; --sunk:#EDEBE3; --line:#DAD6CA; --fg:#1C1C1A; --muted:#58554C;
+  --accent:#1F4FCF; --accent-ink:#FFFFFF; --accent-soft:#E3E9FA;
+  --warn:#8A4B0B; --warn-soft:#F5E6CF; --good:#1D6B43; --good-soft:#DCEFE3;
+  --font-ui:"Instrument Sans", "Segoe UI", system-ui, sans-serif;
+  --font-num:"IBM Plex Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#151614; --surface:#1E1F1C; --sunk:#262723; --line:#3A3B36; --fg:#ECEAE3; --muted:#AAA699;
+  --accent:#8DA8FF; --accent-ink:#0E1430; --accent-soft:#25304F;
+  --warn:#F0B56E; --warn-soft:#3A2C1B; --good:#7FD3A3; --good-soft:#1C3328; color-scheme:dark }}
+:root[data-theme="dark"]{
+  --bg:#151614; --surface:#1E1F1C; --sunk:#262723; --line:#3A3B36; --fg:#ECEAE3; --muted:#AAA699;
+  --accent:#8DA8FF; --accent-ink:#0E1430; --accent-soft:#25304F;
+  --warn:#F0B56E; --warn-soft:#3A2C1B; --good:#7FD3A3; --good-soft:#1C3328; color-scheme:dark }
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--font-ui);font-size:15px;line-height:1.45}
+.wrap{max-width:1400px;margin:0 auto;padding-inline:20px;padding-block:28px 64px;display:flex;flex-direction:column;gap:20px}
+h1{margin:0;font-size:30px;font-weight:700;letter-spacing:-0.01em;text-wrap:balance}
+h2{margin:0;font-size:18px;font-weight:700}
+.sub{color:var(--muted);font-size:14px}
+.num{font-family:var(--font-num);font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:2px}
+.stat b{font-family:var(--font-num);font-size:28px;font-weight:600;font-variant-numeric:tabular-nums}
+.stat span{font-size:13px;color:var(--muted)}
+.stat.hot{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.stat.hot span{color:var(--accent-ink)}
+.toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+input,select,textarea,button{font:inherit;color:inherit}
+input[type=search],input[type=text],input[type=url],input[type=date],input[type=email],select,textarea{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:9px 11px;min-height:40px}
+textarea{width:100%;min-height:92px;resize:vertical;line-height:1.5}
+#q{flex:1 1 240px;min-width:0}
+.btn{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:0 14px;min-height:40px;cursor:pointer;font-weight:600}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn.small{min-height:32px;padding:0 10px;font-size:13px}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,.card:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.seg button{border:0;background:var(--surface);padding:0 14px;min-height:40px;cursor:pointer;font-weight:600}
+.seg button[aria-pressed=true]{background:var(--fg);color:var(--bg)}
+.board{overflow-x:auto;padding-bottom:8px}
+.cols{display:grid;grid-auto-flow:column;grid-auto-columns:280px;gap:12px;align-items:start}
+.col{background:var(--sunk);border-radius:12px;padding:10px;display:flex;flex-direction:column;gap:8px;min-height:120px}
+.colhead{display:flex;justify-content:space-between;align-items:baseline;padding:2px 4px 4px;font-weight:700;font-size:14px}
+.colhead .num{color:var(--muted);font-weight:500}
+.list{display:flex;flex-direction:column;gap:18px}
+.group{display:flex;flex-direction:column;gap:8px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px;display:flex;flex-direction:column;gap:6px;cursor:pointer;text-align:left;width:100%}
+.card:hover{border-color:var(--accent)}
+.card .t{font-weight:700;font-size:14.5px;line-height:1.3}
+.card .c{font-size:13px;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:12px;border-radius:999px;padding:3px 8px;background:var(--sunk);color:var(--fg);white-space:nowrap}
+.chip.high{background:var(--accent);color:var(--accent-ink)}
+.chip.med{background:var(--accent-soft);color:var(--fg)}
+.chip.warn{background:var(--warn-soft);color:var(--warn)}
+.chip.good{background:var(--good-soft);color:var(--good)}
+.empty{background:var(--surface);border:1px dashed var(--line);border-radius:12px;padding:28px;color:var(--muted)}
+.queue{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:10px}
+.qitem{border-top:1px solid var(--line);padding-top:10px;display:flex;flex-direction:column;gap:4px;font-size:14px}
+.qitem:first-of-type{border-top:0;padding-top:0}
+.sheetwrap{position:fixed;inset:0;background:rgba(10,10,10,.35);display:flex;justify-content:flex-end;z-index:20}
+.sheet{background:var(--bg);width:min(720px,100%);height:100%;overflow-y:auto;padding:20px;padding-top:calc(20px + env(safe-area-inset-top,0px));padding-bottom:calc(32px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;gap:18px}
+.sec{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:10px}
+.lab{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.row{display:flex;flex-wrap:wrap;gap:10px}
+.row>label{display:flex;flex-direction:column;gap:4px;flex:1 1 180px;min-width:0;font-size:13px;color:var(--muted)}
+.person{border-top:1px solid var(--line);padding-top:10px;display:flex;flex-direction:column;gap:4px;min-width:0}
+.person:first-of-type{border-top:0;padding-top:0}
+.person .n{font-weight:700}
+.msg{border-top:1px solid var(--line);padding-top:12px;display:flex;flex-direction:column;gap:8px}
+.msg:first-of-type{border-top:0;padding-top:0}
+.log{font-size:14px;display:flex;flex-direction:column;gap:6px}
+a{color:var(--accent)}
+.status{font-size:13px;color:var(--muted);min-height:18px}
+@media (max-width:700px){h1{font-size:24px}.cols{grid-auto-columns:82vw}}
+@media (prefers-reduced-motion:no-preference){.card{transition:border-color .15s}}
+</style>
+
+<div class="wrap">
+  <header style="display:flex;flex-direction:column;gap:6px">
+    <h1>Job Search CRM</h1>
+    <div class="sub">Every role moves through the same cycle: find the people, get the referral, apply, follow up. The daily scout feeds new roles in here.</div>
+  </header>
+
+  <div class="stats" aria-live="polite">
+    <div class="stat"><b id="sActive">0</b><span>Active roles</span></div>
+    <div class="stat hot"><b id="sQueued">0</b><span>Messages queued to send</span></div>
+    <div class="stat"><b id="sDue">0</b><span>Follow-ups due today or late</span></div>
+    <div class="stat"><b id="sApplied">0</b><span>Applied or further</span></div>
+  </div>
+
+  <div class="toolbar">
+    <label for="q" class="sub" hidden>Search</label>
+    <input id="q" type="search" placeholder="Search company, role or person">
+    <select id="fStage" aria-label="Filter by stage"><option value="">All stages</option></select>
+    <div class="seg" role="group" aria-label="View">
+      <button id="vBoard" aria-pressed="true">Board</button>
+      <button id="vList" aria-pressed="false">List</button>
+    </div>
+    <button class="btn" id="addBtn">Add role</button>
+  </div>
+
+  <form id="addForm" class="sec" hidden>
+    <div class="lab">Add a role</div>
+    <div class="row">
+      <label>Company<input id="nCo" type="text" required></label>
+      <label>Role title<input id="nTi" type="text" required></label>
+    </div>
+    <div class="row">
+      <label>Posting link<input id="nUrl" type="url"></label>
+      <label>Location<input id="nLoc" type="text"></label>
+    </div>
+    <div class="row"><button class="btn primary" type="submit">Save role</button><button class="btn" type="button" id="addCancel">Cancel</button></div>
+  </form>
+
+  <div id="status" class="status"></div>
+  <div id="pipeline"></div>
+
+  <section class="queue">
+    <h2>Send queue</h2>
+    <div class="sub">Mark a draft as Queued inside a role. Then tell Claude in chat to send your queued outreach. Claude shows each message and sends it from Gmail or LinkedIn only after you confirm that message.</div>
+    <div id="queueList"></div>
+  </section>
+</div>
+
+<div class="sheetwrap" id="sheetWrap" hidden>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="dTitle" id="sheet"></div>
+</div>
+
+<script>
+(function(){
+var STAGES=["Sourced","Contacts found","Outreach queued","Outreach sent","Referral secured","Applied","Follow-up","Interviewing","Offer","Closed"];
+var jobs=[], db=null, view="board", openId=null, saveTimers={};
+try{ var v=localStorage.getItem("crmView"); if(v==="list"||v==="board") view=v; }catch(e){}
+if(window.matchMedia&&window.matchMedia("(max-width:700px)").matches) view="list";
+var $=function(id){return document.getElementById(id)};
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function today(){var d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
+STAGES.forEach(function(s){var o=document.createElement("option");o.value=s;o.textContent=s;$("fStage").appendChild(o)});
+
+function setStatus(t){$("status").textContent=t||""}
+function band(j){return j.likelihood>=70?"high":j.likelihood>=50?"med":""}
+function due(j){return j.nextDate&&j.nextDate<=today()&&j.stage!=="Closed"}
+function queued(j){return (j.outreach||[]).filter(function(m){return m.status==="Queued"})}
+
+function filtered(){
+  var q=$("q").value.trim().toLowerCase(), st=$("fStage").value;
+  return jobs.filter(function(j){
+    if(st&&j.stage!==st) return false;
+    if(!q) return true;
+    var hay=[j.company,j.title,j.location].concat((j.contacts||[]).map(function(c){return c.name+" "+c.title})).join(" ").toLowerCase();
+    return hay.indexOf(q)>=0;
+  }).sort(function(a,b){return (b.likelihood||0)-(a.likelihood||0)});
+}
+
+function cardHtml(j){
+  var chips=[];
+  if(j.likelihood!=null) chips.push('<span class="chip '+band(j)+' num">'+esc(j.likelihood)+' est.</span>');
+  if(j.apply) chips.push('<span class="chip">'+esc(j.apply)+'</span>');
+  if(j.deadline) chips.push('<span class="chip warn">Closes '+esc(j.deadline)+'</span>');
+  if(due(j)) chips.push('<span class="chip warn">Follow-up due</span>');
+  var q=queued(j).length; if(q) chips.push('<span class="chip good">'+q+' queued</span>');
+  var hm=(j.contacts||[]).filter(function(c){return c.role==="Hiring manager"})[0];
+  return '<button class="card" data-id="'+esc(j.id)+'"><span class="t">'+esc(j.title)+'</span><span class="c">'+esc(j.company)+(j.location?' · '+esc(j.location):'')+'</span>'+
+    (hm?'<span class="c">HM: '+esc(hm.name)+'</span>':'<span class="c">Hiring manager not found yet</span>')+
+    '<span class="chips">'+chips.join("")+'</span>'+(j.nextAction?'<span class="c">Next: '+esc(j.nextAction)+(j.nextDate?' by '+esc(j.nextDate):'')+'</span>':'')+'</button>';
+}
+
+function render(){
+  var list=filtered();
+  $("sActive").textContent=jobs.filter(function(j){return j.stage!=="Closed"}).length;
+  $("sQueued").textContent=jobs.reduce(function(n,j){return n+queued(j).length},0);
+  $("sDue").textContent=jobs.filter(due).length;
+  $("sApplied").textContent=jobs.filter(function(j){return STAGES.indexOf(j.stage)>=5&&j.stage!=="Closed"}).length;
+  $("vBoard").setAttribute("aria-pressed",view==="board");$("vList").setAttribute("aria-pressed",view==="list");
+  var p=$("pipeline");
+  if(!jobs.length){p.innerHTML='<div class="empty">No roles yet. The daily job scout adds new roles here each morning, or use Add role to log one yourself.</div>';renderQueue();return}
+  if(!list.length){p.innerHTML='<div class="empty">No roles match this search.</div>';renderQueue();return}
+  var by={};STAGES.forEach(function(s){by[s]=[]});list.forEach(function(j){(by[j.stage]||(by[j.stage]=[])).push(j)});
+  if(view==="board"){
+    p.innerHTML='<div class="board"><div class="cols">'+STAGES.filter(function(s){return by[s].length||!$("fStage").value}).map(function(s){
+      return '<div class="col"><div class="colhead"><span>'+esc(s)+'</span><span class="num">'+by[s].length+'</span></div>'+by[s].map(cardHtml).join("")+'</div>'}).join("")+'</div></div>';
+  }else{
+    p.innerHTML='<div class="list">'+STAGES.filter(function(s){return by[s].length}).map(function(s){
+      return '<div class="group"><div class="lab">'+esc(s)+' · '+by[s].length+'</div>'+by[s].map(cardHtml).join("")+'</div>'}).join("")+'</div>';
+  }
+  renderQueue();
+  if(openId) renderSheet();
+}
+
+function renderQueue(){
+  var items=[];jobs.forEach(function(j){queued(j).forEach(function(m){items.push({j:j,m:m})})});
+  $("queueList").innerHTML=items.length?items.map(function(x){return '<div class="qitem"><div><b>'+esc(x.m.to||"Recipient not set")+'</b> · '+esc(x.m.channel)+' · '+esc(x.m.kind)+'</div><div class="sub">'+esc(x.j.company)+', '+esc(x.j.title)+'</div><div>'+esc(x.m.text)+'</div></div>'}).join(""):'<div class="sub">Nothing queued.</div>';
+}
+
+function job(id){return jobs.filter(function(j){return j.id===id})[0]}
+function save(id,patch,label){
+  var j=job(id); if(!j) return; Object.assign(j,patch);
+  clearTimeout(saveTimers[id]); setStatus("Saving");
+  saveTimers[id]=setTimeout(function(){
+    if(!db){setStatus("Not saved: storage is unavailable in this view.");return}
+    db.doc("jobs/"+id).update(patch).then(function(){setStatus(label||"Saved")}).catch(function(e){setStatus("Not saved ("+e.code+"). Try again.")});
+  },400);
+}
+
+function renderSheet(){
+  var j=job(openId); if(!j){closeSheet();return}
+  var focusId=document.activeElement&&document.activeElement.id;
+  var contacts=(j.contacts||[]).map(function(c,i){return '<div class="person"><div class="n">'+esc(c.name)+'</div><div class="sub">'+esc(c.title)+'</div><div class="chips"><span class="chip">'+esc(c.role)+'</span><span class="chip">'+esc(c.confidence||"Unverified")+'</span></div>'+
+    '<div class="row">'+(c.linkedin?'<a href="'+esc(c.linkedin)+'" target="_blank" rel="noopener">LinkedIn profile</a>':'<span class="sub">No LinkedIn link yet</span>')+(c.source?' <a href="'+esc(c.source)+'" target="_blank" rel="noopener">Source</a>':'')+'</div>'+
+    '<div class="row"><label>Work email<input type="email" id="ce'+i+'" data-ci="'+i+'" data-f="email" value="'+esc(c.email||"")+'" placeholder="From Apollo once connected"></label><label>Status<select id="cs'+i+'" data-ci="'+i+'" data-f="status">'+["Not contacted","Connection sent","Connected","Messaged","Replied","Referred me","No response"].map(function(s){return '<option'+(c.status===s?' selected':'')+'>'+s+'</option>'}).join("")+'</select></label></div></div>'}).join("")||'<div class="sub">No people found yet.</div>';
+  var msgs=(j.outreach||[]).map(function(m,i){return '<div class="msg"><div class="row"><label>To<input type="text" id="mt'+i+'" data-mi="'+i+'" data-f="to" value="'+esc(m.to||"")+'"></label><label>Channel<select id="mc'+i+'" data-mi="'+i+'" data-f="channel">'+["LinkedIn","Email"].map(function(s){return '<option'+(m.channel===s?' selected':'')+'>'+s+'</option>'}).join("")+'</select></label><label>Status<select id="ms'+i+'" data-mi="'+i+'" data-f="status">'+["Draft","Queued","Sent","Replied"].map(function(s){return '<option'+(m.status===s?' selected':'')+'>'+s+'</option>'}).join("")+'</select></label></div>'+
+    '<label class="sub" for="mx'+i+'">'+esc(m.kind)+' · '+String((m.text||"").length)+' characters</label><textarea id="mx'+i+'" data-mi="'+i+'" data-f="text">'+esc(m.text||"")+'</textarea>'+
+    '<div class="row"><button class="btn small" data-copy="'+i+'">Copy text</button>'+(m.status==="Draft"?'<button class="btn small primary" data-queue="'+i+'">Queue to send</button>':'')+'</div></div>'}).join("")||'<div class="sub">No drafts yet.</div>';
+  var log=(j.log||[]).slice().reverse().map(function(l){return '<div><span class="num">'+esc(l.date)+'</span> · '+esc(l.text)+'</div>'}).join("")||'<div class="sub">No activity logged.</div>';
+  $("sheet").innerHTML=
+   '<div class="row" style="justify-content:space-between;align-items:flex-start"><div style="flex:1 1 300px;min-width:0;display:flex;flex-direction:column;gap:4px"><h2 id="dTitle" style="font-size:22px">'+esc(j.title)+'</h2><div class="sub">'+esc(j.company)+(j.location?' · '+esc(j.location):'')+(j.salary?' · '+esc(j.salary):'')+'</div></div><button class="btn" id="closeSheet">Close</button></div>'+
+   '<div class="chips">'+(j.likelihood!=null?'<span class="chip '+band(j)+' num">Interview est. '+esc(j.likelihood)+'</span>':'')+(j.ats!=null?'<span class="chip num">ATS '+esc(j.ats)+'</span>':'')+(j.apply?'<span class="chip">'+esc(j.apply)+(j.applyReason?': '+esc(j.applyReason):'')+'</span>':'')+(j.deadline?'<span class="chip warn">Closes '+esc(j.deadline)+'</span>':'')+'</div>'+
+   (j.url?'<a href="'+esc(j.url)+'" target="_blank" rel="noopener" class="btn primary" style="display:inline-flex;align-items:center;align-self:flex-start;text-decoration:none">Open posting</a>':'')+
+   (j.flag?'<div class="chip warn" style="white-space:normal;border-radius:10px;padding:10px 12px;font-size:14px">'+esc(j.flag)+'</div>':'')+
+   '<div class="sec"><div class="lab">Pipeline</div><div class="row"><label>Stage<select id="dStage">'+STAGES.map(function(s){return '<option'+(j.stage===s?' selected':'')+'>'+s+'</option>'}).join("")+'</select></label><label>Applied on<input type="date" id="dApplied" value="'+esc(j.appliedOn||"")+'"></label></div><div class="row"><label>Next action<input type="text" id="dNext" value="'+esc(j.nextAction||"")+'"></label><label>By<input type="date" id="dNextDate" value="'+esc(j.nextDate||"")+'"></label></div></div>'+
+   '<div class="sec"><div class="lab">People</div>'+contacts+'</div>'+
+   '<div class="sec"><div class="lab">Outreach drafts</div>'+msgs+'<div><button class="btn small" id="addMsg">Add follow-up draft</button></div></div>'+
+   '<div class="sec"><div class="lab">Fit</div><div style="font-size:14px"><b>Matched:</b> '+esc(j.kw||"Not scored")+'</div><div style="font-size:14px"><b>Gaps:</b> '+esc(j.gaps||"Not scored")+'</div><div style="font-size:14px"><b>To raise odds:</b> '+esc(j.raise||"")+'</div></div>'+
+   '<div class="sec"><label class="lab" for="dNotes">Notes</label><textarea id="dNotes">'+esc(j.notes||"")+'</textarea></div>'+
+   '<div class="sec"><div class="lab">Activity</div><div class="row"><label style="flex:3 1 260px">Log an update<input type="text" id="dLog" placeholder="Applied via referral from Darya"></label><div style="display:flex;align-items:flex-end"><button class="btn" id="dLogBtn">Add</button></div></div><div class="log">'+log+'</div></div>';
+  if(focusId&&$(focusId)) $(focusId).focus();
+}
+
+function openSheet(id){openId=id;$("sheetWrap").hidden=false;renderSheet();var c=$("closeSheet");if(c)c.focus()}
+function closeSheet(){openId=null;$("sheetWrap").hidden=true}
+
+document.addEventListener("click",function(e){
+  var card=e.target.closest(".card"); if(card){openSheet(card.getAttribute("data-id"));return}
+  if(e.target.id==="sheetWrap"||e.target.id==="closeSheet"){closeSheet();return}
+  if(e.target.id==="vBoard"||e.target.id==="vList"){view=e.target.id==="vBoard"?"board":"list";try{localStorage.setItem("crmView",view)}catch(x){}render();return}
+  if(e.target.id==="addBtn"){$("addForm").hidden=false;$("nCo").focus();return}
+  if(e.target.id==="addCancel"){$("addForm").hidden=true;return}
+  var j=openId&&job(openId); if(!j) return;
+  if(e.target.hasAttribute("data-copy")){var t=(j.outreach[+e.target.getAttribute("data-copy")]||{}).text||"";var btn=e.target;
+    try{navigator.clipboard.writeText(t).then(function(){btn.textContent="Copied"},function(){$("mx"+btn.getAttribute("data-copy")).select()})}catch(x){$("mx"+btn.getAttribute("data-copy")).select()}return}
+  if(e.target.hasAttribute("data-queue")){var o=j.outreach.slice();var i=+e.target.getAttribute("data-queue");o[i]=Object.assign({},o[i],{status:"Queued"});save(j.id,{outreach:o,stage:STAGES.indexOf(j.stage)<2?"Outreach queued":j.stage},"Queued. Ask Claude in chat to send it.");render();return}
+  if(e.target.id==="addMsg"){var o2=(j.outreach||[]).slice();o2.push({to:"",channel:"Email",kind:"Follow-up",text:"",status:"Draft"});save(j.id,{outreach:o2});renderSheet();return}
+  if(e.target.id==="dLogBtn"){var v=$("dLog").value.trim();if(!v)return;var l=(j.log||[]).slice();l.push({date:today(),text:v});save(j.id,{log:l});renderSheet();return}
+});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&openId)closeSheet()});
+document.addEventListener("input",function(e){
+  var j=openId&&job(openId); if(!j) return; var el=e.target;
+  if(el.id==="dNext") save(j.id,{nextAction:el.value});
+  else if(el.id==="dNotes") save(j.id,{notes:el.value});
+  else if(el.hasAttribute("data-mi")&&el.tagName!=="SELECT"){var o=j.outreach.slice();var i=+el.getAttribute("data-mi");o[i]=Object.assign({},o[i]);o[i][el.getAttribute("data-f")]=el.value;save(j.id,{outreach:o})}
+  else if(el.hasAttribute("data-ci")&&el.tagName!=="SELECT"){var c=j.contacts.slice();var k=+el.getAttribute("data-ci");c[k]=Object.assign({},c[k]);c[k][el.getAttribute("data-f")]=el.value;save(j.id,{contacts:c})}
+});
+document.addEventListener("change",function(e){
+  var el=e.target;
+  if(el.id==="q"||el.id==="fStage"){render();return}
+  var j=openId&&job(openId); if(!j) return;
+  if(el.id==="dStage"){var l=(j.log||[]).slice();l.push({date:today(),text:"Moved to "+el.value});save(j.id,{stage:el.value,log:l});render()}
+  else if(el.id==="dApplied") save(j.id,{appliedOn:el.value});
+  else if(el.id==="dNextDate"){save(j.id,{nextDate:el.value});render()}
+  else if(el.tagName==="SELECT"&&el.hasAttribute("data-mi")){var o=j.outreach.slice();var i=+el.getAttribute("data-mi");o[i]=Object.assign({},o[i]);o[i][el.getAttribute("data-f")]=el.value;save(j.id,{outreach:o});render()}
+  else if(el.tagName==="SELECT"&&el.hasAttribute("data-ci")){var c=j.contacts.slice();var k=+el.getAttribute("data-ci");c[k]=Object.assign({},c[k]);c[k][el.getAttribute("data-f")]=el.value;save(j.id,{contacts:c});render()}
+});
+$("q").addEventListener("input",render);
+$("addForm").addEventListener("submit",function(e){
+  e.preventDefault(); if(!db){setStatus("Storage is unavailable in this view, so the role was not added.");return}
+  var co=$("nCo").value.trim(),ti=$("nTi").value.trim(); if(!co||!ti) return;
+  var id=(co+"-"+ti).toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"").slice(0,80)||("role-"+Date.now());
+  db.doc("jobs/"+id).set({company:co,title:ti,url:$("nUrl").value.trim(),location:$("nLoc").value.trim(),stage:"Sourced",firstSeen:today(),contacts:[],outreach:[],log:[{date:today(),text:"Added by hand"}]})
+    .then(function(){setStatus("Role added");$("addForm").reset();$("addForm").hidden=true})
+    .catch(function(err){setStatus(err.code==="quota_exceeded"?"The CRM is full. Close out old roles before adding more.":"Role not added ("+err.code+").")});
+});
+
+render();
+if(window.claude&&window.claude.use){
+  window.claude.use("db").then(function(d){
+    if(!d){setStatus("Live data is unavailable in this view.");return}
+    db=d; setStatus("Loading roles");
+    db.collection("jobs").onSnapshot(function(snap){
+      var editing=document.activeElement&&openId&&document.activeElement.closest&&document.activeElement.closest("#sheet");
+      jobs=snap.docs.map(function(s){return Object.assign({id:s.id},s.data())});
+      setStatus("");
+      if(editing){ var keep=openId; openId=null; render(); openId=keep; } else render();
+    },function(err){setStatus("Live updates stopped ("+err.code+"). Reload the page.")});
+  });
+}else{setStatus("Live data is unavailable in this view.")}
+})();
+</script>
+
+</body></html>

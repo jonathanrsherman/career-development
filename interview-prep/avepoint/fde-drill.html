@@ -1,0 +1,190 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>AvePoint FDE Drill</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: AvePoint violet field, left rail of scenario cards, right stage with timer + reveal. Single dark brand look by choice. */
+:root{
+  --bg:#1c1040; --bg2:#2F175C; --panel:#2a1c5e; --panel2:#33256f; --line:rgba(255,255,255,.14);
+  --fg:#ffffff; --muted:#c9c3e6; --dim:#9a92c4; --red:#EE483B; --peri:#A9B4F0; --green:#00A878; --amber:#E67E22;
+  --display:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif; --mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:linear-gradient(135deg,#2F175C 0%,#36196A 45%,#21307C 100%) fixed,var(--bg);color:var(--fg);font-family:var(--display);font-size:15px;line-height:1.5;padding-inline:clamp(16px,3vw,40px);padding-block:24px 48px;min-height:100%}
+a{color:var(--peri)}
+header{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:flex-end;justify-content:space-between;max-width:1280px;margin:0 auto 24px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:600;letter-spacing:.02em}
+.brand svg{width:26px;height:26px}
+h1{font-size:clamp(26px,3.4vw,40px);line-height:1.1;margin:8px 0 6px;letter-spacing:-.02em;text-wrap:balance}
+.sub{color:var(--muted);font-style:italic;margin:0;max-width:62ch}
+.bar{width:160px;height:5px;background:var(--red);margin-top:14px}
+.meta{display:flex;gap:22px;flex-wrap:wrap}
+.stat{border-left:4px solid var(--red);padding-left:12px}
+.stat b{display:block;font-size:24px;font-variant-numeric:tabular-nums}
+.stat span{font-size:12px;color:var(--muted);font-weight:600}
+main{display:grid;grid-template-columns:minmax(260px,340px) minmax(0,1fr);gap:24px;max-width:1280px;margin:0 auto}
+@media (max-width:860px){main{grid-template-columns:minmax(0,1fr)}}
+.rail{display:flex;flex-direction:column;gap:10px;min-width:0}
+.filters{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:4px}
+.chip{font:600 11px/1 var(--display);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);background:transparent;border:1px solid var(--line);border-radius:999px;padding:7px 10px;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--red);border-color:var(--red);color:#fff}
+.sc{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:10px;align-items:center;text-align:left;width:100%;background:rgba(11,13,46,.35);border:1px solid var(--line);border-radius:10px;padding:12px;color:var(--fg);cursor:pointer;font:inherit}
+.sc:hover{border-color:rgba(255,255,255,.35)}
+.sc[aria-current="true"]{background:var(--panel2);border-color:var(--red)}
+.sc .n{width:28px;height:28px;border-radius:50%;background:var(--red);display:grid;place-items:center;font-weight:700;font-size:12px}
+.sc .t{font-weight:600;font-size:14px;line-height:1.3}
+.sc .k{font-size:11px;color:var(--dim);text-transform:uppercase;letter-spacing:.08em;font-weight:600}
+.dot{width:10px;height:10px;border-radius:50%;background:transparent;border:1px solid var(--line)}
+.dot.ok{background:var(--green);border-color:var(--green)}.dot.shaky{background:var(--amber);border-color:var(--amber)}.dot.redo{background:var(--red);border-color:var(--red)}
+.stage{background:rgba(11,13,46,.38);border:1px solid var(--line);border-radius:14px;overflow:hidden;min-width:0}
+.band{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between;padding:14px 24px;background:var(--red)}
+.band .lbl{font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:13px}
+.body{padding:24px;display:flex;flex-direction:column;gap:20px}
+.prompt{font-size:clamp(19px,2vw,24px);font-weight:600;line-height:1.35;text-wrap:pretty;margin:0}
+.testing{display:flex;gap:10px;align-items:baseline;color:var(--muted)}
+.tag{font:500 11px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--peri);border:1px solid rgba(169,180,240,.5);border-radius:4px;padding:5px 7px;white-space:nowrap}
+.timer{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.clock{font:500 34px/1 var(--mono);font-variant-numeric:tabular-nums;min-width:4.2ch}
+.clock.warn{color:var(--amber)}.clock.over{color:var(--red)}
+.track{flex:1 1 200px;height:6px;background:rgba(255,255,255,.12);border-radius:3px;overflow:hidden;min-width:120px}
+.fill{height:100%;width:0;background:var(--green);transition:width .25s linear}
+.btn{font:600 13px/1 var(--display);border-radius:8px;padding:11px 14px;cursor:pointer;border:1px solid var(--line);background:var(--panel2);color:var(--fg)}
+.btn.primary{background:var(--fg);color:#1c1040;border-color:var(--fg)}
+.btn:focus-visible,.chip:focus-visible,.sc:focus-visible,summary:focus-visible{outline:2px solid var(--peri);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:8px}
+.notes label{display:block;font-size:12px;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;margin-bottom:6px}
+textarea{width:100%;min-height:76px;background:rgba(11,13,46,.5);color:var(--fg);border:1px solid var(--line);border-radius:8px;padding:10px;font:inherit;resize:vertical}
+.reveal{border-top:1px solid var(--line);padding-top:18px;display:grid;gap:16px}
+.reveal h3{margin:0;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--red)}
+.reveal ol{margin:6px 0 0;padding-left:22px;display:grid;gap:6px}
+.avoid{background:rgba(192,57,43,.18);border-left:4px solid var(--red);padding:10px 14px;border-radius:0 8px 8px 0}
+.bridge{background:rgba(0,168,120,.15);border-left:4px solid var(--green);padding:10px 14px;border-radius:0 8px 8px 0}
+.rate{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.rate span{font-size:12px;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.08em;margin-right:4px}
+.rate .btn[data-r="ok"][aria-pressed="true"]{background:var(--green);border-color:var(--green)}
+.rate .btn[data-r="shaky"][aria-pressed="true"]{background:var(--amber);border-color:var(--amber)}
+.rate .btn[data-r="redo"][aria-pressed="true"]{background:var(--red);border-color:var(--red)}
+.extras{max-width:1280px;margin:24px auto 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+details{background:rgba(11,13,46,.38);border:1px solid var(--line);border-radius:12px;padding:16px 20px}
+summary{cursor:pointer;font-weight:700;font-size:15px}
+details ul{margin:10px 0 0;padding-left:18px;display:grid;gap:6px;color:var(--muted)}
+details b{color:var(--fg)}
+footer{max-width:1280px;margin:20px auto 0;color:var(--dim);font-size:12px}
+@media (prefers-reduced-motion:reduce){.fill{transition:none}}
+</style>
+
+<header>
+  <div>
+    <div class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#EE483B" fill-rule="evenodd" d="M8.343 24.663c0-1.055.28-2.09.81-3a5.875 5.875 0 012.206-2.168 5.798 5.798 0 015.934.163 5.884 5.884 0 012.085 2.286 5.96 5.96 0 01-.32 5.99 5.865 5.865 0 01-2.318 2.046h11.479L14.242 2.322.266 29.98H11.69a5.92 5.92 0 01-2.426-2.175 6.007 6.007 0 01-.922-3.142zm18.76-17.507a4.157 4.157 0 01-1.199 2.924 4.07 4.07 0 01-2.893 1.21 4.07 4.07 0 01-2.894-1.21 4.157 4.157 0 01-1.198-2.924c0-1.097.43-2.149 1.198-2.924a4.07 4.07 0 012.894-1.212 4.07 4.07 0 012.893 1.212 4.157 4.157 0 011.199 2.924z"/></svg>AvePoint · Forward Deployed Engineer – AI · EMEA</div>
+    <h1>Scenario Drill with Robert Mulsow</h1>
+    <p class="sub">Pick a scenario, answer out loud against the clock, then reveal the answer arc and rate yourself. Ratings and notes stay in this browser.</p>
+    <div class="bar"></div>
+  </div>
+  <div class="meta" aria-label="Progress">
+    <div class="stat"><b id="sDone">0/10</b><span>Rated</span></div>
+    <div class="stat"><b id="sOk">0</b><span>Nailed it</span></div>
+    <div class="stat"><b id="sLeft">10:00 ET</b><span>Interview</span></div>
+  </div>
+</header>
+
+<main>
+  <nav class="rail" aria-label="Scenarios">
+    <div class="filters" id="filters"></div>
+    <div id="list" style="display:grid;gap:8px"></div>
+    <div class="row" style="margin-top:6px"><button class="btn" id="rand">Random scenario</button><button class="btn" id="weak">Next shaky one</button></div>
+  </nav>
+
+  <section class="stage" aria-live="polite">
+    <div class="band"><span class="lbl" id="kind">Scenario</span><span class="tag" style="color:#fff;border-color:rgba(255,255,255,.6)" id="tlabel">2:00 answer</span></div>
+    <div class="body">
+      <p class="prompt" id="prompt"></p>
+      <div class="testing"><span class="tag">Testing</span><span id="testing"></span></div>
+      <div class="timer">
+        <span class="clock" id="clock">2:00</span>
+        <div class="track" aria-hidden="true"><div class="fill" id="fill"></div></div>
+        <div class="row"><button class="btn primary" id="go">Start timer</button><button class="btn" id="reset">Reset</button></div>
+      </div>
+      <div class="notes"><label for="note">Your talking points</label><textarea id="note" placeholder="Jot the 3 beats you'll hit before revealing…"></textarea></div>
+      <div class="row"><button class="btn" id="show" aria-expanded="false">Reveal answer arc</button></div>
+      <div class="reveal" id="reveal" hidden>
+        <div><h3>Answer arc</h3><ol id="arc"></ol></div>
+        <div class="bridge"><b>Bridge to your story · </b><span id="bridge"></span></div>
+        <div class="avoid"><b>Avoid · </b><span id="avoid"></span></div>
+      </div>
+      <div class="rate"><span>How did it go?</span>
+        <button class="btn" data-r="ok" aria-pressed="false">Nailed it</button>
+        <button class="btn" data-r="shaky" aria-pressed="false">Shaky</button>
+        <button class="btn" data-r="redo" aria-pressed="false">Redo</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="extras">
+  <details open><summary>Facts to drop in</summary><ul>
+    <li><b>Q2 2026:</b> ARR $465.1M, +27% YoY; every region, EMEA included, above $100M ARR.</li>
+    <li><b>Jul 2026:</b> AgentPulse adds Copilot Studio agent backup/restore and Salesforce Agentforce discovery.</li>
+    <li><b>CTO John Peluso:</b> “A trust layer only works if it grows as fast as adoption does.”</li>
+    <li><b>Role:</b> owns engagements from first workshop through production; success = clients ask for you by name.</li>
+  </ul></details>
+  <details open><summary>Questions to ask Robert</summary><ul>
+    <li>What do the first three EMEA engagements look like, and are they already in the pipeline?</li>
+    <li>How do FDE field findings reach the AgentPulse roadmap today?</li>
+    <li>Where is EMEA demand strongest: AI Act readiness, Copilot governance, or sovereign builds?</li>
+    <li>How is FDE success split between delivery and revenue targets?</li>
+  </ul></details>
+  <details><summary>EU rulebook cheat sheet</summary><ul>
+    <li><b>AI Act:</b> 4 risk tiers; bans + literacy Feb 2025; GPAI Aug 2025; high-risk Aug 2026 (Omnibus may delay); €35M / 7%.</li>
+    <li><b>GDPR:</b> DPIA, Art. 22 automated decisions, transfers; €20M / 4%.</li>
+    <li><b>NIS2:</b> 18 sectors; 24h / 72h / 1-month reporting; management liable.</li>
+    <li><b>DORA:</b> since Jan 2025; register every ICT third party, incl. AI vendors.</li>
+    <li><b>Data Act:</b> since Sep 2025; cloud switching, portability.</li>
+    <li><b>CRA:</b> vuln reporting Sep 2026; full Dec 2027.</li>
+    <li><b>ISO 42001:</b> certifiable AI management system; map controls once.</li>
+  </ul></details>
+</div>
+<footer>Answer arcs are prep notes, not scripts. Regulatory dates are for orientation; confirm current status before quoting.</footer>
+
+<script>
+const S=[
+{k:"Incident",t:"The oversharing surprise",sec:120,p:"A German insurer turned on Copilot for 2,000 users. In week one an employee asks about salaries and gets an HR spreadsheet. The CISO calls you. What do you do in the first 48 hours?",x:"Incident handling under pressure plus Microsoft 365 permissions depth.",a:["Contain: Restricted SharePoint Search or pull the affected sites from Copilot scope. Don't switch Copilot off for everyone.","Scope: report on ‘Everyone’ / ‘Everyone except external users’ links; check the audit log for who prompted what.","Assess with the DPO: is this a GDPR personal-data breach? If yes, the 72-hour clock is running.","Fix the root cause: sensitivity labels + DLP, site-owner access attestation.","Prevent: make the permissions review a standard pre-rollout gate."],b:"Your governance work: controls agreed before activation, and a log of every action.",v:"Calling it a Copilot bug. Copilot only surfaced access that already existed."},
+{k:"EMEA",t:"The works council blocks rollout",sec:120,p:"A Dutch manufacturer's works council refuses Copilot, calling it employee monitoring. The CIO wants go-live in 30 days.",x:"EMEA awareness and stakeholder handling.",a:["Bring the works council in as a design partner, not an obstacle.","Show exactly what is and isn't logged, and agree retention.","Disable or anonymize per-user productivity analytics.","Put it in a works agreement (Betriebsvereinbarung in Germany).","Pilot with volunteers; reset the 30-day date openly with the CIO."],b:"Your human-centered, pilot-then-scale approach AvePoint liked in the June loop.",v:"Trying to route around the works council. In DACH and Benelux that kills the deal."},
+{k:"AI Act",t:"Is this agent high-risk?",sec:120,p:"An HR team built a Copilot Studio agent that screens CVs and ranks candidates. Are they compliant?",x:"Applying the EU AI Act, not just naming it.",a:["Recruitment AI is explicitly high-risk under Annex III.","Duties: risk management, data governance, logging, human oversight, transparency to candidates, fundamental-rights impact assessment where it applies.","GDPR Art. 22 also applies: no solely automated decisions.","Register it in AgentPulse with an owner; human approves every ranking; keep decision logs; run a DPIA.","Note the Digital Omnibus may move the date, but not the obligations."],b:"Classify every use case by risk tier: step 02 of your FDE workflow.",v:"Saying ‘it's just a Copilot feature, Microsoft handles compliance’."},
+{k:"Build",t:"Sovereign RAG for a Swiss bank",sec:150,p:"A Swiss bank wants a document-search assistant (RAG) over internal policies. Nothing leaves Switzerland, and the US CLOUD Act worries them.",x:"Architecture judgment and trade-off honesty.",a:["Hosting: Azure Switzerland North with customer-managed keys, or fully on-prem with an open-weight model if truly air-gapped.","Search: a vector index with permission trimming by Entra ID group.","No telemetry leaves the country; run evaluations locally.","DORA: register the model provider as an ICT third party.","State the cost and capability gap of on-prem models plainly."],b:"Your public sector background: start from the strictest environment and work outward.",v:"Promising sovereignty you can't evidence, or hand-waving model quality trade-offs."},
+{k:"Commercial",t:"Scope creep in week 3",sec:90,p:"You sold a 6-week governance assessment. In week 3 the client asks you to ‘just build’ three agents too.",x:"Commercial judgment. The role sits in Sales.",a:["Acknowledge it: this is a buying signal.","Finish the assessment, because its findings shape the agents.","Propose a phase-2 SOW with go/no-go gates and exit criteria.","Loop in the account executive the same day."],b:"Phased, risk-aware SOWs with exit criteria: step 03 of your workflow.",v:"Building for free to keep them happy. It burns margin and ships ungoverned agents."},
+{k:"Discovery",t:"140 agents, not 20",sec:90,p:"The CISO thinks they have ‘about 20’ AI tools. You find 140 agents and apps. How do you present that without blowing up the relationship?",x:"Executive communication and discovery craft.",a:["Present without blame.","Sort findings by risk tier and data sensitivity.","Give the CISO three quick wins plus a roadmap.","Position AgentPulse as the ongoing inventory, not a one-time audit.","Frame it as: you now know more than most of your peers."],b:"Shadow AI inventory as the AgentPulse entry point: an EMEA opportunity on your slide.",v:"Leading with the scary number in front of the CISO's boss."},
+{k:"Objection",t:"‘We already have Purview’",sec:90,p:"The CIO says: Microsoft already gives us Purview and Entra. Why pay AvePoint?",x:"Positioning without knocking Microsoft. Robert is ex-Microsoft.",a:["Respect the Microsoft stack; AvePoint builds on it.","Add the policy layer across Microsoft 365, Google Workspace and Salesforce.","Lifecycle management and automatic ownership.","Copilot Studio agent backup and rollback (shipped July 2026); multi-tenant views for MSPs.","Offer a 2-week proof against their own estate."],b:"‘A trust layer only works if it grows as fast as adoption does.’",v:"Trashing Purview. You'll lose Robert immediately."},
+{k:"Production",t:"Agent breaks after an upstream change",sec:120,p:"Your deployed agent starts giving wrong answers after Microsoft changes something upstream. The client's exec sponsor is angry.",x:"Ownership in production and the product feedback loop.",a:["Roll back using agent backup/restore.","Tell the sponsor within hours, with facts.","Root-cause with the evals and logging you built in.","Add a regression test.","Send the field pattern to product so it's fixed platform-wide."],b:"The feedback loop on your FDE slide: field patterns feed the roadmap.",v:"Blaming Microsoft to the sponsor."},
+{k:"Behavioral",t:"‘You turned us down in June’",sec:90,p:"You declined our offer in June. Why now, and why should we believe you'll stay?",x:"Candor and commitment.",a:["Own it directly; no spin.","Your last role was hands-on FDE work.","That's exactly what this role needs; you bring more of it now than in June.","Name why AvePoint specifically: EMEA scale, AgentPulse, the trust-layer thesis."],b:"Flexible on level and scope, as you told the recruiter.",v:"Over-explaining a short tenure or sounding like AvePoint is a fallback."},
+{k:"Behavioral",t:"A workshop that went sideways",sec:120,p:"Tell me about a customer workshop that went sideways and what you did.",x:"Facilitation under pressure; the interviewer runs workshops.",a:["Situation: who was in the room and what they expected.","What broke: misaligned stakeholders, wrong audience, surprise objection.","What you did in the room: reframe, park, re-scope.","Result: the decision or next step you secured, with a number if possible."],b:"Pick one concrete story and rehearse it once now.",v:"A vague story with no outcome."}
+];
+const K="apFdeDrill.v1";let st={};try{st=JSON.parse(localStorage.getItem(K)||"{}")}catch(e){}
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}};
+let cur=0,filt="All",tm=null,left=0;
+const $=id=>document.getElementById(id);
+const kinds=["All",...new Set(S.map(s=>s.k))];
+$("filters").innerHTML=kinds.map(k=>`<button class="chip" aria-pressed="${k==="All"}" data-k="${k}">${k}</button>`).join("");
+$("filters").onclick=e=>{const b=e.target.closest(".chip");if(!b)return;filt=b.dataset.k;[...$("filters").children].forEach(c=>c.setAttribute("aria-pressed",c===b));list()};
+const fmt=s=>{const m=Math.floor(Math.abs(s)/60),r=Math.abs(s)%60;return(s<0?"+":"")+m+":"+String(r).padStart(2,"0")};
+function list(){$("list").innerHTML=S.map((s,i)=>(filt==="All"||s.k===filt)?`<button class="sc" data-i="${i}" aria-current="${i===cur}"><span class="n">${i+1}</span><span><span class="k">${s.k}</span><br><span class="t">${s.t}</span></span><span class="dot ${(st[i]||{}).r||""}" title="${(st[i]||{}).r||"not rated"}"></span></button>`:"").join("");stats()}
+$("list").onclick=e=>{const b=e.target.closest(".sc");if(b)open(+b.dataset.i)};
+function stats(){const r=Object.values(st).filter(v=>v.r);$("sDone").textContent=r.length+"/"+S.length;$("sOk").textContent=r.filter(v=>v.r==="ok").length}
+function stop(){clearInterval(tm);tm=null;$("go").textContent="Start timer"}
+function paint(){const s=S[cur];$("clock").textContent=fmt(left);$("clock").className="clock"+(left<0?" over":left<=20?" warn":"");$("fill").style.width=Math.min(100,(1-left/s.sec)*100)+"%";$("fill").style.background=left<0?"var(--red)":left<=20?"var(--amber)":"var(--green)"}
+function open(i){stop();cur=i;const s=S[i];$("kind").textContent=`Scenario ${i+1} · ${s.k}`;$("tlabel").textContent=fmt(s.sec)+" answer";$("prompt").textContent=s.p;$("testing").textContent=s.x;
+ $("arc").innerHTML=s.a.map(x=>`<li>${x}</li>`).join("");$("bridge").textContent=s.b;$("avoid").textContent=s.v;$("reveal").hidden=true;$("show").setAttribute("aria-expanded","false");$("show").textContent="Reveal answer arc";
+ $("note").value=(st[i]||{}).n||"";left=s.sec;paint();document.querySelectorAll(".rate .btn").forEach(b=>b.setAttribute("aria-pressed",(st[i]||{}).r===b.dataset.r));list();try{localStorage.setItem(K+".cur",i)}catch(e){}}
+$("go").onclick=()=>{if(tm){stop();return}$("go").textContent="Pause";tm=setInterval(()=>{left--;paint()},1000)};
+$("reset").onclick=()=>{stop();left=S[cur].sec;paint()};
+$("show").onclick=()=>{const h=!$("reveal").hidden;$("reveal").hidden=h;$("show").setAttribute("aria-expanded",!h);$("show").textContent=h?"Reveal answer arc":"Hide answer arc";if(!h)stop()};
+$("note").oninput=e=>{st[cur]={...(st[cur]||{}),n:e.target.value};save()};
+document.querySelector(".rate").onclick=e=>{const b=e.target.closest(".btn");if(!b)return;st[cur]={...(st[cur]||{}),r:b.dataset.r};save();document.querySelectorAll(".rate .btn").forEach(x=>x.setAttribute("aria-pressed",x===b));list()};
+$("rand").onclick=()=>{let i;do{i=Math.floor(Math.random()*S.length)}while(i===cur&&S.length>1);open(i)};
+$("weak").onclick=()=>{const order=[...S.keys()].map(k=>(cur+1+k)%S.length);const i=order.find(k=>!(st[k]||{}).r||st[k].r!=="ok");open(i??0)};
+function clockET(){try{const now=new Date(),et=new Date(now.toLocaleString("en-US",{timeZone:"America/New_York"}));const t=new Date(et);t.setHours(10,0,0,0);const m=Math.round((t-et)/60000);$("sLeft").textContent=m>0?m+" min":"10:00 ET";if(m<=0)$("sLeft").nextElementSibling.textContent="Interview (10:00 ET)";else $("sLeft").nextElementSibling.textContent="Until interview"}catch(e){}}
+clockET();setInterval(clockET,30000);
+let start=0;try{start=+(localStorage.getItem(K+".cur")||0)}catch(e){}open(Math.min(Math.max(start,0),S.length-1));
+</script>
+
+</body></html>

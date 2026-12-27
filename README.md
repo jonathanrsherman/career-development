@@ -11,6 +11,13 @@ Career tools, upskilling, certifications, job applications, interview prep, and 
 | `interview-prep/openai-demo` | Patent review bottleneck demo apps | `~/Documents/ChatGPT` |
 | `reports` | Application package reports | `~/Documents/cursor` |
 | `tools/storage-index` | Searchable index of Drive and Dropbox file metadata | `~/Documents/Codex` |
+| `automations` | Prompts for the Daily Job Scout, Inbox Job Scout, Inbox flag sweep and NYC Gala Finder | Claude scheduled tasks |
+| `dashboards` | Jobs Application Dashboard and Job Search CRM, without records | Claude artifacts |
+| `instructions` | Assistant instructions for job search, cover letters and writing | Claude chats |
+| `handoffs`, `notes` | Dated handoffs and the recruiter prospecting strategy | Claude Docs |
+| `interview-prep/avepoint`, `dentsu`, `prodapt` | Interview drills and strategy papers | Claude artifacts and Docs |
+| `resumes` | Events and hospitality resume, contact line removed | Claude Docs |
+| `tools/resume-builders` | Scripts that build tailored resumes | Claude chats |
 
 ## Not committed
 
